@@ -1,0 +1,58 @@
+[
+  {
+    "width": 1440,
+    "lang": "zh",
+    "labels": true,
+    "reportIcon": true,
+    "rightContentUnchanged": true
+  },
+  {
+    "width": 1440,
+    "lang": "en",
+    "labels": true,
+    "reportIcon": true,
+    "rightContentUnchanged": true
+  },
+  {
+    "width": 1440,
+    "lang": "hi",
+    "labels": true,
+    "reportIcon": true,
+    "rightContentUnchanged": true
+  },
+  {
+    "width": 1440,
+    "lang": "id",
+    "labels": true,
+    "reportIcon": true,
+    "rightContentUnchanged": true
+  },
+  {
+    "width": 390,
+    "lang": "zh",
+    "labels": true,
+    "reportIcon": true,
+    "rightContentUnchanged": true
+  },
+  {
+    "width": 390,
+    "lang": "en",
+    "labels": true,
+    "reportIcon": true,
+    "rightContentUnchanged": true
+  },
+  {
+    "width": 390,
+    "lang": "hi",
+    "labels": true,
+    "reportIcon": true,
+    "rightContentUnchanged": true
+  },
+  {
+    "width": 390,
+    "lang": "id",
+    "labels": true,
+    "reportIcon": true,
+    "rightContentUnchanged": true
+  }
+]

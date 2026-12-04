@@ -1,0 +1,18 @@
+[
+  {
+    "file": "dist/index.html",
+    "noAutoAdvance": true,
+    "manualSwitch": true,
+    "languageSwitch": true,
+    "errors": [],
+    "external": []
+  },
+  {
+    "file": "Bangbo-交付版-单文件.html",
+    "noAutoAdvance": true,
+    "manualSwitch": true,
+    "languageSwitch": true,
+    "errors": [],
+    "external": []
+  }
+]

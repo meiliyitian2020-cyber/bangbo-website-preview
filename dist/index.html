@@ -574,14 +574,7 @@ function settleLoop(){
 }
 function clearHomeAdvance(){clearTimeout(autoNextTimer);autoNextTimer=null;}
 function autoAdvanceAllowed(){return !AUTO_ADVANCE_PAUSED&&activePage==='home'&&!document.hidden&&!$('#dialog-root').firstElementChild&&!$('#mobile-nav')?.classList.contains('open')&&!touchStart&&!(window.visualViewport?.scale>1.01);}
-function scheduleHomeAdvance(){
- clearHomeAdvance();if(!autoAdvanceAllowed())return;
- if(homeSlide===0&&!homeVideoLapComplete)return;
- const videoSeconds=heroPlayer?.videos[0]?.duration;
- const fullScreenDuration=(Number.isFinite(videoSeconds)&&videoSeconds>0?videoSeconds:6.708333)*1000+1000;
- const slide=homeSlide,delay=slide===0?1000:fullScreenDuration;
- autoNextTimer=setTimeout(()=>{autoNextTimer=null;if(autoAdvanceAllowed()&&homeSlide===slide)setHomeSlide(slide+1,true);},delay);
-}
+function scheduleHomeAdvance(){clearHomeAdvance();}
 function setHomeSlide(index,loop=false){
  clearHomeAdvance();clearTimeout(loopTimer);loopTimer=null;const previous=homeSlide;homeSlide=((index%screenTotal)+screenTotal)%screenTotal;if(homeSlide===0&&previous!==0){homeVideoLapComplete=false;disposeHeroVideo();}const deck=$('.home-deck');if(!deck)return;
  prepareHomeLoop();const wrap=loop&&(index<0||index>=screenTotal)&&!matchMedia('(prefers-reduced-motion: reduce)').matches;

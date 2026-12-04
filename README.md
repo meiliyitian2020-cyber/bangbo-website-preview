@@ -27,3 +27,14 @@
 独立 GitHub 仓库和 GitHub Pages；`.github/workflows/pages.yml` 发布已验证的 `dist`。无需服务端运行时。详情见 `DEPLOYMENT.md`。
 
 来源、冲突和未接入项分别见 `SOURCES.md`、`HANDOFF.md`。截图与机器检查报告位于 `tests/`。
+
+## 本地交付更新 · 2026-11-30
+
+- 已关闭首页定时自动滚动/自动切换；导航点击、滚轮、触控等手动操作保留。
+- 单文件交付：`Bangbo-交付版-单文件.html`，双击即可离线打开，字体、图片和占位均已内嵌。
+- 更新单文件：先运行 `python build-aligned.py`，再运行 `python export-single-html.py`。
+- 此次改动仅保存在本地，没有 Git 推送或远程发布。
+
+## 当前公开评审版
+
+2026-12-04：用户授权发布最新顶部导航项版本。工作流改为发布 `public/`；该目录由 `python prepare-public.py` 从最新单 HTML 复制生成。此前“仅本地”说明是历史操作记录。网址见 DEPLOYMENT.md。

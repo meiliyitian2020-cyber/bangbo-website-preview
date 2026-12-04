@@ -109,6 +109,8 @@ for old,new in [('ola-share-icon.png','brand-logo'),('hero-brand-logo.png','bran
 assert [paint['TOKEN'].sub('<color>',x) for x in re.findall(r'<style[^>]*>(.*?)</style>',source,re.S)]==[paint['TOKEN'].sub('<color>',x) for x in re.findall(r'<style[^>]*>(.*?)</style>',page,re.S)]
 assert [s['id'] for s in content['en']['home']['scenes']]==[s['id'] for s in reference['en']['home']['scenes']]
 assert not re.search(r'olaparty|infriends|HAGO SINGAPORE|PASIR PANJANG',page,re.I)
+# Local review: never schedule timer-driven scene changes; manual controls stay active.
+page=re.sub(r'function scheduleHomeAdvance\(\)\{.*?\n\}', 'function scheduleHomeAdvance(){clearHomeAdvance();}', page, count=1, flags=re.S)
 (out/'index.html').write_text(page,'utf-8')
 (out/'robots.txt').write_text('User-agent: *\nDisallow: /\n','utf-8');(out/'.nojekyll').touch()
 (root/'check-script.js').write_text('\n'.join(re.findall(r'<script[^>]*>(.*?)</script>',page,re.S)),'utf-8')

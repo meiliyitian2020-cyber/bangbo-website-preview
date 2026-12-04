@@ -1,0 +1,38 @@
+{
+  "source": "Bangbo-交付版-单文件.html",
+  "source_sha256": "557265d73ff6c75436083795421ffae2006271c76744bddfd04f81a66b711c27",
+  "output": "Bangbo-本地-更改帮助界面.html",
+  "output_sha256": "d9092b83d88e00b1db07a7d483f45872fcc5d50aebc1f829c8ddc37cfbf275fa",
+  "labels": {
+    "zh": [
+      "全部问题",
+      "账号",
+      "登录",
+      "钱包功能",
+      "举报"
+    ],
+    "en": [
+      "All questions",
+      "Account",
+      "Login",
+      "Wallet features",
+      "Report"
+    ],
+    "hi": [
+      "सभी प्रश्न",
+      "खाता",
+      "लॉगिन",
+      "वॉलेट सुविधाएँ",
+      "रिपोर्ट"
+    ],
+    "id": [
+      "Semua pertanyaan",
+      "Akun",
+      "Login",
+      "Fitur dompet",
+      "Laporkan"
+    ]
+  },
+  "icon_source": "G:/26.11.05-官网优化/举报图标备选/举报（圆形警示）-report.svg",
+  "scope": "Only sidebar labels and final report icon; category keys and right-hand content unchanged."
+}

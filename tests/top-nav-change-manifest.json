@@ -1,0 +1,139 @@
+{
+  "source": "Bangbo-本地-更改帮助界面.html",
+  "source_sha256": "d9092b83d88e00b1db07a7d483f45872fcc5d50aebc1f829c8ddc37cfbf275fa",
+  "output": "Bangbo-本地-更改顶部导航项.html",
+  "copy": {
+    "zh": {
+      "nav": [
+        "网络小说",
+        "浪漫故事",
+        "幻想世界",
+        "发现作者",
+        "轻松阅读"
+      ],
+      "scenes": [
+        [
+          "走进网络小说",
+          "探索 Bangbo 精选的网络小说，在文字中开启新的阅读时光。"
+        ],
+        [
+          "发现浪漫故事",
+          "从浪漫邂逅到慢慢靠近的感情，探索不同的爱情故事。"
+        ],
+        [
+          "走进幻想世界",
+          "跟随故事踏上冒险旅程，探索充满想象力的世界。"
+        ],
+        [
+          "发现新的作者",
+          "探索不同作者的故事，发现下一段想读的文字。"
+        ],
+        [
+          "享受阅读时光",
+          "翻开故事，跟随角色，享受每一页的阅读乐趣。"
+        ]
+      ]
+    },
+    "en": {
+      "nav": [
+        "Web novels",
+        "Romance",
+        "Fantasy",
+        "Authors",
+        "Easy reading"
+      ],
+      "scenes": [
+        [
+          "A world of web novels",
+          "Explore curated web novels on Bangbo and find your next story."
+        ],
+        [
+          "Discover romance",
+          "From whirlwind romance to slow-burning love, explore different love stories."
+        ],
+        [
+          "Fantasy worlds",
+          "Follow adventures into enchanting worlds and let your imagination wander."
+        ],
+        [
+          "Discover new authors",
+          "Explore stories by different authors and find your next read."
+        ],
+        [
+          "Enjoy a good read",
+          "Open a story, follow its characters and enjoy reading, one page at a time."
+        ]
+      ]
+    },
+    "hi": {
+      "nav": [
+        "वेब उपन्यास",
+        "रोमांस",
+        "कल्पना",
+        "लेखक",
+        "आसान पढ़ाई"
+      ],
+      "scenes": [
+        [
+          "वेब उपन्यास खोजें",
+          "Bangbo पर चुने हुए वेब उपन्यास पढ़ें और अपनी अगली कहानी खोजें।"
+        ],
+        [
+          "प्यार की कहानियाँ",
+          "नई मुलाकात से धीरे बढ़ते प्यार तक, अलग-अलग प्रेम कहानियाँ पढ़ें।"
+        ],
+        [
+          "कल्पना की दुनिया",
+          "रोमांचक कहानियों के साथ कल्पना की नई दुनिया में जाएँ।"
+        ],
+        [
+          "नए लेखक खोजें",
+          "अलग-अलग लेखकों की कहानियाँ खोजें और अपनी अगली किताब चुनें।"
+        ],
+        [
+          "पढ़ने का आनंद",
+          "कहानी खोलें, किरदारों के सफ़र को जानें और हर पन्ने का आनंद लें।"
+        ]
+      ]
+    },
+    "id": {
+      "nav": [
+        "Novel web",
+        "Romansa",
+        "Fantasi",
+        "Penulis",
+        "Mudah dibaca"
+      ],
+      "scenes": [
+        [
+          "Dunia novel web",
+          "Jelajahi novel web pilihan di Bangbo dan temukan cerita berikutnya."
+        ],
+        [
+          "Temukan romansa",
+          "Dari pertemuan romantis hingga cinta yang tumbuh perlahan, jelajahi kisah cinta."
+        ],
+        [
+          "Dunia fantasi",
+          "Ikuti petualangan ke dunia penuh imajinasi melalui cerita."
+        ],
+        [
+          "Temukan penulis baru",
+          "Jelajahi cerita dari beragam penulis dan temukan bacaan berikutnya."
+        ],
+        [
+          "Nikmati bacaan",
+          "Buka cerita, ikuti perjalanan para tokoh dan nikmati setiap halaman."
+        ]
+      ]
+    }
+  },
+  "icons": [
+    "readingBook",
+    "readingHeart",
+    "readingStars",
+    "readingPen",
+    "readingPage"
+  ],
+  "store": "https://play.google.com/store/apps/details?id=com.bangbo.app&hl=en"
+}

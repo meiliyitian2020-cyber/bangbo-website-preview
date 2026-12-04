@@ -1,9 +1,8 @@
-# 发布配置
+# 公开部署 · 2026-12-04
 
+- 公开评审：https://meiliyitian2020-cyber.github.io/bangbo-website-preview/?lang=zh
 - GitHub：https://github.com/meiliyitian2020-cyber/bangbo-website-preview
-- 分支：main
-- 托管：独立 GitHub Pages（公开，无 ChatGPT 登录依赖）
-- 评审入口：https://meiliyitian2020-cyber.github.io/bangbo-website-preview/?lang=zh
-- 工作流：.github/workflows/pages.yml；发布目录 dist。
-- 发布不需要其他产品的 Site ID、仓库凭证或配置。
-- 最终部署状态和匿名访问检查将在发布后记录。
+- 分支：main；GitHub Pages 工作流发布目录：public。
+- 发布来源：Bangbo-本地-更改顶部导航项.html，包含此前帮助页修改和关闭自动滚动。
+- 更新发布内容：运行 python prepare-public.py，然后提交并推送 main。
+- 旧单文件与 dist 保留，没有覆盖其他产品。
