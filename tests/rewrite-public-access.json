@@ -1,0 +1,34 @@
+{
+  "url": "https://meiliyitian2020-cyber.github.io/bangbo-website-preview/?lang=zh&v=copy-20261208",
+  "status": 200,
+  "anonymousFreshContext": true,
+  "out": [
+    {
+      "lang": "zh",
+      "homepageCopy": true,
+      "helpCopy": true,
+      "browserTitle": true
+    },
+    {
+      "lang": "en",
+      "homepageCopy": true,
+      "helpCopy": true,
+      "browserTitle": true
+    },
+    {
+      "lang": "hi",
+      "homepageCopy": true,
+      "helpCopy": true,
+      "browserTitle": true
+    },
+    {
+      "lang": "id",
+      "homepageCopy": true,
+      "helpCopy": true,
+      "browserTitle": true
+    }
+  ],
+  "errors": [],
+  "commit": "22de48f6c4db25c447784edb9c5b26751cf6b48e",
+  "date": "2026-12-08"
+}

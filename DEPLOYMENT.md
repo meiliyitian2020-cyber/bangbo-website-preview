@@ -12,3 +12,7 @@
 成功工作流：https://github.com/meiliyitian2020-cyber/bangbo-website-preview/actions/runs/47307130292
 
 2026-12-08：四语言描述性文案改写；当前发布目录由 build-current.py 生成。评审地址沿用，无需登录。
+
+本次文案部署已成功：22de48f6c4db25c447784edb9c5b26751cf6b48e。
+工作流：https://github.com/meiliyitian2020-cyber/bangbo-website-preview/actions/runs/48002861423
+匿名访问核验：2026-12-08，HTTP 200；四语言首页、帮助问答及浏览器标题均为新文案，无脚本异常。见 tests/rewrite-public-access.json。
