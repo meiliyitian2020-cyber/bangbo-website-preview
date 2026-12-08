@@ -1,438 +1,438 @@
 {
   "en": {
-    "title": "Read a story.<br><em>Feel the joy.</em>",
-    "description": "Find romance and web novels on Bangbo. Get to know new authors, follow memorable characters and step into a world of stories.",
+    "title": "Read.<br><em>Find your joy.</em>",
+    "description": "Discover romance and web novels on Bangbo. Meet new authors, follow memorable characters and get lost in a world of stories.",
     "scenes": [
       [
-        "Open a web novel",
-        "Find your next story among Bangbo’s selected web novels."
+        "A world of web novels",
+        "Explore a varied collection of web novels, curated for fiction lovers. Let a new story carry you into a world of imagination."
       ],
       [
-        "A little romance",
-        "Explore love stories, from sudden sparks to feelings that grow slowly."
+        "Romance, your way",
+        "From forbidden love to whirlwind romance and slow-burning connections, discover stories for your next reading moment."
       ],
       [
-        "Worlds of fantasy",
-        "Go on an adventure through stories full of imagination."
+        "New adventures",
+        "Step into thrilling adventures and enchanting worlds. Follow a story beyond the everyday, one page at a time."
       ],
       [
-        "Meet new authors",
-        "Try stories from different writers and choose your next read."
+        "Discover new authors",
+        "Find new voices and explore their stories. Discover authors whose imagination gives you another reason to read."
       ],
       [
-        "The joy of reading",
-        "Follow the characters and enjoy the story as each page unfolds."
+        "Follow the characters",
+        "Meet memorable characters. Follow their journeys through love, desire and destiny."
       ]
     ],
     "nav": [
       "Web novels",
       "Romance",
-      "Fantasy",
+      "Adventure",
       "Authors",
-      "Easy reading"
+      "Characters"
     ],
-    "aboutTitle": "Another story.<br>A little extra joy.",
-    "aboutHeading": "For those<br>who love fiction.",
-    "aboutIntro": "Bangbo brings fiction lovers romance, web novels and stories that open up new worlds.",
+    "aboutTitle": "A new story.<br>A little more joy.",
+    "aboutHeading": "Made for<br>fiction lovers.",
+    "aboutIntro": "Bangbo is a novel reader for fiction enthusiasts, with romance, web novels and imaginative stories to explore.",
     "paragraphs": [
-      "Read selected web novels on Bangbo. Enjoy romance and adventure, get to know new authors and follow the characters you love.",
-      "Cooperation, user needs and new ideas matter to our team. Bangbo is operated by Woola Singapore Pte. Ltd."
+      "Bangbo offers a curated collection of web novels for fiction enthusiasts. Explore romance and adventure, discover new authors and follow your favorite characters.",
+      "Our team values cooperation, user needs and innovation. Bangbo is operated by Woola Singapore Pte. Ltd."
     ],
     "values": [
       [
-        "Explore together",
-        "Work with others to try new ideas and technology."
+        "Open cooperation",
+        "Explore new ideas and technology through cooperation."
       ],
       [
-        "Listen to readers",
-        "Understand user needs and make reading better."
+        "User orientation",
+        "Focus on user needs and improve the reading experience."
       ],
       [
-        "Keep trying",
-        "Keep learning and looking for new possibilities."
+        "Innovation-driven",
+        "Keep learning and exploring new possibilities."
       ]
     ],
-    "helpTitle": "Find answers.<br>Read on.",
-    "helpIntro": "Get answers about Bangbo downloads, accounts, purchases and privacy.",
-    "supportText": "Head to the help center for download, account and purchase guidance.",
-    "businessText": "Try the form to preview a general or collaboration inquiry. For support, use the official email.",
-    "pending": "This channel’s link still needs verification. Use the confirmed Google Play page or contact official support.",
-    "recharge": "The web recharge address is still unverified. This action will not start a payment.",
-    "policyPending": "We have not verified the official text for this policy. This entry is here for review; questions can go to the official support email.",
+    "helpTitle": "A little help.<br>Back to your story.",
+    "helpIntro": "Find guidance on downloading Bangbo, account questions, purchases and privacy.",
+    "supportText": "Find guidance on downloads, account access and purchase questions.",
+    "businessText": "Use the preview form for collaboration or general inquiries. To contact support, use the official email.",
+    "pending": "This destination has not been verified. Please use the confirmed Google Play listing or contact support.",
+    "recharge": "A Bangbo web recharge URL has not been verified. No payment will be initiated.",
+    "policyPending": "The official text for this policy has not been verified. This entry is retained for review; contact the official support email with questions.",
     "faqs": [
       [
         "account",
-        "Who can help with my account?",
-        "Email woola2024@gmail.com with the issue and your device details. Add your account ID if you have it. Keep passwords and verification codes private."
+        "Where can I ask about my account?",
+        "Contact woola2024@gmail.com with a description of your issue and device. Include your account identifier if available. Never send passwords or verification codes."
       ],
       [
         "account",
-        "How do I ask for my data to be deleted?",
-        "The official privacy policy sets out rights to access, correct and delete personal data. Ask support which process applies to your request."
+        "Can I request deletion of my data?",
+        "The official privacy policy describes rights to access, correct and delete personal data. Contact support for the process applicable to your request."
       ],
       [
         "account",
-        "How can I sign in?",
-        "See the choices offered in the current Bangbo app. This site cannot sign you in or recover an account. Contact support for help."
+        "Which sign-in options are available?",
+        "Check the options shown in the current Bangbo app. This website does not provide account sign-in or recovery. Contact support if you need help."
       ],
       [
         "payment",
-        "Can I recharge on the website?",
-        "This review has no verified web recharge destination. Please use the official choices provided in the app."
+        "Is web recharge connected?",
+        "No verified web recharge destination is configured in this review. Use only the official options available in the app."
       ],
       [
         "payment",
-        "Who can help with a purchase?",
-        "Save your receipt and transaction reference, then contact official support. Keep sensitive payment details hidden. This review cannot handle payments or refunds."
+        "Where can I ask about a purchase?",
+        "Keep the receipt and transaction reference and contact official support. Hide sensitive payment details. This review does not process payments or refunds."
       ],
       [
         "safety",
-        "Where is the official privacy policy?",
-        "Go to Safety & rules and open Privacy Policy. You can read the published English text and follow its official source link."
+        "Where can I read the official privacy policy?",
+        "Open Privacy Policy in Safety & rules. The public English text is preserved with a link to its official source."
       ],
       [
         "safety",
-        "What should I know about age limits?",
-        "Google Play lists a Teen rating, while the published privacy policy says the service is not for under-18s. As these differ, check the applicable official terms before use."
+        "What age information should I check?",
+        "Google Play rates the app Teen; the published privacy policy states the service is not for users under 18. These sources differ. Read the applicable official terms before using the app."
       ],
       [
         "download",
-        "How do I get Bangbo?",
-        "The Google Play button leads to Bangbo Read&Joy by WoolaTeam, package com.bangbo.app. The other download channels have not been verified."
+        "Where can I download Bangbo?",
+        "The Google Play button opens Bangbo Read&Joy by WoolaTeam, package com.bangbo.app. Other download channels remain unverified."
       ],
       [
         "download",
-        "Where do I change the site language?",
-        "Choose a language in the navigation. Language choices inside the app are managed separately."
+        "How do I change the language?",
+        "Use the language selector in the navigation. App language options are managed separately."
       ]
     ],
-    "downloadText": "Find the joy of reading on Bangbo."
+    "downloadText": "Read & Joy. Discover Bangbo."
   },
   "zh": {
-    "title": "读个故事，<br><em>收获快乐。</em>",
-    "description": "来 Bangbo 读浪漫故事与网络小说，认识新作者，跟随难忘的角色，一起走进想象中的世界。",
+    "title": "翻开故事，<br><em>读出快乐。</em>",
+    "description": "在 Bangbo 探索浪漫故事与网络小说。发现新作者，跟随难忘的角色，走进充满想象力的故事世界。",
     "scenes": [
       [
-        "翻开网络小说",
-        "从 Bangbo 精选的网络小说里，找到下一段想读的故事。"
+        "走进网络小说",
+        "探索为小说爱好者精选的网络小说，让一个新的故事带你进入充满想象力的世界。"
       ],
       [
-        "读一段浪漫",
-        "邂逅时的心动，慢慢靠近的感情，都藏在不同的爱情故事里。"
+        "发现心动故事",
+        "从禁忌之恋、浪漫邂逅到细水长流的感情，在多样的爱情故事中找到下一段阅读时光。"
       ],
       [
-        "探索幻想世界",
-        "随故事去冒险，走进充满想象力的世界。"
+        "翻开冒险篇章",
+        "踏上惊险的旅程，探索奇妙的世界。跟随故事的脚步，在一页页文字中发现日常之外的精彩。"
       ],
       [
-        "遇见新的作者",
-        "换一位作者，读一段故事，找到接下来想读的文字。"
+        "发现新的作者",
+        "遇见新的文字与声音，探索不同作者笔下的故事，让想象力为下一次阅读带来灵感。"
       ],
       [
-        "读出故事的乐趣",
-        "跟着角色读下去，享受每一页带来的快乐。"
+        "跟随喜爱的角色",
+        "认识难忘的角色，跟随他们经历爱情与命运。"
       ]
     ],
     "nav": [
       "网络小说",
       "浪漫故事",
-      "幻想世界",
+      "冒险篇章",
       "发现作者",
-      "轻松阅读"
+      "故事角色"
     ],
-    "aboutTitle": "多读个故事，<br>多一份快乐。",
-    "aboutHeading": "爱读小说，<br>就来翻翻看。",
-    "aboutIntro": "Bangbo 为小说爱好者带来浪漫故事与网络小说，让你在阅读中走进想象的世界。",
+    "aboutTitle": "新的故事，<br>多一点快乐。",
+    "aboutHeading": "为小说爱好者<br>打开故事世界。",
+    "aboutIntro": "Bangbo 是面向小说爱好者的阅读应用，提供浪漫故事与网络小说，带你探索充满想象力的世界。",
     "paragraphs": [
-      "在 Bangbo，读精选网络小说，感受爱情与冒险，认识新的作者，跟随你喜欢的角色走进故事。",
-      "团队重视开放合作、用户需求与不断创新，这些理念也写在原官网的介绍中。Bangbo 的运营主体为 Woola Singapore Pte. Ltd.。"
+      "Bangbo 为小说爱好者提供精选的网络小说。探索爱情与冒险，发现新作者，跟随喜爱的故事角色。",
+      "原官网介绍了团队对开放合作、用户需求与持续创新的重视。Bangbo 由 Woola Singapore Pte. Ltd. 运营。"
     ],
     "values": [
       [
-        "一起探索",
-        "携手合作，尝试新的想法和技术。"
+        "开放合作",
+        "通过合作探索新想法与技术应用。"
       ],
       [
-        "用心倾听",
-        "了解用户需要，让阅读体验更好。"
+        "关注用户",
+        "关注用户需求，持续改进阅读体验。"
       ],
       [
-        "不断尝试",
-        "保持学习，发现更多新的可能。"
+        "持续创新",
+        "不断学习，探索新的可能。"
       ]
     ],
-    "helpTitle": "解开疑问，<br>接着读故事。",
-    "helpIntro": "下载、账号、购买与隐私问题，这里有解答。",
-    "supportText": "下载、账号和购买方面的帮助，请到帮助中心查看。",
-    "businessText": "合作及其他咨询，可联系官方邮箱。",
-    "pending": "本渠道的链接仍待核实，请前往已确认的 Google Play 页面，或联系官方支持。",
-    "recharge": "网页充值地址仍待核实，此操作不会启动支付。",
-    "policyPending": "本项正式政策正文尚未核实，入口暂供评审。有疑问可联系官方支持邮箱。",
+    "helpTitle": "找到帮助，<br>继续阅读。",
+    "helpIntro": "查看下载、账号、购买与隐私问题。",
+    "supportText": "在帮助中心查看下载、账号和购买相关问题。",
+    "businessText": "合作或其他问题，请联系官方邮箱。",
+    "pending": "此渠道目的链接尚未核实，请使用已确认的 Google Play 页面，或联系官方支持。",
+    "recharge": "Bangbo 网页充值地址尚未核实，本次操作不会发起支付。",
+    "policyPending": "尚未核实本项独立正式政策正文。此入口保留供评审；如有疑问，请联系官方支持邮箱。",
     "faqs": [
       [
         "account",
-        "账号遇到问题，找谁咨询？",
-        "请将遇到的情况和设备信息发至 woola2024@gmail.com，如有账号标识也可提供。请勿发送密码或验证码。"
+        "账号问题可以联系谁？",
+        "请联系 woola2024@gmail.com，说明问题和设备信息；如有账号标识可一并提供。不要发送密码或验证码。"
       ],
       [
         "account",
-        "如何提出删除个人数据的申请？",
-        "官方隐私政策中列有访问、更正和删除个人数据的权利。具体申请流程请联系官方支持确认。"
+        "可以申请删除个人数据吗？",
+        "官方隐私政策说明了访问、更正及删除个人数据的权利。请联系官方支持确认适用于你的处理流程。"
       ],
       [
         "account",
-        "可以通过哪些方式登录？",
-        "以当前 Bangbo 应用内显示的选项为准。本站不提供登录或账号恢复；如需协助，请联系支持。"
+        "有哪些登录方式？",
+        "请以当前 Bangbo 应用显示的选项为准。此网站不提供登录或账号恢复服务；需要帮助时请联系支持。"
       ],
       [
         "payment",
-        "现在能在网页充值吗？",
-        "此评审版尚未配置经核实的网页充值地址。请使用应用内提供的官方选项。"
+        "网页充值接通了吗？",
+        "本评审版没有配置已核实的网页充值地址。请仅使用应用内提供的官方选项。"
       ],
       [
         "payment",
-        "购买方面有疑问怎么办？",
-        "请保存收据与交易编号，隐去敏感付款信息后联系官方支持。此评审版不会处理支付或退款。"
+        "购买问题如何咨询？",
+        "保留收据和交易编号，隐藏敏感付款信息后联系官方支持。本评审版不处理支付或退款。"
       ],
       [
         "safety",
-        "正式隐私政策从哪里看？",
-        "进入安全与政策，打开隐私政策即可查看公开英文正文，页面也提供官方来源链接。"
+        "在哪里查看正式隐私政策？",
+        "通过安全与政策中的隐私政策入口查看，页面保留公开英文正文，并附官方来源链接。"
       ],
       [
         "safety",
-        "使用前，年龄规定要注意什么？",
-        "Google Play 评级为青少年，公开隐私政策却说明服务不面向未满 18 岁用户。两处表述不同，请在使用前查阅适用的正式条款。"
+        "使用前应核对哪些年龄信息？",
+        "Google Play 的内容评级为青少年，公开隐私政策则说明服务不面向未满 18 岁用户。两处口径存在差异，使用前请阅读适用的正式条款。"
       ],
       [
         "download",
-        "Bangbo 的下载入口在哪里？",
-        "Google Play 按钮会打开 WoolaTeam 发布的 Bangbo Read&Joy，包名为 com.bangbo.app。其他下载渠道尚未核实。"
+        "在哪里下载 Bangbo？",
+        "Google Play 按钮指向 WoolaTeam 的 Bangbo Read&Joy，包名 com.bangbo.app。其他下载渠道暂未核实。"
       ],
       [
         "download",
-        "网站语言在哪里切换？",
-        "在导航中选择所需语言即可。应用内的语言选项需另行设置。"
+        "如何切换网站语言？",
+        "使用导航中的语言选择器。应用本身的语言选项需在应用内另行查看。"
       ]
     ],
-    "downloadText": "在 Bangbo，享受阅读的快乐。"
+    "downloadText": "打开 Bangbo，读出快乐。"
   },
   "hi": {
-    "title": "कहानी पढ़ें।<br><em>खुशी महसूस करें।</em>",
-    "description": "Bangbo पर रोमांस और वेब उपन्यास पढ़ें। नए लेखकों से परिचित हों और यादगार किरदारों की कहानियों में खो जाएँ।",
+    "title": "पढ़ें।<br><em>खुशी पाएँ।</em>",
+    "description": "Bangbo पर रोमांस और वेब उपन्यास खोजें। नए लेखक और यादगार किरदारों की कहानियाँ पढ़ें।",
     "scenes": [
       [
-        "वेब उपन्यास पढ़ें",
-        "Bangbo के चुने हुए वेब उपन्यासों में अपनी अगली कहानी पाएँ।"
+        "वेब उपन्यास खोजें",
+        "कथा प्रेमियों के लिए चुने गए वेब उपन्यास पढ़ें। एक नई कहानी के साथ कल्पना की दुनिया में जाएँ।"
       ],
       [
-        "प्यार के किस्से",
-        "पहली मुलाकात की खुशी से धीरे बढ़ते प्यार तक, अलग कहानियाँ पढ़ें।"
+        "प्यार की कहानियाँ",
+        "वर्जित प्रेम से लेकर धीरे बढ़ते रिश्तों तक, रोमांस की अलग-अलग कहानियाँ खोजें।"
       ],
       [
-        "कल्पना का सफ़र",
-        "कहानियों के साथ रोमांच और कल्पना की दुनिया में जाएँ।"
+        "रोमांच की दुनिया",
+        "रोमांचक यात्राओं और कल्पना की दुनिया में जाएँ। हर पन्ने के साथ नई कहानी जानें।"
       ],
       [
-        "नए लेखकों से मिलें",
-        "अलग लेखकों की कहानियाँ पढ़कर अपनी अगली पसंद खोजें।"
+        "नए लेखक खोजें",
+        "नई आवाज़ें और उनके लिखे उपन्यास खोजें। लेखकों की कल्पना के साथ अपनी अगली कहानी पाएँ।"
       ],
       [
-        "हर पन्ने में खुशी",
-        "किरदारों के साथ आगे बढ़ें और कहानी का आनंद लेते रहें।"
+        "किरदारों का सफ़र",
+        "यादगार किरदारों के प्यार और तकदीर के सफ़र को पढ़ें। उन कहानियों में खो जाएँ जो याद रहती हैं।"
       ]
     ],
     "nav": [
-      "वेब उपन्यास",
+      "उपन्यास",
       "रोमांस",
-      "कल्पना",
+      "रोमांच",
       "लेखक",
-      "आसान पढ़ाई"
+      "किरदार"
     ],
-    "aboutTitle": "एक और कहानी।<br>थोड़ी और खुशी।",
-    "aboutHeading": "कहानियाँ पसंद हैं?<br>यहाँ पढ़ें।",
-    "aboutIntro": "Bangbo कथा प्रेमियों के लिए रोमांस और वेब उपन्यास लेकर आता है।",
+    "aboutTitle": "नई कहानी।<br>थोड़ी और खुशी।",
+    "aboutHeading": "कथा प्रेमियों<br>के लिए।",
+    "aboutIntro": "Bangbo कथा प्रेमियों के लिए रोमांस और वेब उपन्यास पढ़ने का ऐप है।",
     "paragraphs": [
-      "Bangbo पर चुने हुए वेब उपन्यासों और रोमांस का आनंद लें। नए लेखकों को जानें और पसंदीदा किरदारों का सफ़र पढ़ें।",
-      "हम मिलकर काम करने और नए विचारों को महत्व देते हैं। Bangbo का संचालन Woola Singapore Pte. Ltd. करती है।"
+      "Bangbo पर चुने हुए वेब उपन्यास और रोमांस पढ़ें। नए लेखक और पसंदीदा किरदार खोजें।",
+      "हम सहयोग और नवाचार पर ध्यान देते हैं। संचालक Woola Singapore Pte. Ltd. है।"
     ],
     "values": [
       [
-        "साथ मिलकर खोजें",
-        "मिलकर नए विचारों और तकनीक को आज़माएँ।"
+        "खुला सहयोग",
+        "सहयोग से नए विचार और तकनीक खोजें।"
       ],
       [
-        "पाठकों की सुनें",
-        "ज़रूरतों को समझें और पढ़ने को बेहतर बनाएँ।"
+        "उपयोगकर्ता पहले",
+        "ज़रूरतों और पढ़ने के अनुभव पर ध्यान दें।"
       ],
       [
-        "कोशिश जारी रखें",
-        "सीखते रहें और नए अवसर तलाशें।"
+        "नवाचार",
+        "सीखते रहें और नई संभावनाएँ खोजें।"
       ]
     ],
-    "helpTitle": "जवाब पाएँ।<br>फिर कहानी पढ़ें।",
-    "helpIntro": "डाउनलोड, खाते, खरीद और गोपनीयता से जुड़े जवाब पाएँ।",
-    "supportText": "डाउनलोड, खाते और खरीद की जानकारी सहायता केंद्र में देखें।",
-    "businessText": "पूछताछ फ़ॉर्म की प्रक्रिया देखें। मदद के लिए आधिकारिक ईमेल पर संपर्क करें।",
-    "pending": "इस चैनल के लिंक की पुष्टि बाकी है। सत्यापित Google Play पेज खोलें या आधिकारिक सहायता से पूछें।",
-    "recharge": "वेब रिचार्ज पते की पुष्टि बाकी है। इससे भुगतान शुरू नहीं होगा।",
-    "policyPending": "इस नीति के आधिकारिक पाठ की पुष्टि नहीं हुई है। यह पेज समीक्षा के लिए है; सवाल आधिकारिक सहायता ईमेल पर भेजें।",
+    "helpTitle": "मदद पाएँ।<br>फिर पढ़ें।",
+    "helpIntro": "डाउनलोड, खाते, खरीद और गोपनीयता के सवालों की जानकारी पाएँ।",
+    "supportText": "डाउनलोड, खाते और खरीद के बारे में मदद पाएँ।",
+    "businessText": "पूछताछ फ़ॉर्म का प्रीव्यू देखें। सहायता के लिए आधिकारिक ईमेल इस्तेमाल करें।",
+    "pending": "इस लिंक की पुष्टि बाकी है। सत्यापित Google Play पेज या सहायता ईमेल इस्तेमाल करें।",
+    "recharge": "वेब रिचार्ज URL सत्यापित नहीं है। कोई भुगतान नहीं होगा।",
+    "policyPending": "इस नीति के आधिकारिक पाठ की पुष्टि बाकी है। सवालों के लिए आधिकारिक सहायता ईमेल से संपर्क करें।",
     "faqs": [
       [
         "account",
-        "खाते के सवाल किससे पूछें?",
-        "woola2024@gmail.com पर समस्या और डिवाइस की जानकारी दें। पासवर्ड या सत्यापन कोड न भेजें।"
+        "खाते के लिए मदद कहाँ मिलेगी?",
+        "woola2024@gmail.com पर समस्या और डिवाइस की जानकारी भेजें। पासवर्ड या कोड न भेजें।"
       ],
       [
         "account",
-        "अपना डेटा हटवाने के लिए क्या करें?",
-        "आधिकारिक गोपनीयता नीति व्यक्तिगत डेटा से जुड़े अधिकार बताती है। लागू प्रक्रिया जानने के लिए सहायता से पूछें।"
+        "डेटा मिटाने का अनुरोध कैसे करें?",
+        "आधिकारिक गोपनीयता नीति में व्यक्तिगत डेटा के अधिकार बताए गए हैं। प्रक्रिया के लिए सहायता से संपर्क करें।"
       ],
       [
         "account",
-        "लॉगिन के कौन से विकल्प हैं?",
-        "अभी के Bangbo ऐप में दिख रहे विकल्प देखें। यह वेबसाइट लॉगिन या खाता वापस पाने की सुविधा नहीं देती।"
+        "साइन इन के कौन से तरीके हैं?",
+        "वर्तमान Bangbo ऐप में उपलब्ध विकल्प देखें। यह वेबसाइट साइन इन या खाता रिकवरी नहीं करती।"
       ],
       [
         "payment",
-        "क्या वेबसाइट से रिचार्ज कर सकते हैं?",
-        "इस प्रीव्यू में वेब रिचार्ज का सत्यापित लिंक नहीं है। ऐप में दिए आधिकारिक विकल्प ही इस्तेमाल करें।"
+        "क्या वेब रिचार्ज जुड़ा है?",
+        "इस प्रीव्यू में सत्यापित वेब रिचार्ज लिंक नहीं है। ऐप के आधिकारिक विकल्प देखें।"
       ],
       [
         "payment",
-        "खरीद के बारे में किससे पूछें?",
-        "रसीद और लेनदेन संदर्भ सुरक्षित रखें और सहायता से संपर्क करें। भुगतान की संवेदनशील जानकारी छिपाएँ।"
+        "खरीद की मदद कैसे पाएँ?",
+        "रसीद और लेनदेन संदर्भ के साथ सहायता से संपर्क करें। संवेदनशील भुगतान विवरण छिपाएँ।"
       ],
       [
         "safety",
-        "आधिकारिक गोपनीयता नीति कहाँ पढ़ें?",
-        "सुरक्षा पेज से गोपनीयता नीति खोलें। वहाँ अंग्रेज़ी का आधिकारिक पाठ और उसके स्रोत का लिंक है।"
+        "गोपनीयता नीति कहाँ है?",
+        "सुरक्षा पेज से आधिकारिक अंग्रेज़ी गोपनीयता नीति और उसका स्रोत खोलें।"
       ],
       [
         "safety",
-        "उम्र की शर्तों में क्या ध्यान रखें?",
-        "Google Play की रेटिंग Teen है, जबकि गोपनीयता नीति सेवा को 18 से कम उम्र के लिए नहीं बताती। दोनों अलग हैं; लागू शर्तें पढ़ें।"
+        "उम्र की जानकारी क्या है?",
+        "Google Play पर Teen रेटिंग है; गोपनीयता नीति 18 से कम उम्र के लिए सेवा नहीं बताती। अंतर है; लागू शर्तें पढ़ें।"
       ],
       [
         "download",
-        "Bangbo का डाउनलोड कहाँ मिलेगा?",
-        "Google Play पर WoolaTeam का Bangbo Read&Joy खोलें। पैकेज com.bangbo.app है; बाकी चैनल सत्यापित नहीं हैं।"
+        "Bangbo कहाँ डाउनलोड करें?",
+        "Google Play पर WoolaTeam का Bangbo Read&Joy, पैकेज com.bangbo.app खोलें। अन्य लिंक सत्यापित नहीं हैं।"
       ],
       [
         "download",
-        "साइट की भाषा कहाँ बदलें?",
-        "नेविगेशन से अपनी भाषा चुनें। ऐप की भाषा अलग से चुनी जाती है।"
+        "वेबसाइट भाषा कैसे बदलें?",
+        "नेविगेशन में भाषा चुनें। ऐप की भाषा अलग से प्रबंधित होती है।"
       ]
     ],
-    "downloadText": "Bangbo के साथ पढ़ने की खुशी पाएँ।"
+    "downloadText": "Bangbo पर पढ़ें और खुश रहें।"
   },
   "id": {
-    "title": "Baca.<br><em>Senang rasanya.</em>",
-    "description": "Nikmati romansa dan novel web di Bangbo. Kenali penulis baru dan ikuti cerita para tokoh yang berkesan.",
+    "title": "Baca.<br><em>Raih sukacita.</em>",
+    "description": "Jelajahi romansa dan novel web di Bangbo. Temukan penulis baru dan ikuti kisah tokoh yang berkesan.",
     "scenes": [
       [
-        "Buka novel web",
-        "Temukan cerita berikutnya di antara novel web pilihan Bangbo."
+        "Dunia novel web",
+        "Jelajahi koleksi novel web pilihan untuk pencinta fiksi. Masuki dunia imajinasi lewat cerita baru."
       ],
       [
-        "Kisah penuh cinta",
-        "Jelajahi kisah cinta, dari pertemuan romantis hingga rasa yang tumbuh perlahan."
+        "Romansa pilihanmu",
+        "Dari cinta terlarang hingga hubungan yang tumbuh perlahan, temukan kisah untuk waktu membacamu."
       ],
       [
-        "Dunia imajinasi",
-        "Ikuti petualangan lewat cerita yang penuh imajinasi."
+        "Kisah petualangan",
+        "Masuki petualangan mendebarkan dan dunia penuh imajinasi. Ikuti kisah baru, halaman demi halaman."
       ],
       [
-        "Kenali penulis baru",
-        "Coba cerita dari penulis berbeda dan pilih bacaan selanjutnya."
+        "Temukan penulis baru",
+        "Jelajahi suara baru dan cerita mereka. Temukan penulis yang menginspirasi bacaan berikutnya."
       ],
       [
-        "Senangnya membaca",
-        "Ikuti para tokoh dan nikmati cerita dari halaman ke halaman."
+        "Ikuti para tokoh",
+        "Kenali tokoh yang berkesan dan ikuti perjalanan cinta serta takdir mereka. Nikmati kisah yang membekas."
       ]
     ],
     "nav": [
       "Novel web",
       "Romansa",
-      "Fantasi",
+      "Petualangan",
       "Penulis",
-      "Mudah dibaca"
+      "Tokoh"
     ],
-    "aboutTitle": "Satu cerita lagi.<br>Satu lagi kesenangan.",
-    "aboutHeading": "Suka fiksi?<br>Mari membaca.",
-    "aboutIntro": "Bangbo menghadirkan romansa dan novel web untuk para pencinta cerita.",
+    "aboutTitle": "Cerita baru.<br>Lebih banyak sukacita.",
+    "aboutHeading": "Untuk<br>pencinta fiksi.",
+    "aboutIntro": "Bangbo adalah aplikasi pembaca novel bagi pencinta fiksi, romansa dan cerita web.",
     "paragraphs": [
-      "Baca novel web pilihan di Bangbo. Nikmati romansa dan petualangan, kenali penulis baru, lalu ikuti perjalanan tokoh favorit.",
-      "Menurut situs resmi, tim mengutamakan kerja sama, kebutuhan pengguna dan ide baru. Bangbo dioperasikan oleh Woola Singapore Pte. Ltd."
+      "Bangbo menghadirkan koleksi novel web pilihan. Jelajahi romansa dan petualangan, temukan penulis baru dan ikuti tokoh favorit.",
+      "Situs resmi menjelaskan fokus tim pada kerja sama, kebutuhan pengguna dan inovasi. Bangbo dioperasikan oleh Woola Singapore Pte. Ltd."
     ],
     "values": [
       [
-        "Jelajahi bersama",
-        "Bekerja sama untuk mencoba ide dan teknologi baru."
+        "Kerja sama terbuka",
+        "Jelajahi ide dan teknologi lewat kerja sama."
       ],
       [
-        "Dengarkan pembaca",
-        "Pahami kebutuhan pengguna agar membaca lebih nyaman."
+        "Fokus pengguna",
+        "Perhatikan kebutuhan dan pengalaman membaca."
       ],
       [
-        "Terus mencoba",
-        "Terus belajar dan mencari kemungkinan baru."
+        "Inovasi",
+        "Terus belajar dan temukan kemungkinan baru."
       ]
     ],
-    "helpTitle": "Ada jawaban.<br>Baca lagi.",
-    "helpIntro": "Jawaban seputar unduhan, akun, pembelian dan privasi Bangbo.",
-    "supportText": "Kunjungi pusat bantuan untuk unduhan, akun dan pembelian.",
-    "businessText": "Lihat alur formulir pertanyaan. Untuk bantuan, gunakan email resmi.",
-    "pending": "Tautan kanal ini masih perlu diverifikasi. Buka halaman Google Play terverifikasi atau hubungi dukungan resmi.",
-    "recharge": "Alamat isi ulang web belum terverifikasi. Tindakan ini tidak memulai pembayaran.",
-    "policyPending": "Teks resmi kebijakan ini belum kami verifikasi. Entri ini untuk tinjauan; pertanyaan dapat dikirim ke email dukungan resmi.",
+    "helpTitle": "Temukan bantuan.<br>Kembali membaca.",
+    "helpIntro": "Panduan unduhan, akun, pembelian dan privasi Bangbo.",
+    "supportText": "Temukan bantuan unduhan, akses akun dan pembelian.",
+    "businessText": "Tinjau formulir pertanyaan. Hubungi email resmi untuk bantuan.",
+    "pending": "Tujuan ini belum terverifikasi. Gunakan halaman Google Play terverifikasi atau hubungi dukungan.",
+    "recharge": "URL isi ulang web belum terverifikasi. Tidak ada pembayaran yang dimulai.",
+    "policyPending": "Teks resmi kebijakan ini belum terverifikasi. Entri ini tersedia untuk tinjauan; hubungi email dukungan resmi.",
     "faqs": [
       [
         "account",
-        "Siapa yang bisa membantu soal akun?",
-        "Kirim masalah dan informasi perangkat ke woola2024@gmail.com. Jangan sertakan kata sandi atau kode verifikasi."
+        "Di mana saya meminta bantuan akun?",
+        "Hubungi woola2024@gmail.com dengan masalah dan informasi perangkat. Jangan kirim kata sandi atau kode verifikasi."
       ],
       [
         "account",
-        "Bagaimana mengajukan penghapusan data?",
-        "Kebijakan privasi resmi menjelaskan hak atas data pribadi. Tanyakan proses yang berlaku kepada dukungan."
+        "Bisakah saya meminta penghapusan data?",
+        "Kebijakan privasi resmi menjelaskan hak terkait data pribadi. Hubungi dukungan untuk proses yang berlaku."
       ],
       [
         "account",
-        "Apa saja cara untuk login?",
-        "Lihat pilihan di aplikasi Bangbo saat ini. Situs ini tidak menyediakan login atau pemulihan akun."
+        "Apa pilihan masuk yang tersedia?",
+        "Periksa pilihan pada aplikasi Bangbo saat ini. Situs ini tidak menyediakan masuk atau pemulihan akun."
       ],
       [
         "payment",
-        "Bisakah isi ulang lewat situs?",
-        "Pratinjau ini belum memiliki tautan isi ulang web terverifikasi. Gunakan pilihan resmi dalam aplikasi."
+        "Apakah isi ulang web terhubung?",
+        "Belum ada URL isi ulang terverifikasi di pratinjau ini. Gunakan pilihan resmi dalam aplikasi."
       ],
       [
         "payment",
-        "Ke mana bertanya soal pembelian?",
-        "Simpan bukti pembelian dan referensi transaksi, lalu hubungi dukungan. Sembunyikan informasi pembayaran yang sensitif."
+        "Bagaimana meminta bantuan pembelian?",
+        "Simpan bukti dan referensi transaksi lalu hubungi dukungan. Sembunyikan detail pembayaran sensitif."
       ],
       [
         "safety",
-        "Di mana membaca kebijakan privasi resmi?",
-        "Buka Kebijakan Privasi melalui halaman keamanan. Tersedia teks bahasa Inggris dan tautan ke sumber resminya."
+        "Di mana kebijakan privasi resmi?",
+        "Buka Kebijakan Privasi dari halaman keamanan untuk teks bahasa Inggris dan tautan sumber resmi."
       ],
       [
         "safety",
-        "Apa yang perlu diketahui soal usia?",
-        "Google Play memberi peringkat Teen, tetapi kebijakan privasi menyebut layanan bukan untuk usia di bawah 18. Karena berbeda, baca ketentuan resmi yang berlaku."
+        "Apa informasi usia yang perlu diperiksa?",
+        "Google Play memberi peringkat Teen; kebijakan privasi menyebut layanan bukan untuk usia di bawah 18. Ada perbedaan; baca ketentuan resmi yang berlaku."
       ],
       [
         "download",
-        "Bagaimana mendapatkan Bangbo?",
-        "Buka Bangbo Read&Joy dari WoolaTeam di Google Play, dengan paket com.bangbo.app. Kanal lain belum terverifikasi."
+        "Di mana mengunduh Bangbo?",
+        "Buka Bangbo Read&Joy oleh WoolaTeam di Google Play, paket com.bangbo.app. Kanal lain belum terverifikasi."
       ],
       [
         "download",
-        "Di mana mengubah bahasa situs?",
-        "Pilih bahasa pada navigasi. Pilihan bahasa di aplikasi diatur secara terpisah."
+        "Bagaimana mengganti bahasa situs?",
+        "Gunakan pilihan bahasa di navigasi. Bahasa aplikasi dikelola terpisah."
       ]
     ],
-    "downloadText": "Rasakan serunya membaca di Bangbo."
+    "downloadText": "Baca dan nikmati Bangbo."
   }
 }

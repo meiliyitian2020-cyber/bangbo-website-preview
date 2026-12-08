@@ -1,0 +1,82 @@
+{
+  "zh": {
+    "about.title": "再读个故事，<br>再添一份快乐。",
+    "about.heading": "为爱读小说的人，<br>打开故事世界。",
+    "about.values": [
+      [
+        "一起探索",
+        "携手合作，尝试新想法与技术应用。"
+      ],
+      [
+        "以用户为先",
+        "了解用户需要，让阅读体验更好。"
+      ],
+      [
+        "边学边创新",
+        "持续学习，尝试更多新的可能。"
+      ]
+    ],
+    "home.downloadTitle": "读一个故事，<br><em>添一份快乐。</em>",
+    "footer.tagline": "享受阅读的快乐"
+  },
+  "en": {
+    "about.title": "Another story.<br>A little extra joy.",
+    "about.heading": "For readers<br>who love fiction.",
+    "about.values": [
+      [
+        "Work together",
+        "Work together to explore new ideas and technology."
+      ],
+      [
+        "Put users first",
+        "Understand user needs and make reading better."
+      ],
+      [
+        "Keep exploring",
+        "Keep learning and looking for new possibilities."
+      ]
+    ],
+    "home.downloadTitle": "Read.<br><em>Enjoy the story.</em>",
+    "footer.tagline": "Enjoy reading."
+  },
+  "hi": {
+    "about.title": "एक और कहानी।<br>थोड़ी और खुशी।",
+    "about.heading": "कहानी पसंद है?<br>यह आपके लिए है।",
+    "about.values": [
+      [
+        "मिलकर काम करें",
+        "मिलकर नए विचारों और तकनीक को आज़माएँ।"
+      ],
+      [
+        "पाठकों की सुनें",
+        "ज़रूरतों को समझें और पढ़ने को बेहतर बनाएँ।"
+      ],
+      [
+        "सीखें और नया करें",
+        "सीखते रहें और नई संभावनाएँ तलाशें।"
+      ]
+    ],
+    "home.downloadTitle": "कहानी पढ़ें।<br><em>खुशी महसूस करें।</em>",
+    "footer.tagline": "पढ़ने का आनंद लें।"
+  },
+  "id": {
+    "about.title": "Cerita baru.<br>Tambah rasa senang.",
+    "about.heading": "Untuk pembaca<br>yang suka fiksi.",
+    "about.values": [
+      [
+        "Jelajahi bersama",
+        "Bekerja sama untuk mencoba ide dan teknologi baru."
+      ],
+      [
+        "Utamakan pengguna",
+        "Pahami kebutuhan pengguna agar membaca lebih nyaman."
+      ],
+      [
+        "Terus berinovasi",
+        "Terus belajar dan mencari kemungkinan baru."
+      ]
+    ],
+    "home.downloadTitle": "Baca.<br><em>Senang rasanya.</em>",
+    "footer.tagline": "Nikmati membaca."
+  }
+}

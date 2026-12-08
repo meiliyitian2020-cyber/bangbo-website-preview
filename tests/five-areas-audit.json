@@ -1,0 +1,213 @@
+{
+  "baseline_commit": "255d79df210750285459fb444dc2fd2e6ed6ff24",
+  "allowed_fields": [
+    "about.heading",
+    "about.title",
+    "about.values",
+    "footer.tagline",
+    "home.downloadTitle"
+  ],
+  "changes": [
+    {
+      "path": "en.home.downloadTitle",
+      "before": "Read.<br><em>Find your joy.</em>",
+      "after": "Read.<br><em>Enjoy the story.</em>"
+    },
+    {
+      "path": "en.footer.tagline",
+      "before": "Read & Joy",
+      "after": "Enjoy reading."
+    },
+    {
+      "path": "en.about.title",
+      "before": "A new story.<br>A little more joy.",
+      "after": "Another story.<br>A little extra joy."
+    },
+    {
+      "path": "en.about.heading",
+      "before": "Made for<br>fiction lovers.",
+      "after": "For readers<br>who love fiction."
+    },
+    {
+      "path": "en.about.values.0.0",
+      "before": "Open cooperation",
+      "after": "Work together"
+    },
+    {
+      "path": "en.about.values.0.1",
+      "before": "Explore new ideas and technology through cooperation.",
+      "after": "Work together to explore new ideas and technology."
+    },
+    {
+      "path": "en.about.values.1.0",
+      "before": "User orientation",
+      "after": "Put users first"
+    },
+    {
+      "path": "en.about.values.1.1",
+      "before": "Focus on user needs and improve the reading experience.",
+      "after": "Understand user needs and make reading better."
+    },
+    {
+      "path": "en.about.values.2.0",
+      "before": "Innovation-driven",
+      "after": "Keep exploring"
+    },
+    {
+      "path": "en.about.values.2.1",
+      "before": "Keep learning and exploring new possibilities.",
+      "after": "Keep learning and looking for new possibilities."
+    },
+    {
+      "path": "zh.home.downloadTitle",
+      "before": "翻开故事，<br><em>读出快乐。</em>",
+      "after": "读一个故事，<br><em>添一份快乐。</em>"
+    },
+    {
+      "path": "zh.footer.tagline",
+      "before": "Read & Joy",
+      "after": "享受阅读的快乐"
+    },
+    {
+      "path": "zh.about.title",
+      "before": "新的故事，<br>多一点快乐。",
+      "after": "再读个故事，<br>再添一份快乐。"
+    },
+    {
+      "path": "zh.about.heading",
+      "before": "为小说爱好者<br>打开故事世界。",
+      "after": "为爱读小说的人，<br>打开故事世界。"
+    },
+    {
+      "path": "zh.about.values.0.0",
+      "before": "开放合作",
+      "after": "一起探索"
+    },
+    {
+      "path": "zh.about.values.0.1",
+      "before": "通过合作探索新想法与技术应用。",
+      "after": "携手合作，尝试新想法与技术应用。"
+    },
+    {
+      "path": "zh.about.values.1.0",
+      "before": "关注用户",
+      "after": "以用户为先"
+    },
+    {
+      "path": "zh.about.values.1.1",
+      "before": "关注用户需求，持续改进阅读体验。",
+      "after": "了解用户需要，让阅读体验更好。"
+    },
+    {
+      "path": "zh.about.values.2.0",
+      "before": "持续创新",
+      "after": "边学边创新"
+    },
+    {
+      "path": "zh.about.values.2.1",
+      "before": "不断学习，探索新的可能。",
+      "after": "持续学习，尝试更多新的可能。"
+    },
+    {
+      "path": "id.home.downloadTitle",
+      "before": "Baca.<br><em>Raih sukacita.</em>",
+      "after": "Baca.<br><em>Senang rasanya.</em>"
+    },
+    {
+      "path": "id.footer.tagline",
+      "before": "Read & Joy",
+      "after": "Nikmati membaca."
+    },
+    {
+      "path": "id.about.title",
+      "before": "Cerita baru.<br>Lebih banyak sukacita.",
+      "after": "Cerita baru.<br>Tambah rasa senang."
+    },
+    {
+      "path": "id.about.heading",
+      "before": "Untuk<br>pencinta fiksi.",
+      "after": "Untuk pembaca<br>yang suka fiksi."
+    },
+    {
+      "path": "id.about.values.0.0",
+      "before": "Kerja sama terbuka",
+      "after": "Jelajahi bersama"
+    },
+    {
+      "path": "id.about.values.0.1",
+      "before": "Jelajahi ide dan teknologi lewat kerja sama.",
+      "after": "Bekerja sama untuk mencoba ide dan teknologi baru."
+    },
+    {
+      "path": "id.about.values.1.0",
+      "before": "Fokus pengguna",
+      "after": "Utamakan pengguna"
+    },
+    {
+      "path": "id.about.values.1.1",
+      "before": "Perhatikan kebutuhan dan pengalaman membaca.",
+      "after": "Pahami kebutuhan pengguna agar membaca lebih nyaman."
+    },
+    {
+      "path": "id.about.values.2.0",
+      "before": "Inovasi",
+      "after": "Terus berinovasi"
+    },
+    {
+      "path": "id.about.values.2.1",
+      "before": "Terus belajar dan temukan kemungkinan baru.",
+      "after": "Terus belajar dan mencari kemungkinan baru."
+    },
+    {
+      "path": "hi.home.downloadTitle",
+      "before": "पढ़ें।<br><em>खुशी पाएँ।</em>",
+      "after": "कहानी पढ़ें।<br><em>खुशी महसूस करें।</em>"
+    },
+    {
+      "path": "hi.footer.tagline",
+      "before": "Read & Joy",
+      "after": "पढ़ने का आनंद लें।"
+    },
+    {
+      "path": "hi.about.title",
+      "before": "नई कहानी।<br>थोड़ी और खुशी।",
+      "after": "एक और कहानी।<br>थोड़ी और खुशी।"
+    },
+    {
+      "path": "hi.about.heading",
+      "before": "कथा प्रेमियों<br>के लिए।",
+      "after": "कहानी पसंद है?<br>यह आपके लिए है।"
+    },
+    {
+      "path": "hi.about.values.0.0",
+      "before": "खुला सहयोग",
+      "after": "मिलकर काम करें"
+    },
+    {
+      "path": "hi.about.values.0.1",
+      "before": "सहयोग से नए विचार और तकनीक खोजें।",
+      "after": "मिलकर नए विचारों और तकनीक को आज़माएँ।"
+    },
+    {
+      "path": "hi.about.values.1.0",
+      "before": "उपयोगकर्ता पहले",
+      "after": "पाठकों की सुनें"
+    },
+    {
+      "path": "hi.about.values.1.1",
+      "before": "ज़रूरतों और पढ़ने के अनुभव पर ध्यान दें।",
+      "after": "ज़रूरतों को समझें और पढ़ने को बेहतर बनाएँ।"
+    },
+    {
+      "path": "hi.about.values.2.0",
+      "before": "नवाचार",
+      "after": "सीखें और नया करें"
+    },
+    {
+      "path": "hi.about.values.2.1",
+      "before": "सीखते रहें और नई संभावनाएँ खोजें।",
+      "after": "सीखते रहें और नई संभावनाएँ तलाशें।"
+    }
+  ],
+  "everything_else_byte_identical": true
+}

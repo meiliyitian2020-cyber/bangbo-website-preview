@@ -1,0 +1,53 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "lang": "zh",
+      "diff": [],
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "diff": [],
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "lang": "hi",
+      "diff": [],
+      "issues": []
+    },
+    {
+      "width": 1440,
+      "lang": "id",
+      "diff": [],
+      "issues": []
+    },
+    {
+      "width": 390,
+      "lang": "zh",
+      "diff": [],
+      "issues": []
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "diff": [],
+      "issues": []
+    },
+    {
+      "width": 390,
+      "lang": "hi",
+      "diff": [],
+      "issues": []
+    },
+    {
+      "width": 390,
+      "lang": "id",
+      "diff": [],
+      "issues": []
+    }
+  ],
+  "errors": []
+}
