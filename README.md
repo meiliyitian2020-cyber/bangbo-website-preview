@@ -38,3 +38,11 @@
 ## 当前公开评审版
 
 2026-12-04：用户授权发布最新顶部导航项版本。工作流改为发布 `public/`；该目录由 `python prepare-public.py` 从最新单 HTML 复制生成。此前“仅本地”说明是历史操作记录。网址见 DEPLOYMENT.md。
+
+## 文案更新 · 2026-12-08
+
+当前文案统一保存于 `website-copy.json`，包含中、英、印地、印尼四语言。运行 `python build-current.py`（或 `npm run build`）会同步生成当前单文件、`dist/index.html` 与在线发布目录 `public/index.html`。
+
+`current-template.html` 是更新前的已确认结构快照，用于可重复构建；原文对照位于 `tests/copy-before-20261208.json`。旧帮助版和最早交付版保留作历史记录，不是当前发布入口。
+
+当前单文件：`Bangbo-文案改写-单文件.html`。正式协议、公司地址、邮箱、商店链接和通用操作词不在改写范围内。校验报告见 `tests/copy-rewrite-audit.json`、`rewrite-layout-results.json` 和 `rewrite-functional-results.json`。

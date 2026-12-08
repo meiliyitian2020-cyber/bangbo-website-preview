@@ -1,0 +1,1922 @@
+{
+  "changes": [
+    {
+      "path": "en.home.title",
+      "before": "Read.<br><em>Find your joy.</em>",
+      "after": "Read a story.<br><em>Feel the joy.</em>"
+    },
+    {
+      "path": "en.home.description",
+      "before": "Discover romance and web novels on Bangbo. Meet new authors, follow memorable characters and get lost in a world of stories.",
+      "after": "Find romance and web novels on Bangbo. Get to know new authors, follow memorable characters and step into a world of stories."
+    },
+    {
+      "path": "en.home.scenes.0.title",
+      "before": "A world of web novels",
+      "after": "Open a web novel"
+    },
+    {
+      "path": "en.home.scenes.0.description",
+      "before": "Explore curated web novels on Bangbo and find your next story.",
+      "after": "Find your next story among Bangbo’s selected web novels."
+    },
+    {
+      "path": "en.home.scenes.1.title",
+      "before": "Discover romance",
+      "after": "A little romance"
+    },
+    {
+      "path": "en.home.scenes.1.description",
+      "before": "From whirlwind romance to slow-burning love, explore different love stories.",
+      "after": "Explore love stories, from sudden sparks to feelings that grow slowly."
+    },
+    {
+      "path": "en.home.scenes.2.title",
+      "before": "Fantasy worlds",
+      "after": "Worlds of fantasy"
+    },
+    {
+      "path": "en.home.scenes.2.description",
+      "before": "Follow adventures into enchanting worlds and let your imagination wander.",
+      "after": "Go on an adventure through stories full of imagination."
+    },
+    {
+      "path": "en.home.scenes.3.title",
+      "before": "Discover new authors",
+      "after": "Meet new authors"
+    },
+    {
+      "path": "en.home.scenes.3.description",
+      "before": "Explore stories by different authors and find your next read.",
+      "after": "Try stories from different writers and choose your next read."
+    },
+    {
+      "path": "en.home.scenes.4.title",
+      "before": "Enjoy a good read",
+      "after": "The joy of reading"
+    },
+    {
+      "path": "en.home.scenes.4.description",
+      "before": "Open a story, follow its characters and enjoy reading, one page at a time.",
+      "after": "Follow the characters and enjoy the story as each page unfolds."
+    },
+    {
+      "path": "en.home.downloadTitle",
+      "before": "Read.<br><em>Find your joy.</em>",
+      "after": "Read a story.<br><em>Feel the joy.</em>"
+    },
+    {
+      "path": "en.home.downloadText",
+      "before": "Read & Joy. Discover Bangbo.",
+      "after": "Find the joy of reading on Bangbo."
+    },
+    {
+      "path": "en.footer.tagline",
+      "before": "Read & Joy",
+      "after": "Find joy in reading"
+    },
+    {
+      "path": "en.about.eyebrow",
+      "before": "A novel reader",
+      "after": "A place for novels"
+    },
+    {
+      "path": "en.about.title",
+      "before": "A new story.<br>A little more joy.",
+      "after": "Another story.<br>A little extra joy."
+    },
+    {
+      "path": "en.about.intro",
+      "before": "Bangbo is a novel reader for fiction enthusiasts, with romance, web novels and imaginative stories to explore.",
+      "after": "Bangbo brings fiction lovers romance, web novels and stories that open up new worlds."
+    },
+    {
+      "path": "en.about.heading",
+      "before": "Made for<br>fiction lovers.",
+      "after": "For those<br>who love fiction."
+    },
+    {
+      "path": "en.about.paragraphs.0",
+      "before": "Bangbo offers a curated collection of web novels for fiction enthusiasts. Explore romance and adventure, discover new authors and follow your favorite characters.",
+      "after": "Read selected web novels on Bangbo. Enjoy romance and adventure, get to know new authors and follow the characters you love."
+    },
+    {
+      "path": "en.about.paragraphs.1",
+      "before": "Our team values cooperation, user needs and innovation. Bangbo is operated by Woola Singapore Pte. Ltd.",
+      "after": "Cooperation, user needs and new ideas matter to our team. Bangbo is operated by Woola Singapore Pte. Ltd."
+    },
+    {
+      "path": "en.about.values.0.0",
+      "before": "Open cooperation",
+      "after": "Explore together"
+    },
+    {
+      "path": "en.about.values.0.1",
+      "before": "Explore new ideas and technology through cooperation.",
+      "after": "Work with others to try new ideas and technology."
+    },
+    {
+      "path": "en.about.values.1.0",
+      "before": "User orientation",
+      "after": "Listen to readers"
+    },
+    {
+      "path": "en.about.values.1.1",
+      "before": "Focus on user needs and improve the reading experience.",
+      "after": "Understand user needs and make reading better."
+    },
+    {
+      "path": "en.about.values.2.0",
+      "before": "Innovation-driven",
+      "after": "Keep trying"
+    },
+    {
+      "path": "en.about.values.2.1",
+      "before": "Keep learning and exploring new possibilities.",
+      "after": "Keep learning and looking for new possibilities."
+    },
+    {
+      "path": "en.help.eyebrow",
+      "before": "We’re here to help",
+      "after": "Let’s work it out"
+    },
+    {
+      "path": "en.help.title",
+      "before": "A little help.<br>Back to your story.",
+      "after": "Find answers.<br>Read on."
+    },
+    {
+      "path": "en.help.intro",
+      "before": "Find guidance on downloading Bangbo, account questions, purchases and privacy.",
+      "after": "Get answers about Bangbo downloads, accounts, purchases and privacy."
+    },
+    {
+      "path": "en.help.placeholder",
+      "before": "Search questions, e.g. recharge or account",
+      "after": "Look up a question, such as recharge or account"
+    },
+    {
+      "path": "en.help.none",
+      "before": "No matching questions. Try another word or contact support.",
+      "after": "Nothing matches yet. Try a different word or ask support."
+    },
+    {
+      "path": "en.help.more",
+      "before": "Still need a hand?",
+      "after": "More to ask?"
+    },
+    {
+      "path": "en.help.moreText",
+      "before": "Tell us what happened so we can understand your question.",
+      "after": "Describe what happened so we can better understand the issue."
+    },
+    {
+      "path": "en.help.preparation.title",
+      "before": "Before you contact support",
+      "after": "A few things to have ready"
+    },
+    {
+      "path": "en.help.preparation.all.0",
+      "before": "Choose the relevant question category.",
+      "after": "Pick the category that fits your question."
+    },
+    {
+      "path": "en.help.preparation.all.1",
+      "before": "Prepare your account ID and a brief description.",
+      "after": "Have your account ID and a short description ready."
+    },
+    {
+      "path": "en.help.preparation.account.0",
+      "before": "Choose the relevant question category.",
+      "after": "Pick the category that fits your question."
+    },
+    {
+      "path": "en.help.preparation.account.1",
+      "before": "Prepare your account ID and a brief description.",
+      "after": "Have your account ID and a short description ready."
+    },
+    {
+      "path": "en.help.preparation.payment.0",
+      "before": "Choose the relevant question category.",
+      "after": "Pick the category that fits your question."
+    },
+    {
+      "path": "en.help.preparation.payment.1",
+      "before": "Prepare your account ID and a brief description.",
+      "after": "Have your account ID and a short description ready."
+    },
+    {
+      "path": "en.help.preparation.safety.0",
+      "before": "Choose the relevant question category.",
+      "after": "Pick the category that fits your question."
+    },
+    {
+      "path": "en.help.preparation.safety.1",
+      "before": "Prepare your account ID and a brief description.",
+      "after": "Have your account ID and a short description ready."
+    },
+    {
+      "path": "en.help.preparation.download.0",
+      "before": "Choose the relevant question category.",
+      "after": "Pick the category that fits your question."
+    },
+    {
+      "path": "en.help.preparation.download.1",
+      "before": "Prepare your account ID and a brief description.",
+      "after": "Have your account ID and a short description ready."
+    },
+    {
+      "path": "en.faqs.0.1",
+      "before": "Where can I ask about my account?",
+      "after": "Who can help with my account?"
+    },
+    {
+      "path": "en.faqs.0.2",
+      "before": "Contact woola2024@gmail.com with a description of your issue and device. Include your account identifier if available. Never send passwords or verification codes.",
+      "after": "Email woola2024@gmail.com with the issue and your device details. Add your account ID if you have it. Keep passwords and verification codes private."
+    },
+    {
+      "path": "en.faqs.1.1",
+      "before": "Can I request deletion of my data?",
+      "after": "How do I ask for my data to be deleted?"
+    },
+    {
+      "path": "en.faqs.1.2",
+      "before": "The official privacy policy describes rights to access, correct and delete personal data. Contact support for the process applicable to your request.",
+      "after": "The official privacy policy sets out rights to access, correct and delete personal data. Ask support which process applies to your request."
+    },
+    {
+      "path": "en.faqs.2.1",
+      "before": "Which sign-in options are available?",
+      "after": "How can I sign in?"
+    },
+    {
+      "path": "en.faqs.2.2",
+      "before": "Check the options shown in the current Bangbo app. This website does not provide account sign-in or recovery. Contact support if you need help.",
+      "after": "See the choices offered in the current Bangbo app. This site cannot sign you in or recover an account. Contact support for help."
+    },
+    {
+      "path": "en.faqs.3.1",
+      "before": "Is web recharge connected?",
+      "after": "Can I recharge on the website?"
+    },
+    {
+      "path": "en.faqs.3.2",
+      "before": "No verified web recharge destination is configured in this review. Use only the official options available in the app.",
+      "after": "This review has no verified web recharge destination. Please use the official choices provided in the app."
+    },
+    {
+      "path": "en.faqs.4.1",
+      "before": "Where can I ask about a purchase?",
+      "after": "Who can help with a purchase?"
+    },
+    {
+      "path": "en.faqs.4.2",
+      "before": "Keep the receipt and transaction reference and contact official support. Hide sensitive payment details. This review does not process payments or refunds.",
+      "after": "Save your receipt and transaction reference, then contact official support. Keep sensitive payment details hidden. This review cannot handle payments or refunds."
+    },
+    {
+      "path": "en.faqs.5.1",
+      "before": "Where can I read the official privacy policy?",
+      "after": "Where is the official privacy policy?"
+    },
+    {
+      "path": "en.faqs.5.2",
+      "before": "Open Privacy Policy in Safety & rules. The public English text is preserved with a link to its official source.",
+      "after": "Go to Safety & rules and open Privacy Policy. You can read the published English text and follow its official source link."
+    },
+    {
+      "path": "en.faqs.6.1",
+      "before": "What age information should I check?",
+      "after": "What should I know about age limits?"
+    },
+    {
+      "path": "en.faqs.6.2",
+      "before": "Google Play rates the app Teen; the published privacy policy states the service is not for users under 18. These sources differ. Read the applicable official terms before using the app.",
+      "after": "Google Play lists a Teen rating, while the published privacy policy says the service is not for under-18s. As these differ, check the applicable official terms before use."
+    },
+    {
+      "path": "en.faqs.7.1",
+      "before": "Where can I download Bangbo?",
+      "after": "How do I get Bangbo?"
+    },
+    {
+      "path": "en.faqs.7.2",
+      "before": "The Google Play button opens Bangbo Read&Joy by WoolaTeam, package com.bangbo.app. Other download channels remain unverified.",
+      "after": "The Google Play button leads to Bangbo Read&Joy by WoolaTeam, package com.bangbo.app. The other download channels have not been verified."
+    },
+    {
+      "path": "en.faqs.8.1",
+      "before": "How do I change the language?",
+      "after": "Where do I change the site language?"
+    },
+    {
+      "path": "en.faqs.8.2",
+      "before": "Use the language selector in the navigation. App language options are managed separately.",
+      "after": "Choose a language in the navigation. Language choices inside the app are managed separately."
+    },
+    {
+      "path": "en.safety.eyebrow",
+      "before": "A more respectful place to connect",
+      "after": "Connect with respect"
+    },
+    {
+      "path": "en.safety.title",
+      "before": "Good company.<br>Shared responsibility.",
+      "after": "Good company.<br>Care we share."
+    },
+    {
+      "path": "en.safety.intro",
+      "before": "Find Bangbo terms, privacy information and policy entries awaiting confirmation.",
+      "after": "Bangbo terms, privacy details and policies awaiting confirmation."
+    },
+    {
+      "path": "en.safety.heading",
+      "before": "Know the rules.<br>Look out for each other.",
+      "after": "Read the rules.<br>Care for one another."
+    },
+    {
+      "path": "en.safety.description",
+      "before": "Keep the information you need within reach: from your privacy and platform terms to community conduct and ways to raise a concern.",
+      "after": "Find privacy details, platform terms, community guidance and ways to share a concern in one place."
+    },
+    {
+      "path": "en.policyDescriptions.terms",
+      "before": "The terms that apply to using Bangbo.",
+      "after": "What you agree to when using Bangbo."
+    },
+    {
+      "path": "en.policyDescriptions.privacy",
+      "before": "How information is handled on the platform.",
+      "after": "How we handle your information."
+    },
+    {
+      "path": "en.policyDescriptions.children",
+      "before": "Official text awaiting confirmation.",
+      "after": "The official text is still to be confirmed."
+    },
+    {
+      "path": "en.policyDescriptions.bullying",
+      "before": "A proposed home for anti-bullying guidance.",
+      "after": "A planned place for guidance on bullying."
+    },
+    {
+      "path": "en.policyDescriptions.cookies",
+      "before": "A proposed explanation of cookies and preference controls.",
+      "after": "Planned details on cookies and preference controls."
+    },
+    {
+      "path": "en.policyDescriptions.community",
+      "before": "A proposed guide to respectful participation.",
+      "after": "Planned guidance on taking part respectfully."
+    },
+    {
+      "path": "en.policyDescriptions.law",
+      "before": "A proposed entry point for authorized legal requests.",
+      "after": "A planned channel for authorized legal requests."
+    },
+    {
+      "path": "en.contact.eyebrow",
+      "before": "Let’s get in touch",
+      "after": "Start a conversation"
+    },
+    {
+      "path": "en.contact.title",
+      "before": "Good conversations<br>start with hello.",
+      "after": "Say hello.<br>Tell us what’s on your mind."
+    },
+    {
+      "path": "en.contact.intro",
+      "before": "Need a hand, or have something to share? Choose the right way to reach us.",
+      "after": "Looking for help or have an idea to share? Find a way to reach us here."
+    },
+    {
+      "path": "en.contact.supportTitle",
+      "before": "Need help with Bangbo?",
+      "after": "A question about Bangbo?"
+    },
+    {
+      "path": "en.contact.supportText",
+      "before": "Find guidance on downloads, account access and purchase questions.",
+      "after": "Head to the help center for download, account and purchase guidance."
+    },
+    {
+      "path": "en.contact.businessTitle",
+      "before": "Have a partnership in mind?",
+      "after": "An idea for working together?"
+    },
+    {
+      "path": "en.contact.businessText",
+      "before": "Use the preview form for collaboration or general inquiries. To contact support, use the official email.",
+      "after": "Try the form to preview a general or collaboration inquiry. For support, use the official email."
+    },
+    {
+      "path": "en.contact.formTitle",
+      "before": "Send an inquiry",
+      "after": "Write your inquiry"
+    },
+    {
+      "path": "en.contact.formIntro",
+      "before": "Preview form: review the fields and flow. No message will be sent.",
+      "after": "This form previews the fields and steps. It will not send a message."
+    },
+    {
+      "path": "en.contact.message",
+      "before": "Tell us a little more",
+      "after": "What would you like us to know?"
+    },
+    {
+      "path": "en.contact.placeholder",
+      "before": "Include the details that help explain your question. Do not include passwords, verification codes or full payment details.",
+      "after": "Share enough detail to explain the issue. Leave out passwords, verification codes and full payment details."
+    },
+    {
+      "path": "en.contact.consent",
+      "before": "I have read the Privacy Policy and understand that this is a preview form.",
+      "after": "I have read the Privacy Policy and know this form is a preview."
+    },
+    {
+      "path": "en.contact.success",
+      "before": "The form passed validation. This is a preview; no message has been sent.",
+      "after": "Your entries passed validation. This is a preview, so no message was sent."
+    },
+    {
+      "path": "en.contact.again",
+      "before": "Start another inquiry",
+      "after": "Write another inquiry"
+    },
+    {
+      "path": "en.policy.sourceNote",
+      "before": "This policy is currently provided in English. Follow the official policy link for the latest published version.",
+      "after": "The official text is currently in English. Use the official policy link to read the latest published version."
+    },
+    {
+      "path": "en.policy.draftNote",
+      "before": "The official text for this policy has not been verified. This entry is retained for review; contact the official support email with questions.",
+      "after": "We have not verified the official text for this policy. This entry is here for review; questions can go to the official support email."
+    },
+    {
+      "path": "en.cookie.intro",
+      "before": "Choose your preferences for this preview. It contains no analytics or advertising trackers.",
+      "after": "Set your preferences for this preview. No analytics or advertising trackers are running here."
+    },
+    {
+      "path": "en.cookie.essentialText",
+      "before": "Remember the language and the preferences you choose.",
+      "after": "Keeps track of your selected language and preferences."
+    },
+    {
+      "path": "en.cookie.analyticsText",
+      "before": "An example control for future measurement. No analytics service is connected.",
+      "after": "Shows how a future analytics option could work. No analytics service is connected."
+    },
+    {
+      "path": "en.cookie.note",
+      "before": "Preferences stay in this browser where local storage is available. Final cookie categories and consent requirements need confirmation.",
+      "after": "Where local storage is supported, your choices are kept in this browser. Final cookie categories and consent requirements still need confirmation."
+    },
+    {
+      "path": "en.cookie.saved",
+      "before": "Your preview preferences have been saved.",
+      "after": "Your choices for this preview are saved."
+    },
+    {
+      "path": "zh.home.title",
+      "before": "翻开故事，<br><em>读出快乐。</em>",
+      "after": "读个故事，<br><em>收获快乐。</em>"
+    },
+    {
+      "path": "zh.home.description",
+      "before": "在 Bangbo 探索浪漫故事与网络小说。发现新作者，跟随难忘的角色，走进充满想象力的故事世界。",
+      "after": "来 Bangbo 读浪漫故事与网络小说，认识新作者，跟随难忘的角色，一起走进想象中的世界。"
+    },
+    {
+      "path": "zh.home.scenes.0.title",
+      "before": "走进网络小说",
+      "after": "翻开网络小说"
+    },
+    {
+      "path": "zh.home.scenes.0.description",
+      "before": "探索 Bangbo 精选的网络小说，在文字中开启新的阅读时光。",
+      "after": "从 Bangbo 精选的网络小说里，找到下一段想读的故事。"
+    },
+    {
+      "path": "zh.home.scenes.1.title",
+      "before": "发现浪漫故事",
+      "after": "读一段浪漫"
+    },
+    {
+      "path": "zh.home.scenes.1.description",
+      "before": "从浪漫邂逅到慢慢靠近的感情，探索不同的爱情故事。",
+      "after": "邂逅时的心动，慢慢靠近的感情，都藏在不同的爱情故事里。"
+    },
+    {
+      "path": "zh.home.scenes.2.title",
+      "before": "走进幻想世界",
+      "after": "探索幻想世界"
+    },
+    {
+      "path": "zh.home.scenes.2.description",
+      "before": "跟随故事踏上冒险旅程，探索充满想象力的世界。",
+      "after": "随故事去冒险，走进充满想象力的世界。"
+    },
+    {
+      "path": "zh.home.scenes.3.title",
+      "before": "发现新的作者",
+      "after": "遇见新的作者"
+    },
+    {
+      "path": "zh.home.scenes.3.description",
+      "before": "探索不同作者的故事，发现下一段想读的文字。",
+      "after": "换一位作者，读一段故事，找到接下来想读的文字。"
+    },
+    {
+      "path": "zh.home.scenes.4.title",
+      "before": "享受阅读时光",
+      "after": "读出故事的乐趣"
+    },
+    {
+      "path": "zh.home.scenes.4.description",
+      "before": "翻开故事，跟随角色，享受每一页的阅读乐趣。",
+      "after": "跟着角色读下去，享受每一页带来的快乐。"
+    },
+    {
+      "path": "zh.home.downloadTitle",
+      "before": "翻开故事，<br><em>读出快乐。</em>",
+      "after": "读个故事，<br><em>收获快乐。</em>"
+    },
+    {
+      "path": "zh.home.downloadText",
+      "before": "打开 Bangbo，读出快乐。",
+      "after": "在 Bangbo，享受阅读的快乐。"
+    },
+    {
+      "path": "zh.footer.tagline",
+      "before": "Read & Joy",
+      "after": "从阅读中找到快乐"
+    },
+    {
+      "path": "zh.about.eyebrow",
+      "before": "小说阅读应用",
+      "after": "读小说的地方"
+    },
+    {
+      "path": "zh.about.title",
+      "before": "新的故事，<br>多一点快乐。",
+      "after": "多读个故事，<br>多一份快乐。"
+    },
+    {
+      "path": "zh.about.intro",
+      "before": "Bangbo 是面向小说爱好者的阅读应用，提供浪漫故事与网络小说，带你探索充满想象力的世界。",
+      "after": "Bangbo 为小说爱好者带来浪漫故事与网络小说，让你在阅读中走进想象的世界。"
+    },
+    {
+      "path": "zh.about.heading",
+      "before": "为小说爱好者<br>打开故事世界。",
+      "after": "爱读小说，<br>就来翻翻看。"
+    },
+    {
+      "path": "zh.about.paragraphs.0",
+      "before": "Bangbo 为小说爱好者提供精选的网络小说。探索爱情与冒险，发现新作者，跟随喜爱的故事角色。",
+      "after": "在 Bangbo，读精选网络小说，感受爱情与冒险，认识新的作者，跟随你喜欢的角色走进故事。"
+    },
+    {
+      "path": "zh.about.paragraphs.1",
+      "before": "原官网介绍了团队对开放合作、用户需求与持续创新的重视。Bangbo 由 Woola Singapore Pte. Ltd. 运营。",
+      "after": "团队重视开放合作、用户需求与不断创新，这些理念也写在原官网的介绍中。Bangbo 的运营主体为 Woola Singapore Pte. Ltd.。"
+    },
+    {
+      "path": "zh.about.values.0.0",
+      "before": "开放合作",
+      "after": "一起探索"
+    },
+    {
+      "path": "zh.about.values.0.1",
+      "before": "通过合作探索新想法与技术应用。",
+      "after": "携手合作，尝试新的想法和技术。"
+    },
+    {
+      "path": "zh.about.values.1.0",
+      "before": "关注用户",
+      "after": "用心倾听"
+    },
+    {
+      "path": "zh.about.values.1.1",
+      "before": "关注用户需求，持续改进阅读体验。",
+      "after": "了解用户需要，让阅读体验更好。"
+    },
+    {
+      "path": "zh.about.values.2.0",
+      "before": "持续创新",
+      "after": "不断尝试"
+    },
+    {
+      "path": "zh.about.values.2.1",
+      "before": "不断学习，探索新的可能。",
+      "after": "保持学习，发现更多新的可能。"
+    },
+    {
+      "path": "zh.help.eyebrow",
+      "before": "需要帮助，我们在这里",
+      "after": "遇到问题，来这里看看"
+    },
+    {
+      "path": "zh.help.title",
+      "before": "找到帮助，<br>继续阅读。",
+      "after": "解开疑问，<br>接着读故事。"
+    },
+    {
+      "path": "zh.help.intro",
+      "before": "查看下载、账号、购买与隐私问题。",
+      "after": "下载、账号、购买与隐私问题，这里有解答。"
+    },
+    {
+      "path": "zh.help.placeholder",
+      "before": "搜索问题，例如：充值、账号",
+      "after": "搜索你想了解的内容，如充值、账号"
+    },
+    {
+      "path": "zh.help.none",
+      "before": "没有找到匹配的问题。试试其他关键词，或联系用户支持。",
+      "after": "暂时没有相关问题，换个词试试，或联系支持。"
+    },
+    {
+      "path": "zh.help.more",
+      "before": "还需要帮助？",
+      "after": "还有疑问吗？"
+    },
+    {
+      "path": "zh.help.moreText",
+      "before": "告诉我们发生了什么，帮助我们了解你的问题。",
+      "after": "说说你遇到的情况，让我们更清楚你的问题。"
+    },
+    {
+      "path": "zh.help.preparation.title",
+      "before": "联系前，准备这些信息",
+      "after": "联系支持前，先准备一下"
+    },
+    {
+      "path": "zh.help.preparation.all.0",
+      "before": "选择与你的问题相关的分类。",
+      "after": "先选出与你的问题相符的分类。"
+    },
+    {
+      "path": "zh.help.preparation.all.1",
+      "before": "准备账号标识和简短的问题说明。",
+      "after": "准备好账号标识，并简要说明情况。"
+    },
+    {
+      "path": "zh.help.preparation.account.0",
+      "before": "选择与你的问题相关的分类。",
+      "after": "先选出与你的问题相符的分类。"
+    },
+    {
+      "path": "zh.help.preparation.account.1",
+      "before": "准备账号标识和简短的问题说明。",
+      "after": "准备好账号标识，并简要说明情况。"
+    },
+    {
+      "path": "zh.help.preparation.payment.0",
+      "before": "选择与你的问题相关的分类。",
+      "after": "先选出与你的问题相符的分类。"
+    },
+    {
+      "path": "zh.help.preparation.payment.1",
+      "before": "准备账号标识和简短的问题说明。",
+      "after": "准备好账号标识，并简要说明情况。"
+    },
+    {
+      "path": "zh.help.preparation.safety.0",
+      "before": "选择与你的问题相关的分类。",
+      "after": "先选出与你的问题相符的分类。"
+    },
+    {
+      "path": "zh.help.preparation.safety.1",
+      "before": "准备账号标识和简短的问题说明。",
+      "after": "准备好账号标识，并简要说明情况。"
+    },
+    {
+      "path": "zh.help.preparation.download.0",
+      "before": "选择与你的问题相关的分类。",
+      "after": "先选出与你的问题相符的分类。"
+    },
+    {
+      "path": "zh.help.preparation.download.1",
+      "before": "准备账号标识和简短的问题说明。",
+      "after": "准备好账号标识，并简要说明情况。"
+    },
+    {
+      "path": "zh.faqs.0.1",
+      "before": "账号问题可以联系谁？",
+      "after": "账号遇到问题，找谁咨询？"
+    },
+    {
+      "path": "zh.faqs.0.2",
+      "before": "请联系 woola2024@gmail.com，说明问题和设备信息；如有账号标识可一并提供。不要发送密码或验证码。",
+      "after": "请将遇到的情况和设备信息发至 woola2024@gmail.com，如有账号标识也可提供。请勿发送密码或验证码。"
+    },
+    {
+      "path": "zh.faqs.1.1",
+      "before": "可以申请删除个人数据吗？",
+      "after": "如何提出删除个人数据的申请？"
+    },
+    {
+      "path": "zh.faqs.1.2",
+      "before": "官方隐私政策说明了访问、更正及删除个人数据的权利。请联系官方支持确认适用于你的处理流程。",
+      "after": "官方隐私政策中列有访问、更正和删除个人数据的权利。具体申请流程请联系官方支持确认。"
+    },
+    {
+      "path": "zh.faqs.2.1",
+      "before": "有哪些登录方式？",
+      "after": "可以通过哪些方式登录？"
+    },
+    {
+      "path": "zh.faqs.2.2",
+      "before": "请以当前 Bangbo 应用显示的选项为准。此网站不提供登录或账号恢复服务；需要帮助时请联系支持。",
+      "after": "以当前 Bangbo 应用内显示的选项为准。本站不提供登录或账号恢复；如需协助，请联系支持。"
+    },
+    {
+      "path": "zh.faqs.3.1",
+      "before": "网页充值接通了吗？",
+      "after": "现在能在网页充值吗？"
+    },
+    {
+      "path": "zh.faqs.3.2",
+      "before": "本评审版没有配置已核实的网页充值地址。请仅使用应用内提供的官方选项。",
+      "after": "此评审版尚未配置经核实的网页充值地址。请使用应用内提供的官方选项。"
+    },
+    {
+      "path": "zh.faqs.4.1",
+      "before": "购买问题如何咨询？",
+      "after": "购买方面有疑问怎么办？"
+    },
+    {
+      "path": "zh.faqs.4.2",
+      "before": "保留收据和交易编号，隐藏敏感付款信息后联系官方支持。本评审版不处理支付或退款。",
+      "after": "请保存收据与交易编号，隐去敏感付款信息后联系官方支持。此评审版不会处理支付或退款。"
+    },
+    {
+      "path": "zh.faqs.5.1",
+      "before": "在哪里查看正式隐私政策？",
+      "after": "正式隐私政策从哪里看？"
+    },
+    {
+      "path": "zh.faqs.5.2",
+      "before": "通过安全与政策中的隐私政策入口查看，页面保留公开英文正文，并附官方来源链接。",
+      "after": "进入安全与政策，打开隐私政策即可查看公开英文正文，页面也提供官方来源链接。"
+    },
+    {
+      "path": "zh.faqs.6.1",
+      "before": "使用前应核对哪些年龄信息？",
+      "after": "使用前，年龄规定要注意什么？"
+    },
+    {
+      "path": "zh.faqs.6.2",
+      "before": "Google Play 的内容评级为青少年，公开隐私政策则说明服务不面向未满 18 岁用户。两处口径存在差异，使用前请阅读适用的正式条款。",
+      "after": "Google Play 评级为青少年，公开隐私政策却说明服务不面向未满 18 岁用户。两处表述不同，请在使用前查阅适用的正式条款。"
+    },
+    {
+      "path": "zh.faqs.7.1",
+      "before": "在哪里下载 Bangbo？",
+      "after": "Bangbo 的下载入口在哪里？"
+    },
+    {
+      "path": "zh.faqs.7.2",
+      "before": "Google Play 按钮指向 WoolaTeam 的 Bangbo Read&Joy，包名 com.bangbo.app。其他下载渠道暂未核实。",
+      "after": "Google Play 按钮会打开 WoolaTeam 发布的 Bangbo Read&Joy，包名为 com.bangbo.app。其他下载渠道尚未核实。"
+    },
+    {
+      "path": "zh.faqs.8.1",
+      "before": "如何切换网站语言？",
+      "after": "网站语言在哪里切换？"
+    },
+    {
+      "path": "zh.faqs.8.2",
+      "before": "使用导航中的语言选择器。应用本身的语言选项需在应用内另行查看。",
+      "after": "在导航中选择所需语言即可。应用内的语言选项需另行设置。"
+    },
+    {
+      "path": "zh.safety.eyebrow",
+      "before": "让每次相遇，多一点尊重",
+      "after": "带着尊重，与人相处"
+    },
+    {
+      "path": "zh.safety.title",
+      "before": "好的陪伴。<br>共同的责任。",
+      "after": "相互陪伴，<br>一起负责。"
+    },
+    {
+      "path": "zh.safety.intro",
+      "before": "查看 Bangbo 的公开协议、隐私信息与待确认的政策入口。",
+      "after": "在这里查阅 Bangbo 已公开的协议、隐私说明及待确认的政策。"
+    },
+    {
+      "path": "zh.safety.heading",
+      "before": "了解规则。<br>也照顾彼此。",
+      "after": "把规则读清楚，<br>把彼此放心上。"
+    },
+    {
+      "path": "zh.safety.description",
+      "before": "从隐私保护、平台协议到社区行为规范和问题反馈，让你需要的信息更容易找到。",
+      "after": "隐私保护、平台协议、社区规范和反馈方式，都能在这里找到。"
+    },
+    {
+      "path": "zh.policyDescriptions.terms",
+      "before": "使用 Bangbo 时适用的服务条款。",
+      "after": "使用 Bangbo 需要遵循的条款。"
+    },
+    {
+      "path": "zh.policyDescriptions.privacy",
+      "before": "平台如何处理相关信息。",
+      "after": "了解平台如何处理你的信息。"
+    },
+    {
+      "path": "zh.policyDescriptions.children",
+      "before": "独立正式政策正文待确认。",
+      "after": "独立正式正文仍待确认。"
+    },
+    {
+      "path": "zh.policyDescriptions.bullying",
+      "before": "拟新增的反欺凌说明入口。",
+      "after": "拟用于说明反欺凌相关指引。"
+    },
+    {
+      "path": "zh.policyDescriptions.cookies",
+      "before": "拟新增的 Cookie 说明与偏好控制。",
+      "after": "拟说明 Cookie 的使用及偏好控制。"
+    },
+    {
+      "path": "zh.policyDescriptions.community",
+      "before": "拟新增的尊重参与和社区行为指南。",
+      "after": "拟说明如何尊重彼此、参与社区。"
+    },
+    {
+      "path": "zh.policyDescriptions.law",
+      "before": "拟新增的合法授权请求入口。",
+      "after": "拟用于接收经授权的执法请求。"
+    },
+    {
+      "path": "zh.contact.eyebrow",
+      "before": "从一句你好开始联系",
+      "after": "想说的话，从这里开始"
+    },
+    {
+      "path": "zh.contact.title",
+      "before": "一次好的沟通，<br>从这里开始。",
+      "after": "先说声你好，<br>再聊聊你的想法。"
+    },
+    {
+      "path": "zh.contact.intro",
+      "before": "需要帮助，或有新的想法？找到合适的方式与我们联系。",
+      "after": "需要帮助，或有想法想分享？在这里选择合适的联系方式。"
+    },
+    {
+      "path": "zh.contact.supportTitle",
+      "before": "使用 Bangbo 遇到问题？",
+      "after": "使用 Bangbo 有疑问？"
+    },
+    {
+      "path": "zh.contact.supportText",
+      "before": "在帮助中心查看下载、账号和购买相关问题。",
+      "after": "下载、账号和购买方面的帮助，请到帮助中心查看。"
+    },
+    {
+      "path": "zh.contact.businessTitle",
+      "before": "想聊聊合作？",
+      "after": "有合作想法？"
+    },
+    {
+      "path": "zh.contact.businessText",
+      "before": "合作或其他问题，请联系官方邮箱。",
+      "after": "合作及其他咨询，可联系官方邮箱。"
+    },
+    {
+      "path": "zh.contact.formTitle",
+      "before": "告诉我们你的想法",
+      "after": "写下你的问题"
+    },
+    {
+      "path": "zh.contact.formIntro",
+      "before": "评审用表单：用于确认字段和流程，不会发送消息。",
+      "after": "此表单供评审字段和流程使用，不会发送消息。"
+    },
+    {
+      "path": "zh.contact.message",
+      "before": "详细描述",
+      "after": "说说具体情况"
+    },
+    {
+      "path": "zh.contact.placeholder",
+      "before": "请填写有助于理解问题的信息，不要提供密码、验证码或完整支付信息。",
+      "after": "请写明理解问题所需的信息，不要填写密码、验证码或完整支付信息。"
+    },
+    {
+      "path": "zh.contact.consent",
+      "before": "我已阅读隐私政策，并了解当前为预览表单。",
+      "after": "我已阅读隐私政策，并了解此表单仅供预览。"
+    },
+    {
+      "path": "zh.contact.success",
+      "before": "表单校验通过。当前为预览版本，没有发送任何消息。",
+      "after": "信息校验通过。此处为预览，消息并未发送。"
+    },
+    {
+      "path": "zh.contact.again",
+      "before": "再填写一条咨询",
+      "after": "再写一条咨询"
+    },
+    {
+      "path": "zh.policy.sourceNote",
+      "before": "本政策目前提供英文正文。最新发布版本可通过下方官方政策链接查看。",
+      "after": "目前提供的正式正文为英文。最新发布内容请通过官方政策链接查看。"
+    },
+    {
+      "path": "zh.policy.draftNote",
+      "before": "尚未核实本项独立正式政策正文。此入口保留供评审；如有疑问，请联系官方支持邮箱。",
+      "after": "本项正式政策正文尚未核实，入口暂供评审。有疑问可联系官方支持邮箱。"
+    },
+    {
+      "path": "zh.cookie.intro",
+      "before": "设置当前预览的偏好。本版本不包含分析或广告追踪器。",
+      "after": "你可以在此选择预览版偏好，本预览未使用分析或广告追踪器。"
+    },
+    {
+      "path": "zh.cookie.essentialText",
+      "before": "记住所选的语言和偏好设置。",
+      "after": "用于记住你选用的语言和偏好。"
+    },
+    {
+      "path": "zh.cookie.analyticsText",
+      "before": "为后续统计预留的交互示例，目前未接入任何分析服务。",
+      "after": "用于演示未来的统计选项，目前未连接分析服务。"
+    },
+    {
+      "path": "zh.cookie.note",
+      "before": "浏览器允许时，偏好仅保存在当前浏览器。正式 Cookie 类别与同意要求需另行确认。",
+      "after": "若浏览器支持本地存储，所选偏好会保存在此浏览器中。最终 Cookie 分类及同意要求仍待确认。"
+    },
+    {
+      "path": "zh.cookie.saved",
+      "before": "已保存当前预览的偏好设置。",
+      "after": "你的预览偏好已保存。"
+    },
+    {
+      "path": "id.home.title",
+      "before": "Baca.<br><em>Raih sukacita.</em>",
+      "after": "Baca.<br><em>Senang rasanya.</em>"
+    },
+    {
+      "path": "id.home.description",
+      "before": "Jelajahi romansa dan novel web di Bangbo. Temukan penulis baru dan ikuti kisah tokoh yang berkesan.",
+      "after": "Nikmati romansa dan novel web di Bangbo. Kenali penulis baru dan ikuti cerita para tokoh yang berkesan."
+    },
+    {
+      "path": "id.home.scenes.0.title",
+      "before": "Dunia novel web",
+      "after": "Buka novel web"
+    },
+    {
+      "path": "id.home.scenes.0.description",
+      "before": "Jelajahi novel web pilihan di Bangbo dan temukan cerita berikutnya.",
+      "after": "Temukan cerita berikutnya di antara novel web pilihan Bangbo."
+    },
+    {
+      "path": "id.home.scenes.1.title",
+      "before": "Temukan romansa",
+      "after": "Kisah penuh cinta"
+    },
+    {
+      "path": "id.home.scenes.1.description",
+      "before": "Dari pertemuan romantis hingga cinta yang tumbuh perlahan, jelajahi kisah cinta.",
+      "after": "Jelajahi kisah cinta, dari pertemuan romantis hingga rasa yang tumbuh perlahan."
+    },
+    {
+      "path": "id.home.scenes.2.title",
+      "before": "Dunia fantasi",
+      "after": "Dunia imajinasi"
+    },
+    {
+      "path": "id.home.scenes.2.description",
+      "before": "Ikuti petualangan ke dunia penuh imajinasi melalui cerita.",
+      "after": "Ikuti petualangan lewat cerita yang penuh imajinasi."
+    },
+    {
+      "path": "id.home.scenes.3.title",
+      "before": "Temukan penulis baru",
+      "after": "Kenali penulis baru"
+    },
+    {
+      "path": "id.home.scenes.3.description",
+      "before": "Jelajahi cerita dari beragam penulis dan temukan bacaan berikutnya.",
+      "after": "Coba cerita dari penulis berbeda dan pilih bacaan selanjutnya."
+    },
+    {
+      "path": "id.home.scenes.4.title",
+      "before": "Nikmati bacaan",
+      "after": "Senangnya membaca"
+    },
+    {
+      "path": "id.home.scenes.4.description",
+      "before": "Buka cerita, ikuti perjalanan para tokoh dan nikmati setiap halaman.",
+      "after": "Ikuti para tokoh dan nikmati cerita dari halaman ke halaman."
+    },
+    {
+      "path": "id.home.downloadTitle",
+      "before": "Baca.<br><em>Raih sukacita.</em>",
+      "after": "Baca.<br><em>Senang rasanya.</em>"
+    },
+    {
+      "path": "id.home.downloadText",
+      "before": "Baca dan nikmati Bangbo.",
+      "after": "Rasakan serunya membaca di Bangbo."
+    },
+    {
+      "path": "id.footer.tagline",
+      "before": "Read & Joy",
+      "after": "Temukan senangnya membaca"
+    },
+    {
+      "path": "id.about.eyebrow",
+      "before": "Pembaca novel",
+      "after": "Tempat membaca novel"
+    },
+    {
+      "path": "id.about.title",
+      "before": "Cerita baru.<br>Lebih banyak sukacita.",
+      "after": "Satu cerita lagi.<br>Satu lagi kesenangan."
+    },
+    {
+      "path": "id.about.intro",
+      "before": "Bangbo adalah aplikasi pembaca novel bagi pencinta fiksi, romansa dan cerita web.",
+      "after": "Bangbo menghadirkan romansa dan novel web untuk para pencinta cerita."
+    },
+    {
+      "path": "id.about.heading",
+      "before": "Untuk<br>pencinta fiksi.",
+      "after": "Suka fiksi?<br>Mari membaca."
+    },
+    {
+      "path": "id.about.paragraphs.0",
+      "before": "Bangbo menghadirkan koleksi novel web pilihan. Jelajahi romansa dan petualangan, temukan penulis baru dan ikuti tokoh favorit.",
+      "after": "Baca novel web pilihan di Bangbo. Nikmati romansa dan petualangan, kenali penulis baru, lalu ikuti perjalanan tokoh favorit."
+    },
+    {
+      "path": "id.about.paragraphs.1",
+      "before": "Situs resmi menjelaskan fokus tim pada kerja sama, kebutuhan pengguna dan inovasi. Bangbo dioperasikan oleh Woola Singapore Pte. Ltd.",
+      "after": "Menurut situs resmi, tim mengutamakan kerja sama, kebutuhan pengguna dan ide baru. Bangbo dioperasikan oleh Woola Singapore Pte. Ltd."
+    },
+    {
+      "path": "id.about.values.0.0",
+      "before": "Kerja sama terbuka",
+      "after": "Jelajahi bersama"
+    },
+    {
+      "path": "id.about.values.0.1",
+      "before": "Jelajahi ide dan teknologi lewat kerja sama.",
+      "after": "Bekerja sama untuk mencoba ide dan teknologi baru."
+    },
+    {
+      "path": "id.about.values.1.0",
+      "before": "Fokus pengguna",
+      "after": "Dengarkan pembaca"
+    },
+    {
+      "path": "id.about.values.1.1",
+      "before": "Perhatikan kebutuhan dan pengalaman membaca.",
+      "after": "Pahami kebutuhan pengguna agar membaca lebih nyaman."
+    },
+    {
+      "path": "id.about.values.2.0",
+      "before": "Inovasi",
+      "after": "Terus mencoba"
+    },
+    {
+      "path": "id.about.values.2.1",
+      "before": "Terus belajar dan temukan kemungkinan baru.",
+      "after": "Terus belajar dan mencari kemungkinan baru."
+    },
+    {
+      "path": "id.help.eyebrow",
+      "before": "Kami di sini untuk membantu",
+      "after": "Mari cari jawabannya"
+    },
+    {
+      "path": "id.help.title",
+      "before": "Temukan bantuan.<br>Kembali membaca.",
+      "after": "Ada jawaban.<br>Baca lagi."
+    },
+    {
+      "path": "id.help.intro",
+      "before": "Panduan unduhan, akun, pembelian dan privasi Bangbo.",
+      "after": "Jawaban seputar unduhan, akun, pembelian dan privasi Bangbo."
+    },
+    {
+      "path": "id.help.placeholder",
+      "before": "Cari pertanyaan, misalnya akun atau isi ulang",
+      "after": "Cari pertanyaan, misalnya isi ulang atau akun"
+    },
+    {
+      "path": "id.help.none",
+      "before": "Tidak ada pertanyaan yang sesuai. Coba kata lain atau hubungi dukungan.",
+      "after": "Belum ada yang cocok. Coba kata lain atau hubungi dukungan."
+    },
+    {
+      "path": "id.help.more",
+      "before": "Masih perlu bantuan?",
+      "after": "Masih ingin bertanya?"
+    },
+    {
+      "path": "id.help.moreText",
+      "before": "Ceritakan yang terjadi agar kami dapat memahami pertanyaanmu.",
+      "after": "Ceritakan yang terjadi agar kami lebih memahami masalahnya."
+    },
+    {
+      "path": "id.help.preparation.title",
+      "before": "Sebelum menghubungi dukungan",
+      "after": "Siapkan ini sebelum menghubungi kami"
+    },
+    {
+      "path": "id.help.preparation.all.0",
+      "before": "Pilih kategori pertanyaan yang sesuai.",
+      "after": "Pilih kategori yang sesuai dengan pertanyaan."
+    },
+    {
+      "path": "id.help.preparation.all.1",
+      "before": "Siapkan ID akun dan uraian singkat.",
+      "after": "Siapkan ID akun dan penjelasan singkat."
+    },
+    {
+      "path": "id.help.preparation.account.0",
+      "before": "Pilih kategori pertanyaan yang sesuai.",
+      "after": "Pilih kategori yang sesuai dengan pertanyaan."
+    },
+    {
+      "path": "id.help.preparation.account.1",
+      "before": "Siapkan ID akun dan uraian singkat.",
+      "after": "Siapkan ID akun dan penjelasan singkat."
+    },
+    {
+      "path": "id.help.preparation.payment.0",
+      "before": "Pilih kategori pertanyaan yang sesuai.",
+      "after": "Pilih kategori yang sesuai dengan pertanyaan."
+    },
+    {
+      "path": "id.help.preparation.payment.1",
+      "before": "Siapkan ID akun dan uraian singkat.",
+      "after": "Siapkan ID akun dan penjelasan singkat."
+    },
+    {
+      "path": "id.help.preparation.safety.0",
+      "before": "Pilih kategori pertanyaan yang sesuai.",
+      "after": "Pilih kategori yang sesuai dengan pertanyaan."
+    },
+    {
+      "path": "id.help.preparation.safety.1",
+      "before": "Siapkan ID akun dan uraian singkat.",
+      "after": "Siapkan ID akun dan penjelasan singkat."
+    },
+    {
+      "path": "id.help.preparation.download.0",
+      "before": "Pilih kategori pertanyaan yang sesuai.",
+      "after": "Pilih kategori yang sesuai dengan pertanyaan."
+    },
+    {
+      "path": "id.help.preparation.download.1",
+      "before": "Siapkan ID akun dan uraian singkat.",
+      "after": "Siapkan ID akun dan penjelasan singkat."
+    },
+    {
+      "path": "id.faqs.0.1",
+      "before": "Di mana saya meminta bantuan akun?",
+      "after": "Siapa yang bisa membantu soal akun?"
+    },
+    {
+      "path": "id.faqs.0.2",
+      "before": "Hubungi woola2024@gmail.com dengan masalah dan informasi perangkat. Jangan kirim kata sandi atau kode verifikasi.",
+      "after": "Kirim masalah dan informasi perangkat ke woola2024@gmail.com. Jangan sertakan kata sandi atau kode verifikasi."
+    },
+    {
+      "path": "id.faqs.1.1",
+      "before": "Bisakah saya meminta penghapusan data?",
+      "after": "Bagaimana mengajukan penghapusan data?"
+    },
+    {
+      "path": "id.faqs.1.2",
+      "before": "Kebijakan privasi resmi menjelaskan hak terkait data pribadi. Hubungi dukungan untuk proses yang berlaku.",
+      "after": "Kebijakan privasi resmi menjelaskan hak atas data pribadi. Tanyakan proses yang berlaku kepada dukungan."
+    },
+    {
+      "path": "id.faqs.2.1",
+      "before": "Apa pilihan masuk yang tersedia?",
+      "after": "Apa saja cara untuk login?"
+    },
+    {
+      "path": "id.faqs.2.2",
+      "before": "Periksa pilihan pada aplikasi Bangbo saat ini. Situs ini tidak menyediakan masuk atau pemulihan akun.",
+      "after": "Lihat pilihan di aplikasi Bangbo saat ini. Situs ini tidak menyediakan login atau pemulihan akun."
+    },
+    {
+      "path": "id.faqs.3.1",
+      "before": "Apakah isi ulang web terhubung?",
+      "after": "Bisakah isi ulang lewat situs?"
+    },
+    {
+      "path": "id.faqs.3.2",
+      "before": "Belum ada URL isi ulang terverifikasi di pratinjau ini. Gunakan pilihan resmi dalam aplikasi.",
+      "after": "Pratinjau ini belum memiliki tautan isi ulang web terverifikasi. Gunakan pilihan resmi dalam aplikasi."
+    },
+    {
+      "path": "id.faqs.4.1",
+      "before": "Bagaimana meminta bantuan pembelian?",
+      "after": "Ke mana bertanya soal pembelian?"
+    },
+    {
+      "path": "id.faqs.4.2",
+      "before": "Simpan bukti dan referensi transaksi lalu hubungi dukungan. Sembunyikan detail pembayaran sensitif.",
+      "after": "Simpan bukti pembelian dan referensi transaksi, lalu hubungi dukungan. Sembunyikan informasi pembayaran yang sensitif."
+    },
+    {
+      "path": "id.faqs.5.1",
+      "before": "Di mana kebijakan privasi resmi?",
+      "after": "Di mana membaca kebijakan privasi resmi?"
+    },
+    {
+      "path": "id.faqs.5.2",
+      "before": "Buka Kebijakan Privasi dari halaman keamanan untuk teks bahasa Inggris dan tautan sumber resmi.",
+      "after": "Buka Kebijakan Privasi melalui halaman keamanan. Tersedia teks bahasa Inggris dan tautan ke sumber resminya."
+    },
+    {
+      "path": "id.faqs.6.1",
+      "before": "Apa informasi usia yang perlu diperiksa?",
+      "after": "Apa yang perlu diketahui soal usia?"
+    },
+    {
+      "path": "id.faqs.6.2",
+      "before": "Google Play memberi peringkat Teen; kebijakan privasi menyebut layanan bukan untuk usia di bawah 18. Ada perbedaan; baca ketentuan resmi yang berlaku.",
+      "after": "Google Play memberi peringkat Teen, tetapi kebijakan privasi menyebut layanan bukan untuk usia di bawah 18. Karena berbeda, baca ketentuan resmi yang berlaku."
+    },
+    {
+      "path": "id.faqs.7.1",
+      "before": "Di mana mengunduh Bangbo?",
+      "after": "Bagaimana mendapatkan Bangbo?"
+    },
+    {
+      "path": "id.faqs.7.2",
+      "before": "Buka Bangbo Read&Joy oleh WoolaTeam di Google Play, paket com.bangbo.app. Kanal lain belum terverifikasi.",
+      "after": "Buka Bangbo Read&Joy dari WoolaTeam di Google Play, dengan paket com.bangbo.app. Kanal lain belum terverifikasi."
+    },
+    {
+      "path": "id.faqs.8.1",
+      "before": "Bagaimana mengganti bahasa situs?",
+      "after": "Di mana mengubah bahasa situs?"
+    },
+    {
+      "path": "id.faqs.8.2",
+      "before": "Gunakan pilihan bahasa di navigasi. Bahasa aplikasi dikelola terpisah.",
+      "after": "Pilih bahasa pada navigasi. Pilihan bahasa di aplikasi diatur secara terpisah."
+    },
+    {
+      "path": "id.safety.eyebrow",
+      "before": "Tempat terhubung yang saling menghormati",
+      "after": "Terhubung dengan saling menghargai"
+    },
+    {
+      "path": "id.safety.title",
+      "before": "Teman yang baik.<br>Tanggung jawab bersama.",
+      "after": "Teman yang baik.<br>Kita jaga bersama."
+    },
+    {
+      "path": "id.safety.intro",
+      "before": "Temukan ketentuan, privasi dan kebijakan yang menunggu konfirmasi.",
+      "after": "Baca ketentuan dan privasi Bangbo serta kebijakan yang masih perlu dikonfirmasi."
+    },
+    {
+      "path": "id.safety.heading",
+      "before": "Kenali aturannya.<br>Peduli satu sama lain.",
+      "after": "Pahami aturannya.<br>Saling peduli."
+    },
+    {
+      "path": "id.safety.description",
+      "before": "Temukan informasi yang diperlukan: privasi, ketentuan platform, perilaku komunitas, serta cara menyampaikan masalah.",
+      "after": "Temukan privasi, ketentuan platform, panduan komunitas dan cara menyampaikan masalah di sini."
+    },
+    {
+      "path": "id.policyDescriptions.terms",
+      "before": "Ketentuan yang berlaku saat menggunakan Bangbo.",
+      "after": "Ketentuan untuk menggunakan Bangbo."
+    },
+    {
+      "path": "id.policyDescriptions.privacy",
+      "before": "Cara informasi ditangani oleh platform.",
+      "after": "Cara kami mengelola informasi Anda."
+    },
+    {
+      "path": "id.policyDescriptions.children",
+      "before": "Teks resmi menunggu konfirmasi.",
+      "after": "Teks resminya masih perlu dikonfirmasi."
+    },
+    {
+      "path": "id.policyDescriptions.bullying",
+      "before": "Usulan akses panduan anti-perundungan.",
+      "after": "Rencana panduan antiperundungan."
+    },
+    {
+      "path": "id.policyDescriptions.cookies",
+      "before": "Usulan penjelasan cookie dan pengaturan preferensi.",
+      "after": "Rencana penjelasan tentang kuki dan pilihan preferensi."
+    },
+    {
+      "path": "id.policyDescriptions.community",
+      "before": "Usulan panduan partisipasi yang saling menghormati.",
+      "after": "Rencana panduan untuk berpartisipasi dengan hormat."
+    },
+    {
+      "path": "id.policyDescriptions.law",
+      "before": "Usulan akses permintaan hukum yang sah.",
+      "after": "Rencana kanal permintaan hukum resmi."
+    },
+    {
+      "path": "id.contact.eyebrow",
+      "before": "Mari terhubung",
+      "after": "Mulai percakapan di sini"
+    },
+    {
+      "path": "id.contact.title",
+      "before": "Percakapan yang baik<br>dimulai dengan sapaan.",
+      "after": "Sampaikan salam.<br>Ceritakan pikiranmu."
+    },
+    {
+      "path": "id.contact.intro",
+      "before": "Perlu bantuan atau ingin berbagi ide? Pilih cara yang tepat untuk menghubungi kami.",
+      "after": "Butuh bantuan atau ingin berbagi ide? Pilih cara menghubungi kami di sini."
+    },
+    {
+      "path": "id.contact.supportTitle",
+      "before": "Perlu bantuan dengan Bangbo?",
+      "after": "Ada pertanyaan tentang Bangbo?"
+    },
+    {
+      "path": "id.contact.supportText",
+      "before": "Temukan bantuan unduhan, akses akun dan pembelian.",
+      "after": "Kunjungi pusat bantuan untuk unduhan, akun dan pembelian."
+    },
+    {
+      "path": "id.contact.businessTitle",
+      "before": "Punya ide kerja sama?",
+      "after": "Ingin bekerja sama?"
+    },
+    {
+      "path": "id.contact.businessText",
+      "before": "Tinjau formulir pertanyaan. Hubungi email resmi untuk bantuan.",
+      "after": "Lihat alur formulir pertanyaan. Untuk bantuan, gunakan email resmi."
+    },
+    {
+      "path": "id.contact.formTitle",
+      "before": "Kirim pertanyaan",
+      "after": "Tuliskan pertanyaanmu"
+    },
+    {
+      "path": "id.contact.formIntro",
+      "before": "Formulir pratinjau: tinjau kolom dan alurnya. Tidak ada pesan yang akan dikirim.",
+      "after": "Formulir ini hanya menampilkan alurnya. Pesan tidak akan dikirim."
+    },
+    {
+      "path": "id.contact.placeholder",
+      "before": "Sertakan detail yang menjelaskan pertanyaanmu. Jangan masukkan kata sandi, kode verifikasi, atau informasi pembayaran lengkap.",
+      "after": "Tuliskan detail yang membantu menjelaskan masalah. Jangan sertakan kata sandi, kode verifikasi atau detail pembayaran lengkap."
+    },
+    {
+      "path": "id.contact.consent",
+      "before": "Saya telah membaca Kebijakan Privasi dan memahami ini adalah formulir pratinjau.",
+      "after": "Saya telah membaca Kebijakan Privasi dan tahu bahwa formulir ini hanya pratinjau."
+    },
+    {
+      "path": "id.contact.success",
+      "before": "Formulir berhasil divalidasi. Ini adalah pratinjau; tidak ada pesan yang dikirim.",
+      "after": "Isian berhasil diperiksa. Ini hanya pratinjau, jadi pesan tidak dikirim."
+    },
+    {
+      "path": "id.contact.again",
+      "before": "Buat pertanyaan lain",
+      "after": "Tulis pertanyaan lain"
+    },
+    {
+      "path": "id.policy.sourceNote",
+      "before": "Kebijakan ini tersedia dalam bahasa Inggris. Buka tautan kebijakan resmi untuk versi terbaru yang diterbitkan.",
+      "after": "Teks resmi saat ini tersedia dalam bahasa Inggris. Buka tautan resmi untuk versi terbaru yang diterbitkan."
+    },
+    {
+      "path": "id.policy.draftNote",
+      "before": "Teks resmi kebijakan ini belum terverifikasi. Entri ini tersedia untuk tinjauan; hubungi email dukungan resmi.",
+      "after": "Teks resmi kebijakan ini belum kami verifikasi. Entri ini untuk tinjauan; pertanyaan dapat dikirim ke email dukungan resmi."
+    },
+    {
+      "path": "id.cookie.intro",
+      "before": "Pilih preferensi untuk pratinjau ini. Tidak ada pelacak analitik atau iklan.",
+      "after": "Pilih preferensi untuk pratinjau ini. Tidak ada pelacak analitik atau iklan yang berjalan."
+    },
+    {
+      "path": "id.cookie.essentialText",
+      "before": "Mengingat bahasa dan preferensi yang dipilih.",
+      "after": "Mengingat bahasa dan preferensi yang Anda pilih."
+    },
+    {
+      "path": "id.cookie.analyticsText",
+      "before": "Contoh kontrol untuk pengukuran mendatang. Tidak ada layanan analitik terhubung.",
+      "after": "Contoh pilihan analitik untuk nanti. Belum ada layanan analitik yang terhubung."
+    },
+    {
+      "path": "id.cookie.note",
+      "before": "Preferensi disimpan di browser ini jika penyimpanan lokal tersedia. Kategori cookie dan persetujuan final perlu dikonfirmasi.",
+      "after": "Jika penyimpanan lokal tersedia, pilihan disimpan di browser ini. Kategori kuki dan persyaratan persetujuan akhir masih perlu dikonfirmasi."
+    },
+    {
+      "path": "id.cookie.saved",
+      "before": "Preferensi pratinjau telah disimpan.",
+      "after": "Pilihan untuk pratinjau ini sudah disimpan."
+    },
+    {
+      "path": "hi.home.title",
+      "before": "पढ़ें।<br><em>खुशी पाएँ।</em>",
+      "after": "कहानी पढ़ें।<br><em>खुशी महसूस करें।</em>"
+    },
+    {
+      "path": "hi.home.description",
+      "before": "Bangbo पर रोमांस और वेब उपन्यास खोजें। नए लेखक और यादगार किरदारों की कहानियाँ पढ़ें।",
+      "after": "Bangbo पर रोमांस और वेब उपन्यास पढ़ें। नए लेखकों से परिचित हों और यादगार किरदारों की कहानियों में खो जाएँ।"
+    },
+    {
+      "path": "hi.home.scenes.0.title",
+      "before": "वेब उपन्यास खोजें",
+      "after": "वेब उपन्यास पढ़ें"
+    },
+    {
+      "path": "hi.home.scenes.0.description",
+      "before": "Bangbo पर चुने हुए वेब उपन्यास पढ़ें और अपनी अगली कहानी खोजें।",
+      "after": "Bangbo के चुने हुए वेब उपन्यासों में अपनी अगली कहानी पाएँ।"
+    },
+    {
+      "path": "hi.home.scenes.1.title",
+      "before": "प्यार की कहानियाँ",
+      "after": "प्यार के किस्से"
+    },
+    {
+      "path": "hi.home.scenes.1.description",
+      "before": "नई मुलाकात से धीरे बढ़ते प्यार तक, अलग-अलग प्रेम कहानियाँ पढ़ें।",
+      "after": "पहली मुलाकात की खुशी से धीरे बढ़ते प्यार तक, अलग कहानियाँ पढ़ें।"
+    },
+    {
+      "path": "hi.home.scenes.2.title",
+      "before": "कल्पना की दुनिया",
+      "after": "कल्पना का सफ़र"
+    },
+    {
+      "path": "hi.home.scenes.2.description",
+      "before": "रोमांचक कहानियों के साथ कल्पना की नई दुनिया में जाएँ।",
+      "after": "कहानियों के साथ रोमांच और कल्पना की दुनिया में जाएँ।"
+    },
+    {
+      "path": "hi.home.scenes.3.title",
+      "before": "नए लेखक खोजें",
+      "after": "नए लेखकों से मिलें"
+    },
+    {
+      "path": "hi.home.scenes.3.description",
+      "before": "अलग-अलग लेखकों की कहानियाँ खोजें और अपनी अगली किताब चुनें।",
+      "after": "अलग लेखकों की कहानियाँ पढ़कर अपनी अगली पसंद खोजें।"
+    },
+    {
+      "path": "hi.home.scenes.4.title",
+      "before": "पढ़ने का आनंद",
+      "after": "हर पन्ने में खुशी"
+    },
+    {
+      "path": "hi.home.scenes.4.description",
+      "before": "कहानी खोलें, किरदारों के सफ़र को जानें और हर पन्ने का आनंद लें।",
+      "after": "किरदारों के साथ आगे बढ़ें और कहानी का आनंद लेते रहें।"
+    },
+    {
+      "path": "hi.home.downloadTitle",
+      "before": "पढ़ें।<br><em>खुशी पाएँ।</em>",
+      "after": "कहानी पढ़ें।<br><em>खुशी महसूस करें।</em>"
+    },
+    {
+      "path": "hi.home.downloadText",
+      "before": "Bangbo पर पढ़ें और खुश रहें।",
+      "after": "Bangbo के साथ पढ़ने की खुशी पाएँ।"
+    },
+    {
+      "path": "hi.footer.tagline",
+      "before": "Read & Joy",
+      "after": "पढ़ने में खुशी खोजें"
+    },
+    {
+      "path": "hi.about.eyebrow",
+      "before": "उपन्यास रीडर",
+      "after": "उपन्यासों की जगह"
+    },
+    {
+      "path": "hi.about.title",
+      "before": "नई कहानी।<br>थोड़ी और खुशी।",
+      "after": "एक और कहानी।<br>थोड़ी और खुशी।"
+    },
+    {
+      "path": "hi.about.intro",
+      "before": "Bangbo कथा प्रेमियों के लिए रोमांस और वेब उपन्यास पढ़ने का ऐप है।",
+      "after": "Bangbo कथा प्रेमियों के लिए रोमांस और वेब उपन्यास लेकर आता है।"
+    },
+    {
+      "path": "hi.about.heading",
+      "before": "कथा प्रेमियों<br>के लिए।",
+      "after": "कहानियाँ पसंद हैं?<br>यहाँ पढ़ें।"
+    },
+    {
+      "path": "hi.about.paragraphs.0",
+      "before": "Bangbo पर चुने हुए वेब उपन्यास और रोमांस पढ़ें। नए लेखक और पसंदीदा किरदार खोजें।",
+      "after": "Bangbo पर चुने हुए वेब उपन्यासों और रोमांस का आनंद लें। नए लेखकों को जानें और पसंदीदा किरदारों का सफ़र पढ़ें।"
+    },
+    {
+      "path": "hi.about.paragraphs.1",
+      "before": "हम सहयोग और नवाचार पर ध्यान देते हैं। संचालक Woola Singapore Pte. Ltd. है।",
+      "after": "हम मिलकर काम करने और नए विचारों को महत्व देते हैं। Bangbo का संचालन Woola Singapore Pte. Ltd. करती है।"
+    },
+    {
+      "path": "hi.about.values.0.0",
+      "before": "खुला सहयोग",
+      "after": "साथ मिलकर खोजें"
+    },
+    {
+      "path": "hi.about.values.0.1",
+      "before": "सहयोग से नए विचार और तकनीक खोजें।",
+      "after": "मिलकर नए विचारों और तकनीक को आज़माएँ।"
+    },
+    {
+      "path": "hi.about.values.1.0",
+      "before": "उपयोगकर्ता पहले",
+      "after": "पाठकों की सुनें"
+    },
+    {
+      "path": "hi.about.values.1.1",
+      "before": "ज़रूरतों और पढ़ने के अनुभव पर ध्यान दें।",
+      "after": "ज़रूरतों को समझें और पढ़ने को बेहतर बनाएँ।"
+    },
+    {
+      "path": "hi.about.values.2.0",
+      "before": "नवाचार",
+      "after": "कोशिश जारी रखें"
+    },
+    {
+      "path": "hi.about.values.2.1",
+      "before": "सीखते रहें और नई संभावनाएँ खोजें।",
+      "after": "सीखते रहें और नए अवसर तलाशें।"
+    },
+    {
+      "path": "hi.help.eyebrow",
+      "before": "हम आपकी मदद के लिए हैं",
+      "after": "आइए, सवाल सुलझाएँ"
+    },
+    {
+      "path": "hi.help.title",
+      "before": "मदद पाएँ।<br>फिर पढ़ें।",
+      "after": "जवाब पाएँ।<br>फिर कहानी पढ़ें।"
+    },
+    {
+      "path": "hi.help.intro",
+      "before": "डाउनलोड, खाते, खरीद और गोपनीयता के सवालों की जानकारी पाएँ।",
+      "after": "डाउनलोड, खाते, खरीद और गोपनीयता से जुड़े जवाब पाएँ।"
+    },
+    {
+      "path": "hi.help.placeholder",
+      "before": "सवाल खोजें, जैसे रिचार्ज या अकाउंट",
+      "after": "सवाल खोजें, जैसे रिचार्ज या खाता"
+    },
+    {
+      "path": "hi.help.none",
+      "before": "कोई मेल खाता सवाल नहीं मिला। दूसरा शब्द खोजें या सहायता से संपर्क करें।",
+      "after": "कोई सवाल नहीं मिला। दूसरा शब्द लिखें या सहायता से पूछें।"
+    },
+    {
+      "path": "hi.help.more",
+      "before": "अभी भी मदद चाहिए?",
+      "after": "कोई और सवाल?"
+    },
+    {
+      "path": "hi.help.moreText",
+      "before": "क्या हुआ, हमें बताएँ ताकि हम आपका सवाल समझ सकें।",
+      "after": "क्या हुआ, यह बताएँ ताकि हम आपकी बात बेहतर समझ सकें।"
+    },
+    {
+      "path": "hi.help.preparation.title",
+      "before": "सहायता से संपर्क करने से पहले",
+      "after": "संपर्क से पहले यह तैयार रखें"
+    },
+    {
+      "path": "hi.help.preparation.all.0",
+      "before": "संबंधित सवाल की श्रेणी चुनें।",
+      "after": "अपने सवाल से जुड़ी श्रेणी चुनें।"
+    },
+    {
+      "path": "hi.help.preparation.all.1",
+      "before": "खाता ID और समस्या का संक्षिप्त विवरण तैयार रखें।",
+      "after": "खाता ID और समस्या का छोटा विवरण रखें।"
+    },
+    {
+      "path": "hi.help.preparation.account.0",
+      "before": "संबंधित सवाल की श्रेणी चुनें।",
+      "after": "अपने सवाल से जुड़ी श्रेणी चुनें।"
+    },
+    {
+      "path": "hi.help.preparation.account.1",
+      "before": "खाता ID और समस्या का संक्षिप्त विवरण तैयार रखें।",
+      "after": "खाता ID और समस्या का छोटा विवरण रखें।"
+    },
+    {
+      "path": "hi.help.preparation.payment.0",
+      "before": "संबंधित सवाल की श्रेणी चुनें।",
+      "after": "अपने सवाल से जुड़ी श्रेणी चुनें।"
+    },
+    {
+      "path": "hi.help.preparation.payment.1",
+      "before": "खाता ID और समस्या का संक्षिप्त विवरण तैयार रखें।",
+      "after": "खाता ID और समस्या का छोटा विवरण रखें।"
+    },
+    {
+      "path": "hi.help.preparation.safety.0",
+      "before": "संबंधित सवाल की श्रेणी चुनें।",
+      "after": "अपने सवाल से जुड़ी श्रेणी चुनें।"
+    },
+    {
+      "path": "hi.help.preparation.safety.1",
+      "before": "खाता ID और समस्या का संक्षिप्त विवरण तैयार रखें।",
+      "after": "खाता ID और समस्या का छोटा विवरण रखें।"
+    },
+    {
+      "path": "hi.help.preparation.download.0",
+      "before": "संबंधित सवाल की श्रेणी चुनें।",
+      "after": "अपने सवाल से जुड़ी श्रेणी चुनें।"
+    },
+    {
+      "path": "hi.help.preparation.download.1",
+      "before": "खाता ID और समस्या का संक्षिप्त विवरण तैयार रखें।",
+      "after": "खाता ID और समस्या का छोटा विवरण रखें।"
+    },
+    {
+      "path": "hi.faqs.0.1",
+      "before": "खाते के लिए मदद कहाँ मिलेगी?",
+      "after": "खाते के सवाल किससे पूछें?"
+    },
+    {
+      "path": "hi.faqs.0.2",
+      "before": "woola2024@gmail.com पर समस्या और डिवाइस की जानकारी भेजें। पासवर्ड या कोड न भेजें।",
+      "after": "woola2024@gmail.com पर समस्या और डिवाइस की जानकारी दें। पासवर्ड या सत्यापन कोड न भेजें।"
+    },
+    {
+      "path": "hi.faqs.1.1",
+      "before": "डेटा मिटाने का अनुरोध कैसे करें?",
+      "after": "अपना डेटा हटवाने के लिए क्या करें?"
+    },
+    {
+      "path": "hi.faqs.1.2",
+      "before": "आधिकारिक गोपनीयता नीति में व्यक्तिगत डेटा के अधिकार बताए गए हैं। प्रक्रिया के लिए सहायता से संपर्क करें।",
+      "after": "आधिकारिक गोपनीयता नीति व्यक्तिगत डेटा से जुड़े अधिकार बताती है। लागू प्रक्रिया जानने के लिए सहायता से पूछें।"
+    },
+    {
+      "path": "hi.faqs.2.1",
+      "before": "साइन इन के कौन से तरीके हैं?",
+      "after": "लॉगिन के कौन से विकल्प हैं?"
+    },
+    {
+      "path": "hi.faqs.2.2",
+      "before": "वर्तमान Bangbo ऐप में उपलब्ध विकल्प देखें। यह वेबसाइट साइन इन या खाता रिकवरी नहीं करती।",
+      "after": "अभी के Bangbo ऐप में दिख रहे विकल्प देखें। यह वेबसाइट लॉगिन या खाता वापस पाने की सुविधा नहीं देती।"
+    },
+    {
+      "path": "hi.faqs.3.1",
+      "before": "क्या वेब रिचार्ज जुड़ा है?",
+      "after": "क्या वेबसाइट से रिचार्ज कर सकते हैं?"
+    },
+    {
+      "path": "hi.faqs.3.2",
+      "before": "इस प्रीव्यू में सत्यापित वेब रिचार्ज लिंक नहीं है। ऐप के आधिकारिक विकल्प देखें।",
+      "after": "इस प्रीव्यू में वेब रिचार्ज का सत्यापित लिंक नहीं है। ऐप में दिए आधिकारिक विकल्प ही इस्तेमाल करें।"
+    },
+    {
+      "path": "hi.faqs.4.1",
+      "before": "खरीद की मदद कैसे पाएँ?",
+      "after": "खरीद के बारे में किससे पूछें?"
+    },
+    {
+      "path": "hi.faqs.4.2",
+      "before": "रसीद और लेनदेन संदर्भ के साथ सहायता से संपर्क करें। संवेदनशील भुगतान विवरण छिपाएँ।",
+      "after": "रसीद और लेनदेन संदर्भ सुरक्षित रखें और सहायता से संपर्क करें। भुगतान की संवेदनशील जानकारी छिपाएँ।"
+    },
+    {
+      "path": "hi.faqs.5.1",
+      "before": "गोपनीयता नीति कहाँ है?",
+      "after": "आधिकारिक गोपनीयता नीति कहाँ पढ़ें?"
+    },
+    {
+      "path": "hi.faqs.5.2",
+      "before": "सुरक्षा पेज से आधिकारिक अंग्रेज़ी गोपनीयता नीति और उसका स्रोत खोलें।",
+      "after": "सुरक्षा पेज से गोपनीयता नीति खोलें। वहाँ अंग्रेज़ी का आधिकारिक पाठ और उसके स्रोत का लिंक है।"
+    },
+    {
+      "path": "hi.faqs.6.1",
+      "before": "उम्र की जानकारी क्या है?",
+      "after": "उम्र की शर्तों में क्या ध्यान रखें?"
+    },
+    {
+      "path": "hi.faqs.6.2",
+      "before": "Google Play पर Teen रेटिंग है; गोपनीयता नीति 18 से कम उम्र के लिए सेवा नहीं बताती। अंतर है; लागू शर्तें पढ़ें।",
+      "after": "Google Play की रेटिंग Teen है, जबकि गोपनीयता नीति सेवा को 18 से कम उम्र के लिए नहीं बताती। दोनों अलग हैं; लागू शर्तें पढ़ें।"
+    },
+    {
+      "path": "hi.faqs.7.1",
+      "before": "Bangbo कहाँ डाउनलोड करें?",
+      "after": "Bangbo का डाउनलोड कहाँ मिलेगा?"
+    },
+    {
+      "path": "hi.faqs.7.2",
+      "before": "Google Play पर WoolaTeam का Bangbo Read&Joy, पैकेज com.bangbo.app खोलें। अन्य लिंक सत्यापित नहीं हैं।",
+      "after": "Google Play पर WoolaTeam का Bangbo Read&Joy खोलें। पैकेज com.bangbo.app है; बाकी चैनल सत्यापित नहीं हैं।"
+    },
+    {
+      "path": "hi.faqs.8.1",
+      "before": "वेबसाइट भाषा कैसे बदलें?",
+      "after": "साइट की भाषा कहाँ बदलें?"
+    },
+    {
+      "path": "hi.faqs.8.2",
+      "before": "नेविगेशन में भाषा चुनें। ऐप की भाषा अलग से प्रबंधित होती है।",
+      "after": "नेविगेशन से अपनी भाषा चुनें। ऐप की भाषा अलग से चुनी जाती है।"
+    },
+    {
+      "path": "hi.safety.eyebrow",
+      "before": "सम्मान के साथ जुड़ने की जगह",
+      "after": "सम्मान से जुड़ें"
+    },
+    {
+      "path": "hi.safety.title",
+      "before": "अच्छा साथ।<br>साझी ज़िम्मेदारी।",
+      "after": "अच्छा साथ।<br>मिलकर ज़िम्मेदारी।"
+    },
+    {
+      "path": "hi.safety.intro",
+      "before": "Bangbo की शर्तें, गोपनीयता और पुष्टि के लिए नीति प्रविष्टियाँ देखें।",
+      "after": "Bangbo की प्रकाशित शर्तें, गोपनीयता और पुष्टि की प्रतीक्षा वाली नीतियाँ देखें।"
+    },
+    {
+      "path": "hi.safety.heading",
+      "before": "नियम जानें।<br>एक-दूसरे का ध्यान रखें।",
+      "after": "नियम पढ़ें।<br>एक-दूसरे की परवाह करें।"
+    },
+    {
+      "path": "hi.safety.description",
+      "before": "गोपनीयता, सेवा की शर्तों, समुदाय के नियमों और समस्या बताने के तरीकों की जानकारी यहाँ पाएँ।",
+      "after": "गोपनीयता, प्लेटफ़ॉर्म की शर्तें, समुदाय के नियम और समस्या बताने के तरीके एक जगह पाएँ।"
+    },
+    {
+      "path": "hi.policyDescriptions.terms",
+      "before": "Bangbo इस्तेमाल करने की शर्तें।",
+      "after": "Bangbo के इस्तेमाल पर लागू शर्तें।"
+    },
+    {
+      "path": "hi.policyDescriptions.privacy",
+      "before": "प्लेटफ़ॉर्म पर जानकारी कैसे संभाली जाती है।",
+      "after": "जानें कि प्लेटफ़ॉर्म आपकी जानकारी कैसे संभालता है।"
+    },
+    {
+      "path": "hi.policyDescriptions.children",
+      "before": "आधिकारिक पाठ की पुष्टि बाकी है।",
+      "after": "आधिकारिक पाठ की पुष्टि अभी बाकी है।"
+    },
+    {
+      "path": "hi.policyDescriptions.bullying",
+      "before": "उत्पीड़न विरोधी मार्गदर्शन की प्रस्तावित रूपरेखा।",
+      "after": "बुलिंग से जुड़ी जानकारी के लिए प्रस्तावित जगह।"
+    },
+    {
+      "path": "hi.policyDescriptions.cookies",
+      "before": "कुकी और प्राथमिकताओं के बारे में प्रस्तावित जानकारी।",
+      "after": "कुकी और पसंद के विकल्पों की प्रस्तावित जानकारी।"
+    },
+    {
+      "path": "hi.policyDescriptions.community",
+      "before": "सम्मानपूर्वक भागीदारी के प्रस्तावित दिशानिर्देश।",
+      "after": "सम्मान से भाग लेने के लिए प्रस्तावित मार्गदर्शन।"
+    },
+    {
+      "path": "hi.policyDescriptions.law",
+      "before": "अधिकृत कानूनी अनुरोधों के लिए प्रस्तावित प्रवेश बिंदु।",
+      "after": "अधिकृत कानूनी अनुरोधों के लिए प्रस्तावित माध्यम।"
+    },
+    {
+      "path": "hi.contact.eyebrow",
+      "before": "आइए बात करें",
+      "after": "बात की शुरुआत करें"
+    },
+    {
+      "path": "hi.contact.title",
+      "before": "अच्छी बातचीत<br>हैलो से शुरू होती है।",
+      "after": "हैलो कहें।<br>अपनी बात बताएँ।"
+    },
+    {
+      "path": "hi.contact.intro",
+      "before": "मदद चाहिए या कुछ साझा करना चाहते हैं? हमसे जुड़ने का सही तरीका चुनें।",
+      "after": "मदद चाहिए या कोई विचार साझा करना है? यहाँ संपर्क का तरीका चुनें।"
+    },
+    {
+      "path": "hi.contact.supportTitle",
+      "before": "Bangbo में मदद चाहिए?",
+      "after": "Bangbo के बारे में सवाल?"
+    },
+    {
+      "path": "hi.contact.supportText",
+      "before": "डाउनलोड, खाते और खरीद के बारे में मदद पाएँ।",
+      "after": "डाउनलोड, खाते और खरीद की जानकारी सहायता केंद्र में देखें।"
+    },
+    {
+      "path": "hi.contact.businessTitle",
+      "before": "साझेदारी करना चाहते हैं?",
+      "after": "साथ काम करना चाहते हैं?"
+    },
+    {
+      "path": "hi.contact.businessText",
+      "before": "पूछताछ फ़ॉर्म का प्रीव्यू देखें। सहायता के लिए आधिकारिक ईमेल इस्तेमाल करें।",
+      "after": "पूछताछ फ़ॉर्म की प्रक्रिया देखें। मदद के लिए आधिकारिक ईमेल पर संपर्क करें।"
+    },
+    {
+      "path": "hi.contact.formTitle",
+      "before": "अपना सवाल भेजें",
+      "after": "अपना सवाल लिखें"
+    },
+    {
+      "path": "hi.contact.formIntro",
+      "before": "यह प्रीव्यू फ़ॉर्म है। फ़ील्ड और प्रक्रिया देखें; कोई संदेश नहीं भेजा जाएगा।",
+      "after": "यह फ़ॉर्म केवल प्रक्रिया दिखाता है। इससे संदेश नहीं भेजा जाएगा।"
+    },
+    {
+      "path": "hi.contact.message",
+      "before": "थोड़ा और बताएँ",
+      "after": "कुछ और जानकारी दें"
+    },
+    {
+      "path": "hi.contact.placeholder",
+      "before": "अपना सवाल समझाने के लिए ज़रूरी जानकारी दें। पासवर्ड, सत्यापन कोड या भुगतान की पूरी जानकारी न दें।",
+      "after": "समस्या समझाने के लिए ज़रूरी बातें लिखें। पासवर्ड, कोड या भुगतान की पूरी जानकारी न दें।"
+    },
+    {
+      "path": "hi.contact.consent",
+      "before": "मैंने गोपनीयता नीति पढ़ ली है और समझता/समझती हूँ कि यह प्रीव्यू फ़ॉर्म है।",
+      "after": "मैंने गोपनीयता नीति पढ़ी है और जानता/जानती हूँ कि यह प्रीव्यू फ़ॉर्म है।"
+    },
+    {
+      "path": "hi.contact.success",
+      "before": "फ़ॉर्म की जाँच सफल रही। यह प्रीव्यू है; कोई संदेश नहीं भेजा गया।",
+      "after": "भरी गई जानकारी सही है। यह प्रीव्यू है, इसलिए संदेश नहीं भेजा गया।"
+    },
+    {
+      "path": "hi.contact.again",
+      "before": "नया सवाल लिखें",
+      "after": "एक और सवाल लिखें"
+    },
+    {
+      "path": "hi.policy.sourceNote",
+      "before": "यह नीति अभी अंग्रेज़ी में उपलब्ध है। नवीनतम प्रकाशित संस्करण के लिए आधिकारिक लिंक खोलें।",
+      "after": "आधिकारिक पाठ अभी अंग्रेज़ी में है। नया प्रकाशित संस्करण आधिकारिक लिंक पर पढ़ें।"
+    },
+    {
+      "path": "hi.policy.draftNote",
+      "before": "इस नीति के आधिकारिक पाठ की पुष्टि बाकी है। सवालों के लिए आधिकारिक सहायता ईमेल से संपर्क करें।",
+      "after": "इस नीति के आधिकारिक पाठ की पुष्टि नहीं हुई है। यह पेज समीक्षा के लिए है; सवाल आधिकारिक सहायता ईमेल पर भेजें।"
+    },
+    {
+      "path": "hi.cookie.intro",
+      "before": "इस प्रीव्यू के लिए अपनी प्राथमिकताएँ चुनें। इसमें कोई विश्लेषण या विज्ञापन ट्रैकर नहीं है।",
+      "after": "इस प्रीव्यू के लिए अपनी पसंद चुनें। यहाँ विश्लेषण या विज्ञापन ट्रैकर नहीं चल रहे हैं।"
+    },
+    {
+      "path": "hi.cookie.essentialText",
+      "before": "आपकी चुनी हुई भाषा और प्राथमिकताएँ याद रखता है।",
+      "after": "आपकी चुनी हुई भाषा और पसंद याद रखता है।"
+    },
+    {
+      "path": "hi.cookie.analyticsText",
+      "before": "भविष्य के विश्लेषण के लिए उदाहरण विकल्प। कोई विश्लेषण सेवा नहीं जुड़ी है।",
+      "after": "भविष्य के विश्लेषण विकल्प का उदाहरण है। कोई विश्लेषण सेवा जुड़ी नहीं है।"
+    },
+    {
+      "path": "hi.cookie.note",
+      "before": "जहाँ स्थानीय स्टोरेज उपलब्ध है, प्राथमिकताएँ इसी ब्राउज़र में रहेंगी। अंतिम कुकी श्रेणियों और सहमति की आवश्यकताओं की पुष्टि बाकी है।",
+      "after": "स्थानीय स्टोरेज उपलब्ध होने पर आपकी पसंद इसी ब्राउज़र में रहेगी। अंतिम कुकी श्रेणियों और सहमति के नियमों की पुष्टि बाकी है।"
+    },
+    {
+      "path": "hi.cookie.saved",
+      "before": "आपकी प्रीव्यू प्राथमिकताएँ सहेज ली गई हैं।",
+      "after": "इस प्रीव्यू के लिए आपकी पसंद सहेज दी गई है।"
+    }
+  ],
+  "changed_count": 383,
+  "policiesLinksAssetsCssUnchanged": true,
+  "tagsAndStructureUnchanged": true
+}

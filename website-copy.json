@@ -1,0 +1,1006 @@
+{
+  "en": {
+    "nav": {
+      "home": "Home",
+      "about": "About us",
+      "help": "Help center",
+      "contact": "Contact us",
+      "safety": "Safety & rules",
+      "recharge": "Recharge",
+      "download": "Get the app"
+    },
+    "home": {
+      "title": "Read a story.<br><em>Feel the joy.</em>",
+      "description": "Find romance and web novels on Bangbo. Get to know new authors, follow memorable characters and step into a world of stories.",
+      "scenes": [
+        {
+          "id": "voice",
+          "title": "Open a web novel",
+          "description": "Find your next story among Bangbo’s selected web novels.",
+          "image": "social-scene-02.png",
+          "icon": "readingBook",
+          "source": "placeholder-feature-1.svg"
+        },
+        {
+          "id": "live",
+          "title": "A little romance",
+          "description": "Explore love stories, from sudden sparks to feelings that grow slowly.",
+          "image": "social-scene-01.png",
+          "icon": "readingHeart",
+          "source": "placeholder-feature-2.svg"
+        },
+        {
+          "id": "pk",
+          "title": "Worlds of fantasy",
+          "description": "Go on an adventure through stories full of imagination.",
+          "image": "social-scene-05.png",
+          "icon": "readingStars",
+          "source": "placeholder-feature-3.svg"
+        },
+        {
+          "id": "games",
+          "title": "Meet new authors",
+          "description": "Try stories from different writers and choose your next read.",
+          "image": "social-scene-03.png",
+          "icon": "readingPen",
+          "source": "placeholder-feature-4.svg"
+        },
+        {
+          "id": "creator",
+          "title": "The joy of reading",
+          "description": "Follow the characters and enjoy the story as each page unfolds.",
+          "image": "social-scene-04.png",
+          "icon": "readingPage",
+          "source": "placeholder-feature-5.svg"
+        }
+      ],
+      "downloadTitle": "Read a story.<br><em>Feel the joy.</em>",
+      "downloadText": "Find the joy of reading on Bangbo."
+    },
+    "footer": {
+      "tagline": "Find joy in reading",
+      "explore": "Explore",
+      "support": "Support",
+      "rules": "Safety & rules",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy",
+      "children": "Child Safety Policy",
+      "community": "Community Guidelines",
+      "bullying": "Anti-bullying Policy",
+      "cookies": "Cookie Policy",
+      "law": "Law enforcement requests",
+      "settings": "Cookie preferences",
+      "copyright": "© 2017–2026 Woola Singapore Pte. Ltd."
+    },
+    "about": {
+      "eyebrow": "A place for novels",
+      "title": "Another story.<br>A little extra joy.",
+      "intro": "Bangbo brings fiction lovers romance, web novels and stories that open up new worlds.",
+      "heading": "For those<br>who love fiction.",
+      "paragraphs": [
+        "Read selected web novels on Bangbo. Enjoy romance and adventure, get to know new authors and follow the characters you love.",
+        "Cooperation, user needs and new ideas matter to our team. Bangbo is operated by Woola Singapore Pte. Ltd."
+      ],
+      "values": [
+        [
+          "Explore together",
+          "Work with others to try new ideas and technology."
+        ],
+        [
+          "Listen to readers",
+          "Understand user needs and make reading better."
+        ],
+        [
+          "Keep trying",
+          "Keep learning and looking for new possibilities."
+        ]
+      ]
+    },
+    "help": {
+      "eyebrow": "Let’s work it out",
+      "title": "Find answers.<br>Read on.",
+      "intro": "Get answers about Bangbo downloads, accounts, purchases and privacy.",
+      "placeholder": "Look up a question, such as recharge or account",
+      "all": "All questions",
+      "account": "Account & access",
+      "payment": "Recharge",
+      "safety": "Safety & reporting",
+      "download": "Download & language",
+      "count": "questions",
+      "none": "Nothing matches yet. Try a different word or ask support.",
+      "more": "More to ask?",
+      "moreText": "Describe what happened so we can better understand the issue.",
+      "contact": "Contact support",
+      "preparation": {
+        "title": "A few things to have ready",
+        "all": [
+          "Pick the category that fits your question.",
+          "Have your account ID and a short description ready."
+        ],
+        "account": [
+          "Pick the category that fits your question.",
+          "Have your account ID and a short description ready."
+        ],
+        "payment": [
+          "Pick the category that fits your question.",
+          "Have your account ID and a short description ready."
+        ],
+        "safety": [
+          "Pick the category that fits your question.",
+          "Have your account ID and a short description ready."
+        ],
+        "download": [
+          "Pick the category that fits your question.",
+          "Have your account ID and a short description ready."
+        ]
+      }
+    },
+    "faqs": [
+      [
+        "account",
+        "Who can help with my account?",
+        "Email woola2024@gmail.com with the issue and your device details. Add your account ID if you have it. Keep passwords and verification codes private."
+      ],
+      [
+        "account",
+        "How do I ask for my data to be deleted?",
+        "The official privacy policy sets out rights to access, correct and delete personal data. Ask support which process applies to your request."
+      ],
+      [
+        "account",
+        "How can I sign in?",
+        "See the choices offered in the current Bangbo app. This site cannot sign you in or recover an account. Contact support for help."
+      ],
+      [
+        "payment",
+        "Can I recharge on the website?",
+        "This review has no verified web recharge destination. Please use the official choices provided in the app."
+      ],
+      [
+        "payment",
+        "Who can help with a purchase?",
+        "Save your receipt and transaction reference, then contact official support. Keep sensitive payment details hidden. This review cannot handle payments or refunds."
+      ],
+      [
+        "safety",
+        "Where is the official privacy policy?",
+        "Go to Safety & rules and open Privacy Policy. You can read the published English text and follow its official source link."
+      ],
+      [
+        "safety",
+        "What should I know about age limits?",
+        "Google Play lists a Teen rating, while the published privacy policy says the service is not for under-18s. As these differ, check the applicable official terms before use."
+      ],
+      [
+        "download",
+        "How do I get Bangbo?",
+        "The Google Play button leads to Bangbo Read&Joy by WoolaTeam, package com.bangbo.app. The other download channels have not been verified."
+      ],
+      [
+        "download",
+        "Where do I change the site language?",
+        "Choose a language in the navigation. Language choices inside the app are managed separately."
+      ]
+    ],
+    "safety": {
+      "eyebrow": "Connect with respect",
+      "title": "Good company.<br>Care we share.",
+      "intro": "Bangbo terms, privacy details and policies awaiting confirmation.",
+      "heading": "Read the rules.<br>Care for one another.",
+      "description": "Find privacy details, platform terms, community guidance and ways to share a concern in one place.",
+      "current": "Official text",
+      "draft": "To confirm"
+    },
+    "policyDescriptions": {
+      "terms": "What you agree to when using Bangbo.",
+      "privacy": "How we handle your information.",
+      "children": "The official text is still to be confirmed.",
+      "bullying": "A planned place for guidance on bullying.",
+      "cookies": "Planned details on cookies and preference controls.",
+      "community": "Planned guidance on taking part respectfully.",
+      "law": "A planned channel for authorized legal requests."
+    },
+    "contact": {
+      "eyebrow": "Start a conversation",
+      "title": "Say hello.<br>Tell us what’s on your mind.",
+      "intro": "Looking for help or have an idea to share? Find a way to reach us here.",
+      "supportTitle": "A question about Bangbo?",
+      "supportText": "Head to the help center for download, account and purchase guidance.",
+      "supportAction": "Visit the help center",
+      "businessTitle": "An idea for working together?",
+      "businessText": "Try the form to preview a general or collaboration inquiry. For support, use the official email.",
+      "formTitle": "Write your inquiry",
+      "formIntro": "This form previews the fields and steps. It will not send a message.",
+      "name": "Your name",
+      "email": "Email address",
+      "topic": "What’s this about?",
+      "topics": [
+        "Account & support",
+        "Business collaboration",
+        "Content inquiry",
+        "Other"
+      ],
+      "message": "What would you like us to know?",
+      "placeholder": "Share enough detail to explain the issue. Leave out passwords, verification codes and full payment details.",
+      "consent": "I have read the Privacy Policy and know this form is a preview.",
+      "submit": "Preview submission",
+      "success": "Your entries passed validation. This is a preview, so no message was sent.",
+      "again": "Write another inquiry"
+    },
+    "policy": {
+      "source": "Published Bangbo policy",
+      "sourceNote": "The official text is currently in English. Use the official policy link to read the latest published version.",
+      "official": "Open the current official policy",
+      "draftLabel": "To confirm",
+      "draftNote": "We have not verified the official text for this policy. This entry is here for review; questions can go to the official support email.",
+      "outline": "Content to confirm",
+      "back": "Back to safety & rules"
+    },
+    "cookie": {
+      "title": "Your cookie preferences",
+      "intro": "Set your preferences for this preview. No analytics or advertising trackers are running here.",
+      "essential": "Essential preferences",
+      "essentialText": "Keeps track of your selected language and preferences.",
+      "always": "Always available",
+      "analytics": "Optional analytics",
+      "analyticsText": "Shows how a future analytics option could work. No analytics service is connected.",
+      "save": "Save preferences",
+      "reject": "Essential only",
+      "note": "Where local storage is supported, your choices are kept in this browser. Final cookie categories and consent requirements still need confirmation.",
+      "saved": "Your choices for this preview are saved."
+    }
+  },
+  "zh": {
+    "nav": {
+      "home": "首页",
+      "about": "关于我们",
+      "help": "帮助中心",
+      "contact": "联系我们",
+      "safety": "安全与规则",
+      "recharge": "充值",
+      "download": "下载应用"
+    },
+    "home": {
+      "title": "读个故事，<br><em>收获快乐。</em>",
+      "description": "来 Bangbo 读浪漫故事与网络小说，认识新作者，跟随难忘的角色，一起走进想象中的世界。",
+      "scenes": [
+        {
+          "id": "voice",
+          "title": "翻开网络小说",
+          "description": "从 Bangbo 精选的网络小说里，找到下一段想读的故事。",
+          "image": "social-scene-02.png",
+          "icon": "readingBook",
+          "source": "placeholder-feature-1.svg"
+        },
+        {
+          "id": "live",
+          "title": "读一段浪漫",
+          "description": "邂逅时的心动，慢慢靠近的感情，都藏在不同的爱情故事里。",
+          "image": "social-scene-01.png",
+          "icon": "readingHeart",
+          "source": "placeholder-feature-2.svg"
+        },
+        {
+          "id": "pk",
+          "title": "探索幻想世界",
+          "description": "随故事去冒险，走进充满想象力的世界。",
+          "image": "social-scene-05.png",
+          "icon": "readingStars",
+          "source": "placeholder-feature-3.svg"
+        },
+        {
+          "id": "games",
+          "title": "遇见新的作者",
+          "description": "换一位作者，读一段故事，找到接下来想读的文字。",
+          "image": "social-scene-03.png",
+          "icon": "readingPen",
+          "source": "placeholder-feature-4.svg"
+        },
+        {
+          "id": "creator",
+          "title": "读出故事的乐趣",
+          "description": "跟着角色读下去，享受每一页带来的快乐。",
+          "image": "social-scene-04.png",
+          "icon": "readingPage",
+          "source": "placeholder-feature-5.svg"
+        }
+      ],
+      "downloadTitle": "读个故事，<br><em>收获快乐。</em>",
+      "downloadText": "在 Bangbo，享受阅读的快乐。"
+    },
+    "footer": {
+      "tagline": "从阅读中找到快乐",
+      "explore": "探索",
+      "support": "用户支持",
+      "rules": "安全与规则",
+      "terms": "用户服务协议",
+      "privacy": "隐私政策",
+      "children": "儿童安全政策",
+      "community": "社区公约",
+      "bullying": "反欺凌政策",
+      "cookies": "Cookie 政策",
+      "law": "执法部门请求",
+      "settings": "Cookie 偏好设置",
+      "copyright": "© 2017–2026 Woola Singapore Pte. Ltd."
+    },
+    "about": {
+      "eyebrow": "读小说的地方",
+      "title": "多读个故事，<br>多一份快乐。",
+      "intro": "Bangbo 为小说爱好者带来浪漫故事与网络小说，让你在阅读中走进想象的世界。",
+      "heading": "爱读小说，<br>就来翻翻看。",
+      "paragraphs": [
+        "在 Bangbo，读精选网络小说，感受爱情与冒险，认识新的作者，跟随你喜欢的角色走进故事。",
+        "团队重视开放合作、用户需求与不断创新，这些理念也写在原官网的介绍中。Bangbo 的运营主体为 Woola Singapore Pte. Ltd.。"
+      ],
+      "values": [
+        [
+          "一起探索",
+          "携手合作，尝试新的想法和技术。"
+        ],
+        [
+          "用心倾听",
+          "了解用户需要，让阅读体验更好。"
+        ],
+        [
+          "不断尝试",
+          "保持学习，发现更多新的可能。"
+        ]
+      ]
+    },
+    "help": {
+      "eyebrow": "遇到问题，来这里看看",
+      "title": "解开疑问，<br>接着读故事。",
+      "intro": "下载、账号、购买与隐私问题，这里有解答。",
+      "placeholder": "搜索你想了解的内容，如充值、账号",
+      "all": "全部问题",
+      "account": "账号与登录",
+      "payment": "充值问题",
+      "safety": "安全与举报",
+      "download": "下载与语言",
+      "count": "个问题",
+      "none": "暂时没有相关问题，换个词试试，或联系支持。",
+      "more": "还有疑问吗？",
+      "moreText": "说说你遇到的情况，让我们更清楚你的问题。",
+      "contact": "联系用户支持",
+      "preparation": {
+        "title": "联系支持前，先准备一下",
+        "all": [
+          "先选出与你的问题相符的分类。",
+          "准备好账号标识，并简要说明情况。"
+        ],
+        "account": [
+          "先选出与你的问题相符的分类。",
+          "准备好账号标识，并简要说明情况。"
+        ],
+        "payment": [
+          "先选出与你的问题相符的分类。",
+          "准备好账号标识，并简要说明情况。"
+        ],
+        "safety": [
+          "先选出与你的问题相符的分类。",
+          "准备好账号标识，并简要说明情况。"
+        ],
+        "download": [
+          "先选出与你的问题相符的分类。",
+          "准备好账号标识，并简要说明情况。"
+        ]
+      }
+    },
+    "faqs": [
+      [
+        "account",
+        "账号遇到问题，找谁咨询？",
+        "请将遇到的情况和设备信息发至 woola2024@gmail.com，如有账号标识也可提供。请勿发送密码或验证码。"
+      ],
+      [
+        "account",
+        "如何提出删除个人数据的申请？",
+        "官方隐私政策中列有访问、更正和删除个人数据的权利。具体申请流程请联系官方支持确认。"
+      ],
+      [
+        "account",
+        "可以通过哪些方式登录？",
+        "以当前 Bangbo 应用内显示的选项为准。本站不提供登录或账号恢复；如需协助，请联系支持。"
+      ],
+      [
+        "payment",
+        "现在能在网页充值吗？",
+        "此评审版尚未配置经核实的网页充值地址。请使用应用内提供的官方选项。"
+      ],
+      [
+        "payment",
+        "购买方面有疑问怎么办？",
+        "请保存收据与交易编号，隐去敏感付款信息后联系官方支持。此评审版不会处理支付或退款。"
+      ],
+      [
+        "safety",
+        "正式隐私政策从哪里看？",
+        "进入安全与政策，打开隐私政策即可查看公开英文正文，页面也提供官方来源链接。"
+      ],
+      [
+        "safety",
+        "使用前，年龄规定要注意什么？",
+        "Google Play 评级为青少年，公开隐私政策却说明服务不面向未满 18 岁用户。两处表述不同，请在使用前查阅适用的正式条款。"
+      ],
+      [
+        "download",
+        "Bangbo 的下载入口在哪里？",
+        "Google Play 按钮会打开 WoolaTeam 发布的 Bangbo Read&Joy，包名为 com.bangbo.app。其他下载渠道尚未核实。"
+      ],
+      [
+        "download",
+        "网站语言在哪里切换？",
+        "在导航中选择所需语言即可。应用内的语言选项需另行设置。"
+      ]
+    ],
+    "safety": {
+      "eyebrow": "带着尊重，与人相处",
+      "title": "相互陪伴，<br>一起负责。",
+      "intro": "在这里查阅 Bangbo 已公开的协议、隐私说明及待确认的政策。",
+      "heading": "把规则读清楚，<br>把彼此放心上。",
+      "description": "隐私保护、平台协议、社区规范和反馈方式，都能在这里找到。",
+      "current": "官方正文",
+      "draft": "待确认"
+    },
+    "policyDescriptions": {
+      "terms": "使用 Bangbo 需要遵循的条款。",
+      "privacy": "了解平台如何处理你的信息。",
+      "children": "独立正式正文仍待确认。",
+      "bullying": "拟用于说明反欺凌相关指引。",
+      "cookies": "拟说明 Cookie 的使用及偏好控制。",
+      "community": "拟说明如何尊重彼此、参与社区。",
+      "law": "拟用于接收经授权的执法请求。"
+    },
+    "contact": {
+      "eyebrow": "想说的话，从这里开始",
+      "title": "先说声你好，<br>再聊聊你的想法。",
+      "intro": "需要帮助，或有想法想分享？在这里选择合适的联系方式。",
+      "supportTitle": "使用 Bangbo 有疑问？",
+      "supportText": "下载、账号和购买方面的帮助，请到帮助中心查看。",
+      "supportAction": "前往帮助中心",
+      "businessTitle": "有合作想法？",
+      "businessText": "合作及其他咨询，可联系官方邮箱。",
+      "formTitle": "写下你的问题",
+      "formIntro": "此表单供评审字段和流程使用，不会发送消息。",
+      "name": "你的姓名",
+      "email": "电子邮箱",
+      "topic": "咨询类型",
+      "topics": [
+        "账号与用户支持",
+        "商务合作",
+        "内容咨询",
+        "其他"
+      ],
+      "message": "说说具体情况",
+      "placeholder": "请写明理解问题所需的信息，不要填写密码、验证码或完整支付信息。",
+      "consent": "我已阅读隐私政策，并了解此表单仅供预览。",
+      "submit": "预览提交流程",
+      "success": "信息校验通过。此处为预览，消息并未发送。",
+      "again": "再写一条咨询"
+    },
+    "policy": {
+      "source": "Bangbo 公开官方政策",
+      "sourceNote": "目前提供的正式正文为英文。最新发布内容请通过官方政策链接查看。",
+      "official": "查看官网现行政策",
+      "draftLabel": "待确认",
+      "draftNote": "本项正式政策正文尚未核实，入口暂供评审。有疑问可联系官方支持邮箱。",
+      "outline": "需要确认的内容",
+      "back": "返回安全与规则"
+    },
+    "cookie": {
+      "title": "你的 Cookie 偏好",
+      "intro": "你可以在此选择预览版偏好，本预览未使用分析或广告追踪器。",
+      "essential": "必要偏好",
+      "essentialText": "用于记住你选用的语言和偏好。",
+      "always": "始终可用",
+      "analytics": "可选分析",
+      "analyticsText": "用于演示未来的统计选项，目前未连接分析服务。",
+      "save": "保存偏好",
+      "reject": "仅保留必要项",
+      "note": "若浏览器支持本地存储，所选偏好会保存在此浏览器中。最终 Cookie 分类及同意要求仍待确认。",
+      "saved": "你的预览偏好已保存。"
+    }
+  },
+  "id": {
+    "nav": {
+      "home": "Beranda",
+      "about": "Tentang kami",
+      "help": "Pusat bantuan",
+      "contact": "Hubungi kami",
+      "safety": "Keamanan & aturan",
+      "recharge": "Isi ulang",
+      "download": "Unduh aplikasi"
+    },
+    "home": {
+      "title": "Baca.<br><em>Senang rasanya.</em>",
+      "description": "Nikmati romansa dan novel web di Bangbo. Kenali penulis baru dan ikuti cerita para tokoh yang berkesan.",
+      "scenes": [
+        {
+          "id": "voice",
+          "title": "Buka novel web",
+          "description": "Temukan cerita berikutnya di antara novel web pilihan Bangbo.",
+          "image": "social-scene-02.png",
+          "icon": "readingBook",
+          "source": "placeholder-feature-1.svg"
+        },
+        {
+          "id": "live",
+          "title": "Kisah penuh cinta",
+          "description": "Jelajahi kisah cinta, dari pertemuan romantis hingga rasa yang tumbuh perlahan.",
+          "image": "social-scene-01.png",
+          "icon": "readingHeart",
+          "source": "placeholder-feature-2.svg"
+        },
+        {
+          "id": "pk",
+          "title": "Dunia imajinasi",
+          "description": "Ikuti petualangan lewat cerita yang penuh imajinasi.",
+          "image": "social-scene-05.png",
+          "icon": "readingStars",
+          "source": "placeholder-feature-3.svg"
+        },
+        {
+          "id": "games",
+          "title": "Kenali penulis baru",
+          "description": "Coba cerita dari penulis berbeda dan pilih bacaan selanjutnya.",
+          "image": "social-scene-03.png",
+          "icon": "readingPen",
+          "source": "placeholder-feature-4.svg"
+        },
+        {
+          "id": "creator",
+          "title": "Senangnya membaca",
+          "description": "Ikuti para tokoh dan nikmati cerita dari halaman ke halaman.",
+          "image": "social-scene-04.png",
+          "icon": "readingPage",
+          "source": "placeholder-feature-5.svg"
+        }
+      ],
+      "downloadTitle": "Baca.<br><em>Senang rasanya.</em>",
+      "downloadText": "Rasakan serunya membaca di Bangbo."
+    },
+    "footer": {
+      "tagline": "Temukan senangnya membaca",
+      "explore": "Jelajahi",
+      "support": "Dukungan",
+      "rules": "Keamanan & aturan",
+      "terms": "Ketentuan Layanan",
+      "privacy": "Kebijakan Privasi",
+      "children": "Keamanan Anak",
+      "community": "Pedoman Komunitas",
+      "bullying": "Kebijakan Anti-perundungan",
+      "cookies": "Kebijakan Cookie",
+      "law": "Permintaan penegak hukum",
+      "settings": "Preferensi cookie",
+      "copyright": "© 2017–2026 Woola Singapore Pte. Ltd."
+    },
+    "about": {
+      "eyebrow": "Tempat membaca novel",
+      "title": "Satu cerita lagi.<br>Satu lagi kesenangan.",
+      "intro": "Bangbo menghadirkan romansa dan novel web untuk para pencinta cerita.",
+      "heading": "Suka fiksi?<br>Mari membaca.",
+      "paragraphs": [
+        "Baca novel web pilihan di Bangbo. Nikmati romansa dan petualangan, kenali penulis baru, lalu ikuti perjalanan tokoh favorit.",
+        "Menurut situs resmi, tim mengutamakan kerja sama, kebutuhan pengguna dan ide baru. Bangbo dioperasikan oleh Woola Singapore Pte. Ltd."
+      ],
+      "values": [
+        [
+          "Jelajahi bersama",
+          "Bekerja sama untuk mencoba ide dan teknologi baru."
+        ],
+        [
+          "Dengarkan pembaca",
+          "Pahami kebutuhan pengguna agar membaca lebih nyaman."
+        ],
+        [
+          "Terus mencoba",
+          "Terus belajar dan mencari kemungkinan baru."
+        ]
+      ]
+    },
+    "help": {
+      "eyebrow": "Mari cari jawabannya",
+      "title": "Ada jawaban.<br>Baca lagi.",
+      "intro": "Jawaban seputar unduhan, akun, pembelian dan privasi Bangbo.",
+      "placeholder": "Cari pertanyaan, misalnya isi ulang atau akun",
+      "all": "Semua pertanyaan",
+      "account": "Akun & akses",
+      "payment": "Isi ulang",
+      "safety": "Keamanan & laporan",
+      "download": "Unduhan & bahasa",
+      "count": "pertanyaan",
+      "none": "Belum ada yang cocok. Coba kata lain atau hubungi dukungan.",
+      "more": "Masih ingin bertanya?",
+      "moreText": "Ceritakan yang terjadi agar kami lebih memahami masalahnya.",
+      "contact": "Hubungi dukungan",
+      "preparation": {
+        "title": "Siapkan ini sebelum menghubungi kami",
+        "all": [
+          "Pilih kategori yang sesuai dengan pertanyaan.",
+          "Siapkan ID akun dan penjelasan singkat."
+        ],
+        "account": [
+          "Pilih kategori yang sesuai dengan pertanyaan.",
+          "Siapkan ID akun dan penjelasan singkat."
+        ],
+        "payment": [
+          "Pilih kategori yang sesuai dengan pertanyaan.",
+          "Siapkan ID akun dan penjelasan singkat."
+        ],
+        "safety": [
+          "Pilih kategori yang sesuai dengan pertanyaan.",
+          "Siapkan ID akun dan penjelasan singkat."
+        ],
+        "download": [
+          "Pilih kategori yang sesuai dengan pertanyaan.",
+          "Siapkan ID akun dan penjelasan singkat."
+        ]
+      }
+    },
+    "faqs": [
+      [
+        "account",
+        "Siapa yang bisa membantu soal akun?",
+        "Kirim masalah dan informasi perangkat ke woola2024@gmail.com. Jangan sertakan kata sandi atau kode verifikasi."
+      ],
+      [
+        "account",
+        "Bagaimana mengajukan penghapusan data?",
+        "Kebijakan privasi resmi menjelaskan hak atas data pribadi. Tanyakan proses yang berlaku kepada dukungan."
+      ],
+      [
+        "account",
+        "Apa saja cara untuk login?",
+        "Lihat pilihan di aplikasi Bangbo saat ini. Situs ini tidak menyediakan login atau pemulihan akun."
+      ],
+      [
+        "payment",
+        "Bisakah isi ulang lewat situs?",
+        "Pratinjau ini belum memiliki tautan isi ulang web terverifikasi. Gunakan pilihan resmi dalam aplikasi."
+      ],
+      [
+        "payment",
+        "Ke mana bertanya soal pembelian?",
+        "Simpan bukti pembelian dan referensi transaksi, lalu hubungi dukungan. Sembunyikan informasi pembayaran yang sensitif."
+      ],
+      [
+        "safety",
+        "Di mana membaca kebijakan privasi resmi?",
+        "Buka Kebijakan Privasi melalui halaman keamanan. Tersedia teks bahasa Inggris dan tautan ke sumber resminya."
+      ],
+      [
+        "safety",
+        "Apa yang perlu diketahui soal usia?",
+        "Google Play memberi peringkat Teen, tetapi kebijakan privasi menyebut layanan bukan untuk usia di bawah 18. Karena berbeda, baca ketentuan resmi yang berlaku."
+      ],
+      [
+        "download",
+        "Bagaimana mendapatkan Bangbo?",
+        "Buka Bangbo Read&Joy dari WoolaTeam di Google Play, dengan paket com.bangbo.app. Kanal lain belum terverifikasi."
+      ],
+      [
+        "download",
+        "Di mana mengubah bahasa situs?",
+        "Pilih bahasa pada navigasi. Pilihan bahasa di aplikasi diatur secara terpisah."
+      ]
+    ],
+    "safety": {
+      "eyebrow": "Terhubung dengan saling menghargai",
+      "title": "Teman yang baik.<br>Kita jaga bersama.",
+      "intro": "Baca ketentuan dan privasi Bangbo serta kebijakan yang masih perlu dikonfirmasi.",
+      "heading": "Pahami aturannya.<br>Saling peduli.",
+      "description": "Temukan privasi, ketentuan platform, panduan komunitas dan cara menyampaikan masalah di sini.",
+      "current": "Teks resmi",
+      "draft": "Perlu konfirmasi"
+    },
+    "policyDescriptions": {
+      "terms": "Ketentuan untuk menggunakan Bangbo.",
+      "privacy": "Cara kami mengelola informasi Anda.",
+      "children": "Teks resminya masih perlu dikonfirmasi.",
+      "bullying": "Rencana panduan antiperundungan.",
+      "cookies": "Rencana penjelasan tentang kuki dan pilihan preferensi.",
+      "community": "Rencana panduan untuk berpartisipasi dengan hormat.",
+      "law": "Rencana kanal permintaan hukum resmi."
+    },
+    "contact": {
+      "eyebrow": "Mulai percakapan di sini",
+      "title": "Sampaikan salam.<br>Ceritakan pikiranmu.",
+      "intro": "Butuh bantuan atau ingin berbagi ide? Pilih cara menghubungi kami di sini.",
+      "supportTitle": "Ada pertanyaan tentang Bangbo?",
+      "supportText": "Kunjungi pusat bantuan untuk unduhan, akun dan pembelian.",
+      "supportAction": "Buka pusat bantuan",
+      "businessTitle": "Ingin bekerja sama?",
+      "businessText": "Lihat alur formulir pertanyaan. Untuk bantuan, gunakan email resmi.",
+      "formTitle": "Tuliskan pertanyaanmu",
+      "formIntro": "Formulir ini hanya menampilkan alurnya. Pesan tidak akan dikirim.",
+      "name": "Nama",
+      "email": "Alamat email",
+      "topic": "Topik pertanyaan",
+      "topics": [
+        "Akun & dukungan",
+        "Kerja sama bisnis",
+        "Pertanyaan konten",
+        "Lainnya"
+      ],
+      "message": "Ceritakan lebih lanjut",
+      "placeholder": "Tuliskan detail yang membantu menjelaskan masalah. Jangan sertakan kata sandi, kode verifikasi atau detail pembayaran lengkap.",
+      "consent": "Saya telah membaca Kebijakan Privasi dan tahu bahwa formulir ini hanya pratinjau.",
+      "submit": "Pratinjau pengiriman",
+      "success": "Isian berhasil diperiksa. Ini hanya pratinjau, jadi pesan tidak dikirim.",
+      "again": "Tulis pertanyaan lain"
+    },
+    "policy": {
+      "source": "Kebijakan resmi Bangbo",
+      "sourceNote": "Teks resmi saat ini tersedia dalam bahasa Inggris. Buka tautan resmi untuk versi terbaru yang diterbitkan.",
+      "official": "Buka kebijakan resmi saat ini",
+      "draftLabel": "Perlu konfirmasi",
+      "draftNote": "Teks resmi kebijakan ini belum kami verifikasi. Entri ini untuk tinjauan; pertanyaan dapat dikirim ke email dukungan resmi.",
+      "outline": "Konten yang perlu dikonfirmasi",
+      "back": "Kembali ke keamanan & aturan"
+    },
+    "cookie": {
+      "title": "Preferensi cookie kamu",
+      "intro": "Pilih preferensi untuk pratinjau ini. Tidak ada pelacak analitik atau iklan yang berjalan.",
+      "essential": "Preferensi penting",
+      "essentialText": "Mengingat bahasa dan preferensi yang Anda pilih.",
+      "always": "Selalu tersedia",
+      "analytics": "Analitik opsional",
+      "analyticsText": "Contoh pilihan analitik untuk nanti. Belum ada layanan analitik yang terhubung.",
+      "save": "Simpan preferensi",
+      "reject": "Hanya yang penting",
+      "note": "Jika penyimpanan lokal tersedia, pilihan disimpan di browser ini. Kategori kuki dan persyaratan persetujuan akhir masih perlu dikonfirmasi.",
+      "saved": "Pilihan untuk pratinjau ini sudah disimpan."
+    }
+  },
+  "hi": {
+    "nav": {
+      "home": "होम",
+      "about": "हमारे बारे में",
+      "help": "सहायता केंद्र",
+      "contact": "संपर्क करें",
+      "safety": "सुरक्षा और नियम",
+      "recharge": "रिचार्ज",
+      "download": "ऐप डाउनलोड करें"
+    },
+    "home": {
+      "title": "कहानी पढ़ें।<br><em>खुशी महसूस करें।</em>",
+      "description": "Bangbo पर रोमांस और वेब उपन्यास पढ़ें। नए लेखकों से परिचित हों और यादगार किरदारों की कहानियों में खो जाएँ।",
+      "scenes": [
+        {
+          "id": "voice",
+          "title": "वेब उपन्यास पढ़ें",
+          "description": "Bangbo के चुने हुए वेब उपन्यासों में अपनी अगली कहानी पाएँ।",
+          "image": "social-scene-02.png",
+          "icon": "readingBook",
+          "source": "placeholder-feature-1.svg"
+        },
+        {
+          "id": "live",
+          "title": "प्यार के किस्से",
+          "description": "पहली मुलाकात की खुशी से धीरे बढ़ते प्यार तक, अलग कहानियाँ पढ़ें।",
+          "image": "social-scene-01.png",
+          "icon": "readingHeart",
+          "source": "placeholder-feature-2.svg"
+        },
+        {
+          "id": "pk",
+          "title": "कल्पना का सफ़र",
+          "description": "कहानियों के साथ रोमांच और कल्पना की दुनिया में जाएँ।",
+          "image": "social-scene-05.png",
+          "icon": "readingStars",
+          "source": "placeholder-feature-3.svg"
+        },
+        {
+          "id": "games",
+          "title": "नए लेखकों से मिलें",
+          "description": "अलग लेखकों की कहानियाँ पढ़कर अपनी अगली पसंद खोजें।",
+          "image": "social-scene-03.png",
+          "icon": "readingPen",
+          "source": "placeholder-feature-4.svg"
+        },
+        {
+          "id": "creator",
+          "title": "हर पन्ने में खुशी",
+          "description": "किरदारों के साथ आगे बढ़ें और कहानी का आनंद लेते रहें।",
+          "image": "social-scene-04.png",
+          "icon": "readingPage",
+          "source": "placeholder-feature-5.svg"
+        }
+      ],
+      "downloadTitle": "कहानी पढ़ें।<br><em>खुशी महसूस करें।</em>",
+      "downloadText": "Bangbo के साथ पढ़ने की खुशी पाएँ।"
+    },
+    "footer": {
+      "tagline": "पढ़ने में खुशी खोजें",
+      "explore": "जानें",
+      "support": "सहायता",
+      "rules": "सुरक्षा और नियम",
+      "terms": "सेवा की शर्तें",
+      "privacy": "गोपनीयता नीति",
+      "children": "बाल सुरक्षा नीति",
+      "community": "समुदाय के दिशानिर्देश",
+      "bullying": "उत्पीड़न विरोधी नीति",
+      "cookies": "कुकी नीति",
+      "law": "कानून प्रवर्तन अनुरोध",
+      "settings": "कुकी प्राथमिकताएँ",
+      "copyright": "© 2017–2026 Woola Singapore Pte. Ltd."
+    },
+    "about": {
+      "eyebrow": "उपन्यासों की जगह",
+      "title": "एक और कहानी।<br>थोड़ी और खुशी।",
+      "intro": "Bangbo कथा प्रेमियों के लिए रोमांस और वेब उपन्यास लेकर आता है।",
+      "heading": "कहानियाँ पसंद हैं?<br>यहाँ पढ़ें।",
+      "paragraphs": [
+        "Bangbo पर चुने हुए वेब उपन्यासों और रोमांस का आनंद लें। नए लेखकों को जानें और पसंदीदा किरदारों का सफ़र पढ़ें।",
+        "हम मिलकर काम करने और नए विचारों को महत्व देते हैं। Bangbo का संचालन Woola Singapore Pte. Ltd. करती है।"
+      ],
+      "values": [
+        [
+          "साथ मिलकर खोजें",
+          "मिलकर नए विचारों और तकनीक को आज़माएँ।"
+        ],
+        [
+          "पाठकों की सुनें",
+          "ज़रूरतों को समझें और पढ़ने को बेहतर बनाएँ।"
+        ],
+        [
+          "कोशिश जारी रखें",
+          "सीखते रहें और नए अवसर तलाशें।"
+        ]
+      ]
+    },
+    "help": {
+      "eyebrow": "आइए, सवाल सुलझाएँ",
+      "title": "जवाब पाएँ।<br>फिर कहानी पढ़ें।",
+      "intro": "डाउनलोड, खाते, खरीद और गोपनीयता से जुड़े जवाब पाएँ।",
+      "placeholder": "सवाल खोजें, जैसे रिचार्ज या खाता",
+      "all": "सभी सवाल",
+      "account": "अकाउंट और लॉगिन",
+      "payment": "रिचार्ज",
+      "safety": "सुरक्षा और रिपोर्ट",
+      "download": "डाउनलोड और भाषा",
+      "count": "सवाल",
+      "none": "कोई सवाल नहीं मिला। दूसरा शब्द लिखें या सहायता से पूछें।",
+      "more": "कोई और सवाल?",
+      "moreText": "क्या हुआ, यह बताएँ ताकि हम आपकी बात बेहतर समझ सकें।",
+      "contact": "सहायता से संपर्क करें",
+      "preparation": {
+        "title": "संपर्क से पहले यह तैयार रखें",
+        "all": [
+          "अपने सवाल से जुड़ी श्रेणी चुनें।",
+          "खाता ID और समस्या का छोटा विवरण रखें।"
+        ],
+        "account": [
+          "अपने सवाल से जुड़ी श्रेणी चुनें।",
+          "खाता ID और समस्या का छोटा विवरण रखें।"
+        ],
+        "payment": [
+          "अपने सवाल से जुड़ी श्रेणी चुनें।",
+          "खाता ID और समस्या का छोटा विवरण रखें।"
+        ],
+        "safety": [
+          "अपने सवाल से जुड़ी श्रेणी चुनें।",
+          "खाता ID और समस्या का छोटा विवरण रखें।"
+        ],
+        "download": [
+          "अपने सवाल से जुड़ी श्रेणी चुनें।",
+          "खाता ID और समस्या का छोटा विवरण रखें।"
+        ]
+      }
+    },
+    "faqs": [
+      [
+        "account",
+        "खाते के सवाल किससे पूछें?",
+        "woola2024@gmail.com पर समस्या और डिवाइस की जानकारी दें। पासवर्ड या सत्यापन कोड न भेजें।"
+      ],
+      [
+        "account",
+        "अपना डेटा हटवाने के लिए क्या करें?",
+        "आधिकारिक गोपनीयता नीति व्यक्तिगत डेटा से जुड़े अधिकार बताती है। लागू प्रक्रिया जानने के लिए सहायता से पूछें।"
+      ],
+      [
+        "account",
+        "लॉगिन के कौन से विकल्प हैं?",
+        "अभी के Bangbo ऐप में दिख रहे विकल्प देखें। यह वेबसाइट लॉगिन या खाता वापस पाने की सुविधा नहीं देती।"
+      ],
+      [
+        "payment",
+        "क्या वेबसाइट से रिचार्ज कर सकते हैं?",
+        "इस प्रीव्यू में वेब रिचार्ज का सत्यापित लिंक नहीं है। ऐप में दिए आधिकारिक विकल्प ही इस्तेमाल करें।"
+      ],
+      [
+        "payment",
+        "खरीद के बारे में किससे पूछें?",
+        "रसीद और लेनदेन संदर्भ सुरक्षित रखें और सहायता से संपर्क करें। भुगतान की संवेदनशील जानकारी छिपाएँ।"
+      ],
+      [
+        "safety",
+        "आधिकारिक गोपनीयता नीति कहाँ पढ़ें?",
+        "सुरक्षा पेज से गोपनीयता नीति खोलें। वहाँ अंग्रेज़ी का आधिकारिक पाठ और उसके स्रोत का लिंक है।"
+      ],
+      [
+        "safety",
+        "उम्र की शर्तों में क्या ध्यान रखें?",
+        "Google Play की रेटिंग Teen है, जबकि गोपनीयता नीति सेवा को 18 से कम उम्र के लिए नहीं बताती। दोनों अलग हैं; लागू शर्तें पढ़ें।"
+      ],
+      [
+        "download",
+        "Bangbo का डाउनलोड कहाँ मिलेगा?",
+        "Google Play पर WoolaTeam का Bangbo Read&Joy खोलें। पैकेज com.bangbo.app है; बाकी चैनल सत्यापित नहीं हैं।"
+      ],
+      [
+        "download",
+        "साइट की भाषा कहाँ बदलें?",
+        "नेविगेशन से अपनी भाषा चुनें। ऐप की भाषा अलग से चुनी जाती है।"
+      ]
+    ],
+    "safety": {
+      "eyebrow": "सम्मान से जुड़ें",
+      "title": "अच्छा साथ।<br>मिलकर ज़िम्मेदारी।",
+      "intro": "Bangbo की प्रकाशित शर्तें, गोपनीयता और पुष्टि की प्रतीक्षा वाली नीतियाँ देखें।",
+      "heading": "नियम पढ़ें।<br>एक-दूसरे की परवाह करें।",
+      "description": "गोपनीयता, प्लेटफ़ॉर्म की शर्तें, समुदाय के नियम और समस्या बताने के तरीके एक जगह पाएँ।",
+      "current": "आधिकारिक पाठ",
+      "draft": "पुष्टि बाकी"
+    },
+    "policyDescriptions": {
+      "terms": "Bangbo के इस्तेमाल पर लागू शर्तें।",
+      "privacy": "जानें कि प्लेटफ़ॉर्म आपकी जानकारी कैसे संभालता है।",
+      "children": "आधिकारिक पाठ की पुष्टि अभी बाकी है।",
+      "bullying": "बुलिंग से जुड़ी जानकारी के लिए प्रस्तावित जगह।",
+      "cookies": "कुकी और पसंद के विकल्पों की प्रस्तावित जानकारी।",
+      "community": "सम्मान से भाग लेने के लिए प्रस्तावित मार्गदर्शन।",
+      "law": "अधिकृत कानूनी अनुरोधों के लिए प्रस्तावित माध्यम।"
+    },
+    "contact": {
+      "eyebrow": "बात की शुरुआत करें",
+      "title": "हैलो कहें।<br>अपनी बात बताएँ।",
+      "intro": "मदद चाहिए या कोई विचार साझा करना है? यहाँ संपर्क का तरीका चुनें।",
+      "supportTitle": "Bangbo के बारे में सवाल?",
+      "supportText": "डाउनलोड, खाते और खरीद की जानकारी सहायता केंद्र में देखें।",
+      "supportAction": "सहायता केंद्र खोलें",
+      "businessTitle": "साथ काम करना चाहते हैं?",
+      "businessText": "पूछताछ फ़ॉर्म की प्रक्रिया देखें। मदद के लिए आधिकारिक ईमेल पर संपर्क करें।",
+      "formTitle": "अपना सवाल लिखें",
+      "formIntro": "यह फ़ॉर्म केवल प्रक्रिया दिखाता है। इससे संदेश नहीं भेजा जाएगा।",
+      "name": "आपका नाम",
+      "email": "ईमेल पता",
+      "topic": "किस विषय में?",
+      "topics": [
+        "अकाउंट और सहायता",
+        "व्यावसायिक सहयोग",
+        "कहानी के बारे में",
+        "अन्य"
+      ],
+      "message": "कुछ और जानकारी दें",
+      "placeholder": "समस्या समझाने के लिए ज़रूरी बातें लिखें। पासवर्ड, कोड या भुगतान की पूरी जानकारी न दें।",
+      "consent": "मैंने गोपनीयता नीति पढ़ी है और जानता/जानती हूँ कि यह प्रीव्यू फ़ॉर्म है।",
+      "submit": "भेजने की प्रक्रिया देखें",
+      "success": "भरी गई जानकारी सही है। यह प्रीव्यू है, इसलिए संदेश नहीं भेजा गया।",
+      "again": "एक और सवाल लिखें"
+    },
+    "policy": {
+      "source": "Bangbo आधिकारिक नीति",
+      "sourceNote": "आधिकारिक पाठ अभी अंग्रेज़ी में है। नया प्रकाशित संस्करण आधिकारिक लिंक पर पढ़ें।",
+      "official": "मौजूदा आधिकारिक नीति खोलें",
+      "draftLabel": "पुष्टि बाकी",
+      "draftNote": "इस नीति के आधिकारिक पाठ की पुष्टि नहीं हुई है। यह पेज समीक्षा के लिए है; सवाल आधिकारिक सहायता ईमेल पर भेजें।",
+      "outline": "पुष्टि के लिए सामग्री",
+      "back": "सुरक्षा और नियम पर वापस जाएँ"
+    },
+    "cookie": {
+      "title": "आपकी कुकी प्राथमिकताएँ",
+      "intro": "इस प्रीव्यू के लिए अपनी पसंद चुनें। यहाँ विश्लेषण या विज्ञापन ट्रैकर नहीं चल रहे हैं।",
+      "essential": "ज़रूरी प्राथमिकताएँ",
+      "essentialText": "आपकी चुनी हुई भाषा और पसंद याद रखता है।",
+      "always": "हमेशा उपलब्ध",
+      "analytics": "वैकल्पिक विश्लेषण",
+      "analyticsText": "भविष्य के विश्लेषण विकल्प का उदाहरण है। कोई विश्लेषण सेवा जुड़ी नहीं है।",
+      "save": "प्राथमिकताएँ सहेजें",
+      "reject": "केवल ज़रूरी",
+      "note": "स्थानीय स्टोरेज उपलब्ध होने पर आपकी पसंद इसी ब्राउज़र में रहेगी। अंतिम कुकी श्रेणियों और सहमति के नियमों की पुष्टि बाकी है।",
+      "saved": "इस प्रीव्यू के लिए आपकी पसंद सहेज दी गई है।"
+    }
+  }
+}

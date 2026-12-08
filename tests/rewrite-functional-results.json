@@ -1,0 +1,74 @@
+[
+  {
+    "width": 1440,
+    "lang": "zh",
+    "faq": true,
+    "contact": true,
+    "cookies": true,
+    "downloads": true,
+    "rechargeFeedback": true
+  },
+  {
+    "width": 1440,
+    "lang": "en",
+    "faq": true,
+    "contact": true,
+    "cookies": true,
+    "downloads": true,
+    "rechargeFeedback": true
+  },
+  {
+    "width": 1440,
+    "lang": "hi",
+    "faq": true,
+    "contact": true,
+    "cookies": true,
+    "downloads": true,
+    "rechargeFeedback": true
+  },
+  {
+    "width": 1440,
+    "lang": "id",
+    "faq": true,
+    "contact": true,
+    "cookies": true,
+    "downloads": true,
+    "rechargeFeedback": true
+  },
+  {
+    "width": 390,
+    "lang": "zh",
+    "faq": true,
+    "contact": true,
+    "cookies": true,
+    "downloads": true,
+    "rechargeFeedback": true
+  },
+  {
+    "width": 390,
+    "lang": "en",
+    "faq": true,
+    "contact": true,
+    "cookies": true,
+    "downloads": true,
+    "rechargeFeedback": true
+  },
+  {
+    "width": 390,
+    "lang": "hi",
+    "faq": true,
+    "contact": true,
+    "cookies": true,
+    "downloads": true,
+    "rechargeFeedback": true
+  },
+  {
+    "width": 390,
+    "lang": "id",
+    "faq": true,
+    "contact": true,
+    "cookies": true,
+    "downloads": true,
+    "rechargeFeedback": true
+  }
+]

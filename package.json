@@ -6,7 +6,7 @@
     "test": "tests"
   },
   "scripts": {
-    "build": "python build-aligned.py",
+    "build": "python build-current.py",
     "test": "node tests/review.cjs",
     "preview": "python -m http.server 8768 --bind 127.0.0.1"
   },
