@@ -1,0 +1,26 @@
+{
+  "url": "https://meiliyitian2020-cyber.github.io/bangbo-website-preview/?lang=zh&v=five-areas-20261208",
+  "status": 200,
+  "anonymousFreshContext": true,
+  "allLanguageContentMatchesScopedVersion": true,
+  "out": [
+    {
+      "lang": "zh",
+      "fiveAreas": true
+    },
+    {
+      "lang": "en",
+      "fiveAreas": true
+    },
+    {
+      "lang": "hi",
+      "fiveAreas": true
+    },
+    {
+      "lang": "id",
+      "fiveAreas": true
+    }
+  ],
+  "errors": [],
+  "commit": "fd2bf8cac79f4910250876f95cc2b431f3d6abf1"
+}
