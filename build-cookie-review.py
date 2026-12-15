@@ -1,0 +1,27 @@
+from pathlib import Path
+import json,re,hashlib
+root=Path(__file__).resolve().parent;data=root/'cookie-review'
+page=(data/'baseline.html').read_text('utf-8')
+def replace_object(name,value):
+ global page
+ a=page.index('const '+name+'=')+len('const '+name+'=');_,n=json.JSONDecoder().raw_decode(page[a:]);page=page[:a]+json.dumps(value,ensure_ascii=False)+page[a+n:]
+a=page.index('const CONTENT=')+len('const CONTENT=');content=json.JSONDecoder().raw_decode(page[a:])[0]
+copies=json.loads((data/'reference-cookie-copy.json').read_text('utf-8'))
+for lang,t in content.items():t['cookie']=copies[lang]['cookie'];t['policyDescriptions']['cookies']=copies[lang]['description']
+replace_object('CONTENT',content)
+article=(data/'reference-article.html').read_text('utf-8').replace('InfriendsCookie Policy','Bangbo Cookie Policy').replace('Infriends','Bangbo').replace('Rambojoy Technology Pte. Ltd.','Woola Singapore Pte. Ltd.').replace('href="#/policy/privacy"','href="https://www.bangboapp.com/policy"')
+assert not any(s in article for s in ['Infriends','Rambojoy','PLAN A','PLAN B','INSERT URL','Bigo'])
+page=page.replace('function policyPage(key){','const COOKIE_REVIEW_DOCUMENT='+json.dumps(article,ensure_ascii=False)+';\nfunction policyPage(key){',1)
+page=page.replace('const body=current?', """const body=key==='cookies'?COOKIE_REVIEW_DOCUMENT+`<p class="draft-link"><button type="button" class="button secondary" data-action="cookies">${t.footer.settings}${icon('cookie')}</button></p>`:current?""",1)
+# Cookie policy now uses the published review article, not the old outline label.
+page=page.replace('intro(title,t.policyDescriptions[key],current?p.source:p.draftLabel)',"intro(title,t.policyDescriptions[key],(current||key==='cookies')?p.source:p.draftLabel)",1)
+page=re.sub(r'^function showCookies\(\).*$',lambda _: (data/'reference-cookie-runtime.js').read_text('utf-8').strip(),page,count=1,flags=re.M)
+page=page.replace("storage.set('bangbo-preview-cookies',",'storage.set(cookieChoiceKey,',1)
+needle="if(previous&&previous!==route)$('#main-content').focus({preventScroll:true});"
+assert needle in page;page=page.replace(needle,needle+'\n    maybePromptCookies();',1)
+style=(data/'reference-cookie.css').read_text('utf-8')+'\n.cookie-policy-document{max-width:100%;min-width:0;overflow-wrap:anywhere}.policy-layout:has(.cookie-policy-document)>div{min-width:0}.cookie-policy-table table{min-width:640px}.cookie-policy-table{max-width:100%}\n'
+page=page.replace('</head>','<style>'+style+'</style></head>',1)
+for name in ['public/index.html','Bangbo-Cookie法务评审-单文件.html']:(root/name).write_text(page,'utf-8')
+(data/'Bangbo-Cookie-Policy.html').write_text(article,'utf-8')
+(root/'check-cookie-script.js').write_text('\n'.join(re.findall(r'<script[^>]*>(.*?)</script>',page,re.S)),'utf-8')
+print('Cookie reference reused; Bangbo legal entity, independent key and privacy links applied.')

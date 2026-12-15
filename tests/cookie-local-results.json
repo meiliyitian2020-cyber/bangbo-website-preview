@@ -1,0 +1,107 @@
+{
+  "base": "http://127.0.0.1:8778/public/",
+  "results": [
+    {
+      "width": 1440,
+      "initial": {
+        "local": [],
+        "session": [],
+        "cookie": "",
+        "db": []
+      },
+      "afterClose": {
+        "local": [],
+        "session": [],
+        "cookie": "",
+        "db": []
+      },
+      "buttons": [
+        {
+          "w": 223,
+          "h": 45.796875,
+          "color": "rgb(24, 42, 42)",
+          "font": "12px",
+          "weight": "650"
+        },
+        {
+          "w": 223,
+          "h": 45.796875,
+          "color": "rgb(24, 42, 42)",
+          "font": "12px",
+          "weight": "650"
+        }
+      ],
+      "tableRows": [
+        5,
+        2,
+        2,
+        1,
+        3
+      ],
+      "horizontal": {
+        "scroll": 0,
+        "pageOverflow": false
+      },
+      "expiryAndInvalid": true,
+      "saveRejectWithdraw": true,
+      "policyNavigation": true,
+      "errors": [],
+      "externalRequests": [],
+      "requests": [
+        "http://127.0.0.1:8778/public/?lang=zh"
+      ]
+    },
+    {
+      "width": 390,
+      "initial": {
+        "local": [],
+        "session": [],
+        "cookie": "",
+        "db": []
+      },
+      "afterClose": {
+        "local": [],
+        "session": [],
+        "cookie": "",
+        "db": []
+      },
+      "buttons": [
+        {
+          "w": 304,
+          "h": 44,
+          "color": "rgb(24, 42, 42)",
+          "font": "12px",
+          "weight": "650"
+        },
+        {
+          "w": 304,
+          "h": 44,
+          "color": "rgb(24, 42, 42)",
+          "font": "12px",
+          "weight": "650"
+        }
+      ],
+      "tableRows": [
+        5,
+        2,
+        2,
+        1,
+        3
+      ],
+      "horizontal": {
+        "scroll": 100,
+        "pageOverflow": false
+      },
+      "expiryAndInvalid": true,
+      "saveRejectWithdraw": true,
+      "policyNavigation": true,
+      "errors": [],
+      "externalRequests": [],
+      "requests": [
+        "http://127.0.0.1:8778/public/?lang=zh"
+      ]
+    }
+  ],
+  "monthEndBoundaries": true,
+  "storageDisabled": true
+}
