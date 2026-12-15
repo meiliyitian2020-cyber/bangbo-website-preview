@@ -48,7 +48,23 @@
       "errors": [],
       "externalRequests": [],
       "requests": [
-        "http://127.0.0.1:8778/public/?lang=zh"
+        "http://127.0.0.1:8778/public/?lang=zh",
+        "http://127.0.0.1:8778/public/assets/cookie-cdefed13e0801823d14d.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-2c52b2ef43b9837407e3.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-134fc9c05f11f4c1cd53.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-90be3b11256121d6a6b0.svg",
+        "http://127.0.0.1:8778/public/assets/cookie-c5abac7209f11c5c3e25.png",
+        "http://127.0.0.1:8778/public/assets/cookie-9ba3a4af0e991dd90319.png",
+        "http://127.0.0.1:8778/public/assets/cookie-5011a2c1e9f089e0f25f.png",
+        "http://127.0.0.1:8778/public/assets/cookie-6361599399ef5d960863.svg",
+        "http://127.0.0.1:8778/public/assets/cookie-9a0fe8ec0634f2a7ba31.svg",
+        "http://127.0.0.1:8778/public/assets/cookie-6f838135871489d4946a.svg",
+        "http://127.0.0.1:8778/public/assets/cookie-925b89b5eca84475c6ed.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-1cfdc907ddca6efa5780.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-649e9450a8ef71004ef3.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-75d62afb499d64e6f7df.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-0bf68875d677df7134f8.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-6a5886686811083723e0.png"
       ]
     },
     {
@@ -98,7 +114,23 @@
       "errors": [],
       "externalRequests": [],
       "requests": [
-        "http://127.0.0.1:8778/public/?lang=zh"
+        "http://127.0.0.1:8778/public/?lang=zh",
+        "http://127.0.0.1:8778/public/assets/cookie-cdefed13e0801823d14d.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-2c52b2ef43b9837407e3.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-134fc9c05f11f4c1cd53.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-90be3b11256121d6a6b0.svg",
+        "http://127.0.0.1:8778/public/assets/cookie-c5abac7209f11c5c3e25.png",
+        "http://127.0.0.1:8778/public/assets/cookie-9ba3a4af0e991dd90319.png",
+        "http://127.0.0.1:8778/public/assets/cookie-5011a2c1e9f089e0f25f.png",
+        "http://127.0.0.1:8778/public/assets/cookie-6361599399ef5d960863.svg",
+        "http://127.0.0.1:8778/public/assets/cookie-fa351455d53c005d2e85.svg",
+        "http://127.0.0.1:8778/public/assets/cookie-6f838135871489d4946a.svg",
+        "http://127.0.0.1:8778/public/assets/cookie-925b89b5eca84475c6ed.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-1cfdc907ddca6efa5780.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-649e9450a8ef71004ef3.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-75d62afb499d64e6f7df.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-0bf68875d677df7134f8.bin",
+        "http://127.0.0.1:8778/public/assets/cookie-6a5886686811083723e0.png"
       ]
     }
   ],

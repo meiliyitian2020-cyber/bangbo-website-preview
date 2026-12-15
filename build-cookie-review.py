@@ -14,7 +14,6 @@ assert not any(s in article for s in ['Infriends','Rambojoy','PLAN A','PLAN B','
 page=page.replace('function policyPage(key){','const COOKIE_REVIEW_DOCUMENT='+json.dumps(article,ensure_ascii=False)+';\nfunction policyPage(key){',1)
 page=page.replace('const body=current?', """const body=key==='cookies'?COOKIE_REVIEW_DOCUMENT+`<p class="draft-link"><button type="button" class="button secondary" data-action="cookies">${t.footer.settings}${icon('cookie')}</button></p>`:current?""",1)
 # Cookie policy now uses the published review article, not the old outline label.
-page=page.replace('intro(title,t.policyDescriptions[key],current?p.source:p.draftLabel)',"intro(title,t.policyDescriptions[key],(current||key==='cookies')?p.source:p.draftLabel)",1)
 page=re.sub(r'^function showCookies\(\).*$',lambda _: (data/'reference-cookie-runtime.js').read_text('utf-8').strip(),page,count=1,flags=re.M)
 page=page.replace("storage.set('bangbo-preview-cookies',",'storage.set(cookieChoiceKey,',1)
 needle="if(previous&&previous!==route)$('#main-content').focus({preventScroll:true});"
