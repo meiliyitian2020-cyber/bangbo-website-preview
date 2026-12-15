@@ -41,7 +41,7 @@ about_alt="({zh:'读者沉浸在手机里的故事中，书页间浮现一座城
 page=page.replace("'Friends on Bangbo'",about_alt)
 about_css='.about-grid .about-art{background:transparent;border:none;border-radius:0;box-shadow:none;overflow:visible}.about-grid .about-art img{height:auto;object-fit:contain;background:none;box-shadow:none;border:none;border-radius:0}'
 page=page.replace('</head>','<style>'+about_css+'</style></head>',1)
-(root/'Bangbo-本地-关于我们品牌图.html').write_text(page,'utf-8')
+(root/'Bangbo-本地-Cookie政策弹窗.html').write_text(page,'utf-8')
 assets=root/'public/assets';assets.mkdir(exist_ok=True)
 def externalize(m):
  raw=base64.b64decode(m[2]);ext=mimetypes.guess_extension(m[1]) or '.bin'

@@ -24,4 +24,29 @@ function maybePromptCookies(){
  if(activePage.startsWith('policy/')||activePage==='law-enforcement')return;
  if(!cookiePromptShown&&!readCookieChoice()&&!$('#dialog-root').firstElementChild)showCookies();
 }
-function showCookies(){cookiePromptShown=true;const t=data(),c=t.cookie,saved=readCookieChoice()||{};openDialog(`<div class="dialog-title"><h2 id="dialog-heading">${c.title}</h2>${closeButton()}</div><p>${c.intro} ${activePage==='policy/cookies'?`<a class="text-link cookie-policy-link" href="#/policy/cookies" data-action="close-dialog">${escape(t.footer.cookies)}</a>`:link('policy/cookies',escape(t.footer.cookies),'text-link cookie-policy-link')}</p><div class="cookie-option"><div><strong>${c.essential}</strong><p>${c.essentialText}</p></div><small>${c.always}</small></div><label class="cookie-option"><div><strong>${c.analytics}</strong><p>${c.analyticsText}</p></div><input id="analytics-choice" type="checkbox" ${saved.analytics?'checked':''}></label><p class="modal-note">${c.note}</p><div class="modal-actions cookie-actions"><button class="button" type="button" data-action="cookie-reject">${c.reject}</button><button class="button" type="button" data-action="cookie-save">${c.save}</button></div>`);}
+function openCookiePolicy(event){
+ if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||typeof HTMLDialogElement==='undefined'||!HTMLDialogElement.prototype.showModal)return;
+ event.preventDefault();
+ const t=data(),trigger=event.currentTarget,dialog=document.createElement('dialog');
+ dialog.className='cookie-reader';
+ dialog.setAttribute('aria-labelledby','cookie-reader-title');
+ dialog.innerHTML=`<div class="dialog-title"><h2 id="cookie-reader-title">${escape(t.footer.cookies)}</h2><button type="button" class="close-button" aria-label="${escape(t.cookie.closePolicy)}" autofocus>${icon('close')}</button></div><div class="cookie-reader-body" tabindex="0">${COOKIE_REVIEW_DOCUMENT}</div>`;
+ // Let the native dialog handle focus and Escape without closing the preferences underneath.
+ dialog.addEventListener('keydown',e=>e.stopPropagation());
+ dialog.addEventListener('click',e=>{
+  if(e.target===dialog||e.target.closest('.close-button'))dialog.close();
+ });
+ dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+ $('#dialog-root').append(dialog);
+ trigger.focus({preventScroll:true});
+ dialog.showModal();
+}
+function showCookies(){
+ cookiePromptShown=true;
+ const t=data(),c=t.cookie,saved=readCookieChoice()||{};
+ const label=lang==='zh'?'《'+t.footer.cookies+'》':t.footer.cookies;
+ const policyLink=link('policy/cookies',escape(label),'text-link cookie-policy-link','aria-haspopup="dialog"');
+ const intro=escape(c.intro).replace('{policy}',policyLink);
+ openDialog(`<div class="dialog-title"><h2 id="dialog-heading">${c.title}</h2>${closeButton()}</div><p>${intro}</p><div class="cookie-option"><div><strong>${c.essential}</strong><p>${c.essentialText}</p></div><small>${c.always}</small></div><label class="cookie-option"><div><strong>${c.analytics}</strong><p>${c.analyticsText}</p></div><input id="analytics-choice" type="checkbox" ${saved.analytics?'checked':''}></label><p class="modal-note">${c.note}</p><div class="modal-actions cookie-actions"><button class="button" type="button" data-action="cookie-reject">${c.reject}</button><button class="button" type="button" data-action="cookie-save">${c.save}</button></div>`);
+ $('.cookie-policy-link').addEventListener('click',openCookiePolicy);
+}
