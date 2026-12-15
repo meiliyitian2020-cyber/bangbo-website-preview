@@ -22,6 +22,7 @@ const results=[],errors=[];
  if(lang==='zh')assert.equal(intro,'我们使用 Cookie 来确保网站正常运行、记住您的偏好，以改善您的体验。您可随时调整设置。了解更多，请参阅《Cookie 政策》。');
  assert(!intro.includes('{policy}'));assert.equal(await link.getAttribute('href'),'#/policy/cookies');
  assert.equal(await p.locator('.modal-shell').evaluate(e=>e.scrollWidth-e.clientWidth),0);
+ if(lang==='zh')assert(await p.locator('.cookie-actions').evaluate(el=>el.getBoundingClientRect().bottom<=el.closest('.modal-shell').getBoundingClientRect().bottom));
  const shot=async key=>{if(lang==='zh'){await p.waitForTimeout(220);await p.screenshot({path:dir+mode+'-'+key+'-'+width+'.png'})}};
  await shot('preferences');
  await box.check();
