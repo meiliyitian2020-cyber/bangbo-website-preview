@@ -20,7 +20,18 @@ needle="if(previous&&previous!==route)$('#main-content').focus({preventScroll:tr
 assert needle in page;page=page.replace(needle,needle+'\n    maybePromptCookies();',1)
 style=(data/'reference-cookie.css').read_text('utf-8')+'\n.cookie-policy-document{max-width:100%;min-width:0;overflow-wrap:anywhere}.policy-layout:has(.cookie-policy-document)>div{min-width:0}.cookie-policy-table table{min-width:640px}.cookie-policy-table{max-width:100%}\n'
 page=page.replace('</head>','<style>'+style+'</style></head>',1)
-(root/'Bangbo-Cookie法务评审-单文件.html').write_text(page,'utf-8')
+# Render the final short labels before the first scroll measurement. Preserve aria-label.
+label='<span>${s.title}</span></button>'
+assert page.count(label)==1
+page=page.replace(label,'<span>${i?BANGBO_COPY[lang].nav[i-1]:s.title}</span></button>')
+start=page.index('  const navLabels=BANGBO_COPY[lang].nav;')
+end=page.index('  fitMobileHome(true);',start)
+page=page[:start]+page[end:]
+page=page.replace('Keep source text slots and navigation widths fixed','Keep source text slots fixed')
+assert 'referenceLabels' not in page
+nav_css=(root/'home-navigation.css').read_text('utf-8')
+page=page.replace('</head>','<style>'+nav_css+'</style></head>',1)
+(root/'Bangbo-本地-修正首页导航间距.html').write_text(page,'utf-8')
 assets=root/'public/assets';assets.mkdir(exist_ok=True)
 def externalize(m):
  raw=base64.b64decode(m[2]);ext=mimetypes.guess_extension(m[1]) or '.bin'

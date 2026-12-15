@@ -1,0 +1,16 @@
+/* Keep the original header gaps whenever the translated labels fit. */
+@media (min-width:681px) and (max-width:900px){
+ .home-mode:lang(en) .header-inner{--room:calc(20vw - 126px)}
+ .home-mode:lang(id) .header-inner{--room:calc(20vw - 141px)}
+ .home-mode:is(:lang(en),:lang(id)) .header-inner{gap:clamp(10px,var(--room),18px)}
+ .home-mode:is(:lang(en),:lang(id)) .desktop-nav{gap:clamp(10px,var(--room),16px)}
+ .home-mode:is(:lang(en),:lang(id)) .desktop-nav a{white-space:normal;text-align:center}
+}
+@media (max-width:680px){
+ .home-mode .screen-nav{justify-content:safe center}
+ .home-mode #site-header .language{min-width:68px;width:auto;max-width:none;field-sizing:content}
+}
+@media (max-width:360px){
+ .home-mode #site-header .language{min-width:58px}
+ .home-mode:lang(id) #site-header .header-inner{width:calc(100% - 16px)}
+}
