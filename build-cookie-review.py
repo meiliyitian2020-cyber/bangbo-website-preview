@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,re,hashlib
+import json,re,hashlib,base64,mimetypes
 root=Path(__file__).resolve().parent;data=root/'cookie-review'
 page=(data/'baseline.html').read_text('utf-8')
 def replace_object(name,value):
@@ -21,7 +21,15 @@ needle="if(previous&&previous!==route)$('#main-content').focus({preventScroll:tr
 assert needle in page;page=page.replace(needle,needle+'\n    maybePromptCookies();',1)
 style=(data/'reference-cookie.css').read_text('utf-8')+'\n.cookie-policy-document{max-width:100%;min-width:0;overflow-wrap:anywhere}.policy-layout:has(.cookie-policy-document)>div{min-width:0}.cookie-policy-table table{min-width:640px}.cookie-policy-table{max-width:100%}\n'
 page=page.replace('</head>','<style>'+style+'</style></head>',1)
-for name in ['public/index.html','Bangbo-Cookie法务评审-单文件.html']:(root/name).write_text(page,'utf-8')
+(root/'Bangbo-Cookie法务评审-单文件.html').write_text(page,'utf-8')
+assets=root/'public/assets';assets.mkdir(exist_ok=True)
+def externalize(m):
+ raw=base64.b64decode(m[2]);ext=mimetypes.guess_extension(m[1]) or '.bin'
+ name='cookie-'+hashlib.sha256(raw).hexdigest()[:20]+ext
+ (assets/name).write_bytes(raw)
+ return 'assets/'+name
+hosted=re.sub(r'data:([A-Za-z0-9.+/-]+);base64,([A-Za-z0-9+/=]+)',externalize,page)
+(root/'public/index.html').write_text(hosted,'utf-8')
 (data/'Bangbo-Cookie-Policy.html').write_text(article,'utf-8')
 (root/'check-cookie-script.js').write_text('\n'.join(re.findall(r'<script[^>]*>(.*?)</script>',page,re.S)),'utf-8')
 print('Cookie reference reused; Bangbo legal entity, independent key and privacy links applied.')
