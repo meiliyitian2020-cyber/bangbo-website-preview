@@ -31,11 +31,22 @@ page=page.replace('Keep source text slots and navigation widths fixed','Keep sou
 assert 'referenceLabels' not in page
 nav_css=(root/'home-navigation.css').read_text('utf-8')
 page=page.replace('</head>','<style>'+nav_css+'</style></head>',1)
-(root/'Bangbo-本地-修正首页导航间距.html').write_text(page,'utf-8')
+# Use the approved reading portrait only for the About page. Keep normal routing.
+about_art=(root/'brand/about-reading.png').read_bytes()
+about_uri='data:image/png;base64,'+base64.b64encode(about_art).decode('ascii')
+about_slot=r'("p1_youngs-38ed979a0c.png":\s*")data:image/svg\+xml;base64,[A-Za-z0-9+/=]+'
+page,count=re.subn(about_slot,lambda m:m[1]+about_uri,page)
+assert count==1 and page.count("'Friends on Bangbo'")==1
+about_alt="({zh:'读者沉浸在手机里的故事中，书页间浮现一座城堡',en:'A reader smiles at her phone as a castle rises from the pages of a book.',hi:'फ़ोन पर कहानी पढ़ती एक युवती मुस्कुरा रही है। किताब के पन्नों से एक महल उभर रहा है।',id:'Seorang pembaca tersenyum menatap ponselnya. Sebuah kastel muncul dari halaman buku.'})[lang]"
+page=page.replace("'Friends on Bangbo'",about_alt)
+about_css='.about-grid .about-art{background:transparent;border:none;border-radius:0;box-shadow:none;overflow:visible}.about-grid .about-art img{height:auto;object-fit:contain;background:none;box-shadow:none;border:none;border-radius:0}'
+page=page.replace('</head>','<style>'+about_css+'</style></head>',1)
+(root/'Bangbo-本地-关于我们品牌图.html').write_text(page,'utf-8')
 assets=root/'public/assets';assets.mkdir(exist_ok=True)
 def externalize(m):
  raw=base64.b64decode(m[2]);ext=mimetypes.guess_extension(m[1]) or '.bin'
- name='cookie-'+hashlib.sha256(raw).hexdigest()[:20]+ext
+ prefix='about-reading-' if raw==about_art else 'cookie-'
+ name=prefix+hashlib.sha256(raw).hexdigest()[:20]+ext
  (assets/name).write_bytes(raw)
  return 'assets/'+name
 hosted=re.sub(r'data:([A-Za-z0-9.+/-]+);base64,([A-Za-z0-9+/=]+)',externalize,page)
