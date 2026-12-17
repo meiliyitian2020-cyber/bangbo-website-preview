@@ -16,6 +16,20 @@ page=page.replace('const body=current?', """const body=key==='cookies'?COOKIE_RE
 # Cookie policy now uses the published review article, not the old outline label.
 page=re.sub(r'^function showCookies\(\).*$',lambda _: (data/'reference-cookie-runtime.js').read_text('utf-8').strip(),page,count=1,flags=re.M)
 page=page.replace("storage.set('bangbo-preview-cookies',",'storage.set(cookieChoiceKey,',1)
+# Cookie preferences are non-modal. Only their controls close this panel.
+close_action="if(action==='close-dialog'||"
+assert page.count(close_action)==1
+page=page.replace(close_action,"if(action==='close-dialog'&&event.target.closest('#cookie-preferences')){closeCookiePanel();return;}\n "+close_action,1)
+page=page.replace("if(action==='cookies'){showCookies();return;}", """if(action==='cookies'){
+  const fromMenu=event.target.closest('#mobile-nav');
+  cookieOpener=fromMenu?$('#menu-toggle'):event.target.closest('[data-action=cookies]');
+  if(fromMenu)setMobileMenu(false);
+  showCookies();
+  $('#cookie-preferences .cookie-toggle').focus({preventScroll:true});
+  return;
+ }""",1)
+page=page.replace("closeDialog();toast(data().cookie.saved);","closeCookiePanel();toast(data().cookie.saved);",1)
+assert "closeCookiePanel();toast(data().cookie.saved);" in page
 needle="if(previous&&previous!==route)$('#main-content').focus({preventScroll:true});"
 assert needle in page;page=page.replace(needle,needle+'\n    maybePromptCookies();',1)
 style=(data/'reference-cookie.css').read_text('utf-8')+'\n.cookie-policy-document{max-width:100%;min-width:0;overflow-wrap:anywhere}.policy-layout:has(.cookie-policy-document)>div{min-width:0}.cookie-policy-table table{min-width:640px}.cookie-policy-table{max-width:100%}\n'
@@ -41,7 +55,7 @@ about_alt="({zh:'读者沉浸在手机里的故事中，书页间浮现一座城
 page=page.replace("'Friends on Bangbo'",about_alt)
 about_css='.about-grid .about-art{background:transparent;border:none;border-radius:0;box-shadow:none;overflow:visible}.about-grid .about-art img{height:auto;object-fit:contain;background:none;box-shadow:none;border:none;border-radius:0}'
 page=page.replace('</head>','<style>'+about_css+'</style></head>',1)
-(root/'Bangbo-本地-Cookie政策弹窗.html').write_text(page,'utf-8')
+(root/'Bangbo-本地-Cookie紧凑浮窗.html').write_text(page,'utf-8')
 assets=root/'public/assets';assets.mkdir(exist_ok=True)
 def externalize(m):
  raw=base64.b64decode(m[2]);ext=mimetypes.guess_extension(m[1]) or '.bin'

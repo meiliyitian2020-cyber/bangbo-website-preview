@@ -278,10 +278,6 @@ function readCookieChoice(now=Date.now()){
   return choice;
  }catch{return null;}
 }
-function maybePromptCookies(){
- if(activePage.startsWith('policy/')||activePage==='law-enforcement')return;
- if(!cookiePromptShown&&!readCookieChoice()&&!$('#dialog-root').firstElementChild)showCookies();
-}
 function openCookiePolicy(event){
  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||typeof HTMLDialogElement==='undefined'||!HTMLDialogElement.prototype.showModal)return;
  event.preventDefault();
@@ -299,15 +295,85 @@ function openCookiePolicy(event){
  trigger.focus({preventScroll:true});
  dialog.showModal();
 }
+// Preferences float independently so browsing and the site's modal dialogs still work.
+let cookieOpener=null;
+function closeCookiePanel(){
+ const panel=$('#cookie-preferences');
+ if(!panel)return;
+ const restore=panel.contains(document.activeElement);
+ panel.remove();
+ if(restore&&cookieOpener?.isConnected)cookieOpener.focus({preventScroll:true});
+ cookieOpener=null;
+}
+function openCookiePanel(inner){
+ let panel=$('#cookie-preferences');
+ const checked=panel?.querySelector('#analytics-choice')?.checked;
+ if(!panel){
+  panel=document.createElement('section');
+  panel.id='cookie-preferences';
+  panel.className='modal-shell';
+  panel.setAttribute('role','dialog');
+  panel.setAttribute('aria-modal','false');
+  panel.setAttribute('aria-labelledby','cookie-heading');
+  panel.tabIndex=-1;
+  document.body.append(panel);
+ }
+ panel.dataset.page=activePage;
+ panel.lang=document.documentElement.lang;
+ panel.innerHTML=inner;
+ if(checked!==undefined)$('#analytics-choice',panel).checked=checked;
+}
 function showCookies(){
  cookiePromptShown=true;
- const t=data(),c=t.cookie,saved=readCookieChoice()||{};
+ const t=data(),c=t.cookie;
+ const saved=$('#cookie-preferences')?{}:readCookieChoice()||{};
  const label=lang==='zh'?'《'+t.footer.cookies+'》':t.footer.cookies;
  const policyLink=link('policy/cookies',escape(label),'text-link cookie-policy-link','aria-haspopup="dialog"');
  const intro=escape(c.intro).replace('{policy}',policyLink);
- openDialog(`<div class="dialog-title"><h2 id="dialog-heading">${c.title}</h2>${closeButton()}</div><p>${intro}</p><div class="cookie-option"><div><strong>${c.essential}</strong><p>${c.essentialText}</p></div><small>${c.always}</small></div><label class="cookie-option"><div><strong>${c.analytics}</strong><p>${c.analyticsText}</p></div><input id="analytics-choice" type="checkbox" ${saved.analytics?'checked':''}></label><p class="modal-note">${c.note}</p><div class="modal-actions cookie-actions"><button class="button" type="button" data-action="cookie-reject">${c.reject}</button><button class="button" type="button" data-action="cookie-save">${c.save}</button></div>`);
- $('.cookie-policy-link').addEventListener('click',openCookiePolicy);
+ const current=$('#cookie-preferences .cookie-toggle');
+ const expanded=current?current.getAttribute('aria-expanded')==='true':!window.matchMedia('(max-width:680px)').matches;
+ openCookiePanel(`
+  <div class="dialog-title">
+   <h2 id="cookie-heading"><button class="cookie-toggle" type="button" aria-expanded="${expanded}" aria-controls="cookie-details">${c.title}</button></h2>
+   <label><input id="analytics-choice" type="checkbox" aria-describedby="analytics-info" ${saved.analytics?'checked':''}>${c.analytics}</label>
+   ${closeButton()}
+  </div>
+  <p>${intro}</p>
+  <div id="cookie-details" ${expanded?'':'hidden'}>
+   <div class="cookie-option"><div><strong>${c.essential}</strong><p>${c.essentialText}</p></div><small>${c.always}</small></div>
+   <p id="analytics-info"><strong>${c.analytics}</strong> ${c.analyticsText}</p>
+   <p>${c.note}</p>
+  </div>
+  <div class="modal-actions cookie-actions">
+   <button class="button" type="button" data-action="cookie-reject">${c.reject}</button>
+   <button class="button" type="button" data-action="cookie-save">${c.save}</button>
+  </div>`);
+ $('#cookie-preferences .cookie-policy-link').addEventListener('click',openCookiePolicy);
+ const toggle=$('#cookie-preferences .cookie-toggle');
+ toggle.onclick=()=>{
+  const details=$('#cookie-details');
+  details.hidden=!details.hidden;
+  toggle.setAttribute('aria-expanded',String(!details.hidden));
+ };
 }
+function maybePromptCookies(){
+ const panel=$('#cookie-preferences');
+ if(activePage.startsWith('policy/')||activePage==='law-enforcement'){
+  if(!panel)return;
+  if(panel.dataset.page!==activePage){closeCookiePanel();return;}
+ }
+ if(panel){
+  panel.dataset.page=activePage;
+  if(panel.lang!==document.documentElement.lang)showCookies();
+  return;
+ }
+ if(!cookiePromptShown&&!readCookieChoice()&&!$('#dialog-root').firstElementChild)showCookies();
+}
+document.addEventListener('keydown',event=>{
+ if(event.key==='Escape'&&!event.defaultPrevented&&!$('#dialog-root').firstElementChild&&!document.body.classList.contains('mobile-menu-open')){
+  closeCookiePanel();
+ }
+});
 document.addEventListener('change',event=>{if(event.target.id==='language'){lang=event.target.value;storage.set('bangbo-preview-language',lang);render();}});
 document.addEventListener('input',event=>{if(event.target.id==='faq-search'){searchQuery=event.target.value;renderFaq();}});
 document.addEventListener('click',event=>{
@@ -322,9 +388,17 @@ document.addEventListener('click',event=>{
  if(action==='start-hero-video'){heroUserStarted=true;syncHeroVideo();return;}
  if(action==='more-downloads'){showMoreDownloads(event.target.closest('[data-action=more-downloads]'));return;}
  if(action==='preview-download'){const url=LINKS[event.target.closest('[data-channel]').dataset.channel];if(url)window.open(url,'_blank','noopener,noreferrer');else toast(BANGBO_COPY[lang].pending);return;}
+ if(action==='close-dialog'&&event.target.closest('#cookie-preferences')){closeCookiePanel();return;}
  if(action==='close-dialog'||(action==='backdrop'&&event.target.classList.contains('dialog-backdrop'))){closeDialog();return;}
- if(action==='cookies'){showCookies();return;}
- if(action==='cookie-save'||action==='cookie-reject'){storage.set(cookieChoiceKey,JSON.stringify({analytics:action==='cookie-save'&&$('#analytics-choice').checked,updatedAt:new Date().toISOString()}));closeDialog();toast(data().cookie.saved);return;}
+ if(action==='cookies'){
+  const fromMenu=event.target.closest('#mobile-nav');
+  cookieOpener=fromMenu?$('#menu-toggle'):event.target.closest('[data-action=cookies]');
+  if(fromMenu)setMobileMenu(false);
+  showCookies();
+  $('#cookie-preferences .cookie-toggle').focus({preventScroll:true});
+  return;
+ }
+ if(action==='cookie-save'||action==='cookie-reject'){storage.set(cookieChoiceKey,JSON.stringify({analytics:action==='cookie-save'&&$('#analytics-choice').checked,updatedAt:new Date().toISOString()}));closeCookiePanel();toast(data().cookie.saved);return;}
  if(event.target.closest('#form-again')){render();return;}
  if(event.target.closest('#mobile-nav a'))setMobileMenu(false);
 });
